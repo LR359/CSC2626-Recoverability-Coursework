@@ -6412,8 +6412,8 @@
     "sha256": "5a07aa76cd5b0be46173b397deaa548ff8349781b71d379aa1787a74c63b2447"
   },
   ".github/workflows/offline.yml": {
-    "bytes": 770,
-    "sha256": "d83b31e8e7e9f83683589b812ad3025021f00591056ef6acfb0969c761b32a35"
+    "bytes": 1111,
+    "sha256": "427d411acf3afcf94c6fd2508fae135136b0382a3be21187c121cc02d83e6b35"
   },
   "docs/TESTING.md": {
     "bytes": 1613,
