@@ -1,0 +1,19 @@
+{
+  "kind": "genuine frozen corrected archive replay",
+  "profile_indices": [
+    4,
+    19,
+    29
+  ],
+  "model": "T_11",
+  "full_candidate_context": true,
+  "scope": "Retrospective inference; no fresh CARLA execution",
+  "context_s": 4.0,
+  "source_cache": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/archive",
+  "source_checkpoint": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_direct_archive_v1/fits/T_11/best.pt",
+  "original_checkpoint_sha256": "944f7f58afb57541a2cca1eb4042f0fbbbd715102eea6a1449988d5460102a9c",
+  "release_checkpoint_sha256": "0babcf67d64e75fb3bd6601fecd04a20bf9ab327f8fcf1737fd28432c3a4d673",
+  "checkpoint_export": "Original config and model tensors retained exactly; optimizer state omitted for inference",
+  "selection_rule": "First held profile containing each of supported, refuted, unknown qualified statuses; no prediction-based selection",
+  "entries": 23
+}

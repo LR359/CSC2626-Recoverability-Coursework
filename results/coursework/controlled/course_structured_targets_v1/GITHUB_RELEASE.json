@@ -1,0 +1,36 @@
+{
+  "url": "https://github.com/LR359/recoverability-project/releases/tag/course-structured-targets-v1",
+  "tag": "course-structured-targets-v1",
+  "target": "c5a23480d30f22867468341427f34df7a3d98e84",
+  "repository_visibility": "PRIVATE",
+  "assets": [
+    {
+      "name": "HEADROOM.png",
+      "bytes": 102660,
+      "sha256": "af978e668b04d808fcb274398b91f8255429f4379c7ee2ca10a39dac03d7259a",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-structured-targets-v1/HEADROOM.png",
+      "remote_digest_matches": true
+    },
+    {
+      "name": "mission20_structured_targets_review.zip",
+      "bytes": 15503580,
+      "sha256": "6da84c1aef8e112f76edb0e15048ce741e9cc161bde1a0e2b08d815c0da42772",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-structured-targets-v1/mission20_structured_targets_review.zip",
+      "remote_digest_matches": true
+    },
+    {
+      "name": "TARGET_INFORMATION.png",
+      "bytes": 94459,
+      "sha256": "2ae8874d8fba98784b56e427a8b29a4830ea6333b83aee854fe82385646ca8b9",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-structured-targets-v1/TARGET_INFORMATION.png",
+      "remote_digest_matches": true
+    },
+    {
+      "name": "TIMING_SUPPORT.png",
+      "bytes": 109825,
+      "sha256": "b82f0c2595bbe941d06e72753af3166d614fdb7052bcf8e50a399b551cd04d6b",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-structured-targets-v1/TIMING_SUPPORT.png",
+      "remote_digest_matches": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "frames": 1400,
+  "maximum_errors": {
+    "request": 0.0,
+    "control": 0.0,
+    "memory": 0.0,
+    "queue": 0.0
+  },
+  "pass_": true,
+  "event": {
+    "event": "executed_prefix_successor",
+    "trigger": "timing_pilot_successor",
+    "time_s": 6.140000000000001,
+    "ego_s_m": 271.25931585984773,
+    "ego_d_m": 6.656002206992129e-05,
+    "continuation_descriptor": {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true,
+        "relative_lateral_start": true,
+        "lane_hold": 0.0
+      },
+      "exposure": "train"
+    },
+    "selected": "B",
+    "probabilities": null,
+    "timing_condition": "post_action",
+    "scheduled_first_application_s": 5.7,
+    "scheduled_active_interval_start_s": 5.7,
+    "observation_minimum_s": 0.4
+  },
+  "trace_sha256": "301488e59f8314dffd7a1d3c31c4d63ea5a8802070ffab6070c294a7d700124b",
+  "unavailable_sensor_ticks": 0,
+  "proprioception": "Current measured ego before each physics tick; public perception independently delayed."
+}

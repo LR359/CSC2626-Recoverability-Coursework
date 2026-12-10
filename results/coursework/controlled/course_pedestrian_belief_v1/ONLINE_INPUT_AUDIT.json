@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "phase": "cue",
+      "hidden_state_isolation": true,
+      "observations": 41,
+      "cue_index": 40,
+      "endpoint": 40
+    },
+    {
+      "phase": "query",
+      "hidden_state_isolation": true,
+      "observations": 51,
+      "cue_index": 40,
+      "endpoint": 50
+    }
+  ],
+  "source_sha256": "217693546168cb3257da46786809f413f8c80af7365a804040fbecff1af153a3",
+  "encoding_sha256": "8d6c2ab742f146a6acd93f50a6fed66aaad4269e74bb23b2685c6b62bfd87ac7",
+  "trace_sha256": "8138c6af63ac398084fce74f90d69f5e44f9edd2ffcbcf40512074a6688fd220"
+}

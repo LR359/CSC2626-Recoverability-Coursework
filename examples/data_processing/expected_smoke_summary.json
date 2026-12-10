@@ -1,0 +1,461 @@
+{
+  "fixture": "SYNTHETIC fixture (wmdata/fixtures.py): invented values in the delivery's run format; not CARLA output, not experimental evidence",
+  "dataset_version": "wm_dataset_v3",
+  "validator_problems": [],
+  "smoke_check_problems": [],
+  "checks": {
+    "validator_reports_no_problems": true,
+    "run_ids_unique": true,
+    "labels_as_delivered": true,
+    "profile_entry_run_ids_resolve": true,
+    "sequence_arrays_and_dimensions": true,
+    "invalid_label_runs_have_no_margin_and_are_outside_the_default_set": true,
+    "entries_without_valid_evidence_are_unresolved_not_refuted": true,
+    "unresolved_entries_mask_margin_robust": true,
+    "demo_has_an_invalid_run_and_an_unresolved_entry": true
+  },
+  "runs": {
+    "total": 13,
+    "by_label_and_validity": {
+      "FAIL/invalid": 1,
+      "FAIL/valid": 3,
+      "INVALID/invalid": 1,
+      "PASS/valid": 8
+    },
+    "superseded": 1,
+    "in_default_set": 11,
+    "with_sequence": 10,
+    "table": [
+      {
+        "run_id": "teammate_rcx:RC01:baseline:000_g20_brake_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.327217,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC01:h01",
+        "decision_step": 2,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:baseline:001_g20_brake_boundary",
+        "label": "FAIL",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": -1.0,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC01:h01",
+        "decision_step": 2,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:baseline:002_g20_two_stage_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.327217,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC01:h01",
+        "decision_step": 2,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:r6_seeds:000_g20_brake_best_s8",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.327217,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC01:h01",
+        "decision_step": 2,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:old_batch:000_g15_brake_best",
+        "label": "FAIL",
+        "validity": "valid",
+        "checks": [],
+        "superseded": true,
+        "in_default_set": false,
+        "margin_signed": -1.0,
+        "has_sequence": false,
+        "history_id": null,
+        "decision_step": null,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:rerun_invalid:000_g15_brake_best",
+        "label": "INVALID",
+        "validity": "invalid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": false,
+        "margin_signed": null,
+        "has_sequence": false,
+        "history_id": "teammate_rcx:RC01:h02",
+        "decision_step": null,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC01:baseline:003_g30_brake_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.327217,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC01:h03",
+        "decision_step": null,
+        "world": "default",
+        "split": "test"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch:000_A_p_benign_brake_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.11,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC10:A_p_benign:rear=0",
+        "decision_step": 4,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch:001_A_p_benign~hidden1_brake_best",
+        "label": "FAIL",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": -1.0,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC10:A_p_benign:rear=0",
+        "decision_step": 4,
+        "world": "hidden1",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch_rear:000_A_p_benign_brake_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.11,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC10:A_p_benign:rear=1",
+        "decision_step": 4,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch/repeats:000_A_p_benign_brake_best_x+0.60_v+0.15",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.11,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC10:A_p_benign:rear=0",
+        "decision_step": 4,
+        "world": "default",
+        "split": "train"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch:002_B_benign_keep_best",
+        "label": "PASS",
+        "validity": "valid",
+        "checks": [],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": 0.11,
+        "has_sequence": true,
+        "history_id": "teammate_rcx:RC10:B_benign",
+        "decision_step": 3,
+        "world": "default",
+        "split": "test"
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch:003_B_benign_brake_best",
+        "label": "FAIL",
+        "validity": "invalid",
+        "checks": [
+          "ended_before_decision"
+        ],
+        "superseded": false,
+        "in_default_set": true,
+        "margin_signed": -1.0,
+        "has_sequence": false,
+        "history_id": "teammate_rcx:RC10:B_benign",
+        "decision_step": 3,
+        "world": "default",
+        "split": "test"
+      }
+    ]
+  },
+  "histories": [
+    {
+      "history_id": "teammate_rcx:RC01:h01",
+      "worlds": [
+        "default"
+      ],
+      "alignment": "misaligned",
+      "n_supported": 2,
+      "n_refuted": 1,
+      "n_unresolved": 0,
+      "recoverable_in_library": true,
+      "split": "train"
+    },
+    {
+      "history_id": "teammate_rcx:RC01:h02",
+      "worlds": [
+        "default"
+      ],
+      "alignment": "unverified",
+      "n_supported": 0,
+      "n_refuted": 0,
+      "n_unresolved": 1,
+      "recoverable_in_library": null,
+      "split": "train"
+    },
+    {
+      "history_id": "teammate_rcx:RC01:h03",
+      "worlds": [
+        "default"
+      ],
+      "alignment": "unverified",
+      "n_supported": 1,
+      "n_refuted": 0,
+      "n_unresolved": 0,
+      "recoverable_in_library": true,
+      "split": "test"
+    },
+    {
+      "history_id": "teammate_rcx:RC10:A_p_benign:rear=0",
+      "worlds": [
+        "default",
+        "hidden1"
+      ],
+      "alignment": "aligned",
+      "n_supported": 0,
+      "n_refuted": 1,
+      "n_unresolved": 0,
+      "recoverable_in_library": false,
+      "split": "train"
+    },
+    {
+      "history_id": "teammate_rcx:RC10:A_p_benign:rear=1",
+      "worlds": [
+        "default"
+      ],
+      "alignment": "unverified",
+      "n_supported": 1,
+      "n_refuted": 0,
+      "n_unresolved": 0,
+      "recoverable_in_library": true,
+      "split": "train"
+    },
+    {
+      "history_id": "teammate_rcx:RC10:B_benign",
+      "worlds": [
+        "default"
+      ],
+      "alignment": "unverified",
+      "n_supported": 1,
+      "n_refuted": 0,
+      "n_unresolved": 0,
+      "recoverable_in_library": true,
+      "split": "test"
+    }
+  ],
+  "entries_by_status": {
+    "refuted": 2,
+    "supported": 5,
+    "unresolved": 1
+  },
+  "sequence_shapes": {
+    "RC01": {
+      "action": [
+        [
+          6,
+          4
+        ]
+      ],
+      "actor_free_new": [
+        [
+          6,
+          16
+        ]
+      ],
+      "actor_free_visible": [
+        [
+          6,
+          16
+        ]
+      ],
+      "actors_free": [
+        [
+          6,
+          16,
+          7
+        ]
+      ],
+      "ego": [
+        [
+          6,
+          5
+        ]
+      ],
+      "policy_obs": [
+        [
+          6,
+          2
+        ]
+      ],
+      "policy_obs_valid": [
+        [
+          6,
+          2
+        ]
+      ],
+      "t": [
+        [
+          6
+        ]
+      ],
+      "valid": [
+        [
+          6
+        ]
+      ]
+    },
+    "RC10": {
+      "action": [
+        [
+          8,
+          4
+        ]
+      ],
+      "actor_free_new": [
+        [
+          8,
+          16
+        ]
+      ],
+      "actor_free_visible": [
+        [
+          8,
+          16
+        ]
+      ],
+      "actors_free": [
+        [
+          8,
+          16,
+          7
+        ]
+      ],
+      "ego": [
+        [
+          8,
+          5
+        ]
+      ],
+      "policy_obs": [
+        [
+          8,
+          4
+        ]
+      ],
+      "policy_obs_valid": [
+        [
+          8,
+          4
+        ]
+      ],
+      "t": [
+        [
+          8
+        ]
+      ],
+      "valid": [
+        [
+          8
+        ]
+      ]
+    }
+  },
+  "policy_obs_columns": {
+    "RC01": [
+      "obs_v",
+      "obs_cue"
+    ],
+    "RC10": [
+      "obs_ego_v",
+      "obs_hazard",
+      "obs_La0_present",
+      "obs_La0_dx"
+    ]
+  },
+  "missing_evidence_kept": {
+    "invalid_runs": [
+      {
+        "run_id": "teammate_rcx:RC01:rerun_invalid:000_g15_brake_best",
+        "label": "INVALID",
+        "validity": "invalid",
+        "checks": [],
+        "margin_signed": null,
+        "in_default_set": false,
+        "has_sequence": false,
+        "in_a_profile_entry": true
+      },
+      {
+        "run_id": "teammate_rcx:RC10:vsearch:003_B_benign_brake_best",
+        "label": "FAIL",
+        "validity": "invalid",
+        "checks": [
+          "ended_before_decision"
+        ],
+        "margin_signed": -1.0,
+        "in_default_set": true,
+        "has_sequence": false,
+        "in_a_profile_entry": false
+      }
+    ],
+    "unresolved_entries": [
+      {
+        "history_id": "teammate_rcx:RC01:h02",
+        "policy_name": "profile_policy:brake:best",
+        "status": "unresolved",
+        "margin_robust": null,
+        "margin_robust_complete": false,
+        "worlds_missing": [
+          "default"
+        ],
+        "run_ids": [
+          "teammate_rcx:RC01:rerun_invalid:000_g15_brake_best"
+        ],
+        "recoverable_in_library": null
+      }
+    ]
+  }
+}

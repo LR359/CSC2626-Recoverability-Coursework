@@ -1,0 +1,184 @@
+{
+  "status": "PASS_ALL_EIGHT_NORMALIZERS_FROM_SOURCE_OBSERVATIONS",
+  "normalizer_registration_sha256": "14fbd3f16935b0534673c233c3c91711f46608543e1162ecacdd9cc6686a3a01",
+  "source_sha256": "42303f518a91740bf895ad63a29fb100d3bf0e22850b1b11d5d52d4f3cf7e2b9",
+  "observation_source_sha256": "73c44ede797c9e82e0e1f9d58f4c700b5752cd66028aa7abc9d53775347c27a1",
+  "source_runs_checked": 11909,
+  "source_ticks_checked": 2966120,
+  "studies": {
+    "archive": {
+      "runs": 11909,
+      "ticks": 2966120,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 8.171241461241152e-14,
+          "max_std_error": 5.861977570020827e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 1.3322676295501878e-14,
+          "max_std_error": 1.9895196601282805e-13
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 2.8421709430404007e-13,
+          "max_std_error": 5.8122395785176195e-12
+        }
+      }
+    },
+    "composition": {
+      "runs": 9396,
+      "ticks": 2281419,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 6.750155989720952e-14,
+          "max_std_error": 4.440892098500626e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 5.773159728050814e-14,
+          "max_std_error": 2.842170943040401e-14
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 4.547473508864641e-13,
+          "max_std_error": 2.8208546609675977e-12
+        }
+      }
+    },
+    "family_lateral_escape": {
+      "runs": 6890,
+      "ticks": 2038043,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 1.4210854715202004e-14,
+          "max_std_error": 4.618527782440651e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 3.375077994860476e-14,
+          "max_std_error": 8.526512829121202e-14
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 2.6290081223123707e-13,
+          "max_std_error": 1.0658141036401503e-12
+        }
+      }
+    },
+    "family_merge_interaction": {
+      "runs": 8588,
+      "ticks": 1986385,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 1.0658141036401503e-14,
+          "max_std_error": 3.197442310920451e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 2.930988785010413e-14,
+          "max_std_error": 3.907985046680551e-14
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 5.684341886080801e-13,
+          "max_std_error": 5.002220859751105e-12
+        }
+      }
+    },
+    "family_narrow_overtake": {
+      "runs": 10504,
+      "ticks": 2435413,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 2.1316282072803006e-14,
+          "max_std_error": 1.4210854715202004e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 2.930988785010413e-14,
+          "max_std_error": 4.973799150320701e-14
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 3.197442310920451e-13,
+          "max_std_error": 1.0373923942097463e-12
+        }
+      }
+    },
+    "family_occluded_vulnerable": {
+      "runs": 9976,
+      "ticks": 2491722,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 2.1316282072803006e-14,
+          "max_std_error": 2.842170943040401e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 3.4638958368304884e-14,
+          "max_std_error": 3.907985046680551e-13
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 3.126388037344441e-13,
+          "max_std_error": 4.234834705130197e-12
+        }
+      }
+    },
+    "family_stopping_squeeze": {
+      "runs": 11678,
+      "ticks": 2912917,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 5.3290705182007514e-14,
+          "max_std_error": 2.3092638912203256e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 4.707345624410664e-14,
+          "max_std_error": 7.815970093361102e-14
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 2.8421709430404007e-13,
+          "max_std_error": 5.8122395785176195e-12
+        }
+      }
+    },
+    "policy_parameter": {
+      "runs": 6777,
+      "ticks": 1691074,
+      "fields": {
+        "ego": {
+          "counts_exact": true,
+          "max_mean_error": 5.5067062021407764e-14,
+          "max_std_error": 1.7763568394002505e-14
+        },
+        "actors": {
+          "counts_exact": true,
+          "max_mean_error": 1.1546319456101628e-14,
+          "max_std_error": 1.9184653865522705e-13
+        },
+        "policy_obs": {
+          "counts_exact": true,
+          "max_mean_error": 3.836930773104541e-13,
+          "max_std_error": 3.801403636316536e-12
+        }
+      }
+    }
+  },
+  "fitted_native_cache_used_by_verifier": false,
+  "heldout_values_used": false,
+  "training_release": false,
+  "scientific_fit_credit": 0,
+  "hold_remains": true,
+  "seconds": 21.736979698005598
+}

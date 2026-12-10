@@ -1,0 +1,9 @@
+{
+  "reason": "Folded affine export failed probability parity at standardized/full_causal_seed29: maximum 0.00022917985916137695 versus strict 1e-5. Preserve initial fits and failed folded export.",
+  "change": "Store TRAIN affine mean/scale explicitly and apply before the unchanged NumPy recurrent network. Same labels, seeds, initial tensors, losses and 600 updates. Existing fitted tensors must reproduce exactly. No tolerance relaxation.",
+  "source_sha256": "409f10d0224df741cbf0d662941b60d57931a5972adeadedcd96648f57855582",
+  "runtime_sha256": "71e59975399b7219b25315eca951810ca5ab49016096c2aff73f6aff640c791c",
+  "parent_fit_protocol_sha256": "7b58cd4b0538ef89fb7939d92cf5d1a2ffe4fa69779f1957d4d93370d64cf86f",
+  "validation_outcomes_accessed": false,
+  "scope": "Numerical serialization amendment only; no model selection or new scientific intervention. Confirmation must use explicit-normalization runtime and replay."
+}

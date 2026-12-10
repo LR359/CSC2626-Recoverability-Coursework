@@ -1,0 +1,14 @@
+{
+  "pass_": true,
+  "html_receipt_sha256": "281c0cfd861b2dc4327acd9e0f2f242b6a70d211a4f4bc7498878dfb4d81407e",
+  "screenshots": {
+    "HTML_TOP.png": "1da332ad4347d1906f12574f0763c2f120d6d0c8bbcdfdf9039a8dfc5d5f67ba",
+    "HTML_VIDEO.png": "66ab6aaf93da755d466bdb2af23bc86a274cbc21cffe099a7a514efa2935be7a"
+  },
+  "observations": [
+    "Completed-experiment heading, scope and summary figure render legibly without horizontal overflow at 1380-pixel viewport.",
+    "Scenario/camera choices and status are visible; native video displays a decoded scene and functioning timeline.",
+    "Final video screenshot was taken after seeking and playing, without a loading spinner."
+  ],
+  "scope": "Visual inspection of the extracted offline demo in local Linux Chrome. Mac/Safari was not directly tested."
+}

@@ -1,0 +1,98 @@
+{
+  "totals": {
+    "control": {
+      "assigned": 36,
+      "positive": 34,
+      "correct": 20,
+      "supported": 20,
+      "refuted": 16,
+      "unknown": 0
+    },
+    "standardized": {
+      "assigned": 36,
+      "positive": 34,
+      "correct": 24,
+      "supported": 24,
+      "refuted": 12,
+      "unknown": 0
+    }
+  },
+  "changes": [
+    {
+      "name": "equal_label_causal_seed17",
+      "id": "sr1_val_s2pv01_occupied_equal_label_causal_seed17_successor",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "before": "R_d16",
+      "after": "B_g06",
+      "before_status": "refuted",
+      "after_status": "supported",
+      "input_sha256": "0d391369ff10691344402c82ffebd45f1a5305b40b037df48797dacc3c9112b8"
+    },
+    {
+      "name": "full_causal_seed17",
+      "id": "sr1_val_s2pv01_occupied_full_causal_seed17_successor",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "before": "R_d16",
+      "after": "B_g06",
+      "before_status": "refuted",
+      "after_status": "supported",
+      "input_sha256": "0d391369ff10691344402c82ffebd45f1a5305b40b037df48797dacc3c9112b8"
+    },
+    {
+      "name": "full_no_propagation_seed17",
+      "id": "sr1_val_s2pv01_occupied_full_no_propagation_seed17_successor",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "before": "R_d16",
+      "after": "B_g06",
+      "before_status": "refuted",
+      "after_status": "supported",
+      "input_sha256": "0d391369ff10691344402c82ffebd45f1a5305b40b037df48797dacc3c9112b8"
+    },
+    {
+      "name": "equal_label_causal_seed29",
+      "id": "sr1_val_s2pv01_occupied_equal_label_causal_seed29_successor",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "before": "R_d16",
+      "after": "B_g06",
+      "before_status": "refuted",
+      "after_status": "supported",
+      "input_sha256": "0d391369ff10691344402c82ffebd45f1a5305b40b037df48797dacc3c9112b8"
+    }
+  ],
+  "distinct_changed_histories": 1,
+  "changed_contexts": [
+    "s2pv01_occupied"
+  ],
+  "changed_groups": [
+    "s2pv01"
+  ],
+  "no_positive_shortlists": [
+    {
+      "id": "sr1_val_s2pv01_open_equal_label_causal_seed29_successor",
+      "supported_in_full_diagnostic": [
+        "B_g06"
+      ],
+      "teacher_checked": [
+        "R",
+        "R_d16",
+        "B"
+      ]
+    },
+    {
+      "id": "sr1_val_s2pv01_open_full_no_propagation_seed29_successor",
+      "supported_in_full_diagnostic": [
+        "B_g06"
+      ],
+      "teacher_checked": [
+        "R_d16",
+        "R",
+        "B"
+      ]
+    }
+  ],
+  "scope": "Descriptive post-evaluation breakdown; no change to gates, labels or fits."
+}

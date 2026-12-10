@@ -1,0 +1,986 @@
+{
+  "version": "course_motorway_strong_successor_bank_v1",
+  "groups": [
+    {
+      "base": {
+        "id": "m22mw01",
+        "split": "train",
+        "ego_speed_kmh": 97.940825,
+        "right_brake_phase_s": 0.026819,
+        "rear_jitter_m": -1.729579,
+        "lead_jitter_m": 0.173446
+      },
+      "contexts": [
+        {
+          "id": "m22mw01_tight",
+          "base_group": "m22mw01",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 97.940825,
+          "right_brake_phase_s": 0.026819,
+          "right_rear_delta_m": -7.729579,
+          "right_lead_delta_m": 4.173446
+        },
+        {
+          "id": "m22mw01_open",
+          "base_group": "m22mw01",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 97.940825,
+          "right_brake_phase_s": 0.026819,
+          "right_rear_delta_m": -26.729579,
+          "right_lead_delta_m": 14.173446
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw03",
+        "split": "train",
+        "ego_speed_kmh": 100.4492,
+        "right_brake_phase_s": -0.103533,
+        "rear_jitter_m": 1.688174,
+        "lead_jitter_m": 0.767475
+      },
+      "contexts": [
+        {
+          "id": "m22mw03_tight",
+          "base_group": "m22mw03",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 100.4492,
+          "right_brake_phase_s": -0.103533,
+          "right_rear_delta_m": -4.311826,
+          "right_lead_delta_m": 4.767475
+        },
+        {
+          "id": "m22mw03_open",
+          "base_group": "m22mw03",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 100.4492,
+          "right_brake_phase_s": -0.103533,
+          "right_rear_delta_m": -23.311826,
+          "right_lead_delta_m": 14.767475
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw05",
+        "split": "train",
+        "ego_speed_kmh": 98.305606,
+        "right_brake_phase_s": -0.046809,
+        "rear_jitter_m": 0.413394,
+        "lead_jitter_m": 0.457859
+      },
+      "contexts": [
+        {
+          "id": "m22mw05_tight",
+          "base_group": "m22mw05",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 98.305606,
+          "right_brake_phase_s": -0.046809,
+          "right_rear_delta_m": -5.586606,
+          "right_lead_delta_m": 4.457859
+        },
+        {
+          "id": "m22mw05_open",
+          "base_group": "m22mw05",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 98.305606,
+          "right_brake_phase_s": -0.046809,
+          "right_rear_delta_m": -24.586606,
+          "right_lead_delta_m": 14.457859
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw07",
+        "split": "train",
+        "ego_speed_kmh": 101.537692,
+        "right_brake_phase_s": -0.032901,
+        "rear_jitter_m": 0.357153,
+        "lead_jitter_m": -0.000307
+      },
+      "contexts": [
+        {
+          "id": "m22mw07_tight",
+          "base_group": "m22mw07",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 101.537692,
+          "right_brake_phase_s": -0.032901,
+          "right_rear_delta_m": -5.642847,
+          "right_lead_delta_m": 3.999693
+        },
+        {
+          "id": "m22mw07_open",
+          "base_group": "m22mw07",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 101.537692,
+          "right_brake_phase_s": -0.032901,
+          "right_rear_delta_m": -24.642847,
+          "right_lead_delta_m": 13.999693
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw13",
+        "split": "train",
+        "ego_speed_kmh": 97.525154,
+        "right_brake_phase_s": -0.180202,
+        "rear_jitter_m": 1.432686,
+        "lead_jitter_m": 0.690067
+      },
+      "contexts": [
+        {
+          "id": "m22mw13_tight",
+          "base_group": "m22mw13",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 97.525154,
+          "right_brake_phase_s": -0.180202,
+          "right_rear_delta_m": -4.567314,
+          "right_lead_delta_m": 4.690067
+        },
+        {
+          "id": "m22mw13_open",
+          "base_group": "m22mw13",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 97.525154,
+          "right_brake_phase_s": -0.180202,
+          "right_rear_delta_m": -23.567314,
+          "right_lead_delta_m": 14.690066999999999
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw18",
+        "split": "train",
+        "ego_speed_kmh": 102.181148,
+        "right_brake_phase_s": 0.077158,
+        "rear_jitter_m": 0.877087,
+        "lead_jitter_m": -0.032345
+      },
+      "contexts": [
+        {
+          "id": "m22mw18_tight",
+          "base_group": "m22mw18",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 102.181148,
+          "right_brake_phase_s": 0.077158,
+          "right_rear_delta_m": -5.1229130000000005,
+          "right_lead_delta_m": 3.967655
+        },
+        {
+          "id": "m22mw18_open",
+          "base_group": "m22mw18",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 102.181148,
+          "right_brake_phase_s": 0.077158,
+          "right_rear_delta_m": -24.122913,
+          "right_lead_delta_m": 13.967655
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw27",
+        "split": "train",
+        "ego_speed_kmh": 101.897533,
+        "right_brake_phase_s": -0.185111,
+        "rear_jitter_m": 1.600731,
+        "lead_jitter_m": -0.307709
+      },
+      "contexts": [
+        {
+          "id": "m22mw27_tight",
+          "base_group": "m22mw27",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 101.897533,
+          "right_brake_phase_s": -0.185111,
+          "right_rear_delta_m": -4.399269,
+          "right_lead_delta_m": 3.692291
+        },
+        {
+          "id": "m22mw27_open",
+          "base_group": "m22mw27",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 101.897533,
+          "right_brake_phase_s": -0.185111,
+          "right_rear_delta_m": -23.399269,
+          "right_lead_delta_m": 13.692291
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw31",
+        "split": "train",
+        "ego_speed_kmh": 96.453141,
+        "right_brake_phase_s": 0.02744,
+        "rear_jitter_m": -0.028671,
+        "lead_jitter_m": 0.150582
+      },
+      "contexts": [
+        {
+          "id": "m22mw31_tight",
+          "base_group": "m22mw31",
+          "split": "train",
+          "variant": "tight",
+          "ego_speed_kmh": 96.453141,
+          "right_brake_phase_s": 0.02744,
+          "right_rear_delta_m": -6.028671,
+          "right_lead_delta_m": 4.150582
+        },
+        {
+          "id": "m22mw31_open",
+          "base_group": "m22mw31",
+          "split": "train",
+          "variant": "open",
+          "ego_speed_kmh": 96.453141,
+          "right_brake_phase_s": 0.02744,
+          "right_rear_delta_m": -25.028671,
+          "right_lead_delta_m": 14.150582
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw00",
+        "split": "development",
+        "ego_speed_kmh": 100.938087,
+        "right_brake_phase_s": -0.164658,
+        "rear_jitter_m": -0.807558,
+        "lead_jitter_m": 0.036408
+      },
+      "contexts": [
+        {
+          "id": "m22mw00_tight",
+          "base_group": "m22mw00",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 100.938087,
+          "right_brake_phase_s": -0.164658,
+          "right_rear_delta_m": -6.807558,
+          "right_lead_delta_m": 4.036408
+        },
+        {
+          "id": "m22mw00_open",
+          "base_group": "m22mw00",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 100.938087,
+          "right_brake_phase_s": -0.164658,
+          "right_rear_delta_m": -25.807558,
+          "right_lead_delta_m": 14.036408
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw04",
+        "split": "development",
+        "ego_speed_kmh": 96.822395,
+        "right_brake_phase_s": -0.119408,
+        "rear_jitter_m": 0.044532,
+        "lead_jitter_m": 0.359891
+      },
+      "contexts": [
+        {
+          "id": "m22mw04_tight",
+          "base_group": "m22mw04",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 96.822395,
+          "right_brake_phase_s": -0.119408,
+          "right_rear_delta_m": -5.955468,
+          "right_lead_delta_m": 4.359891
+        },
+        {
+          "id": "m22mw04_open",
+          "base_group": "m22mw04",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 96.822395,
+          "right_brake_phase_s": -0.119408,
+          "right_rear_delta_m": -24.955468,
+          "right_lead_delta_m": 14.359891
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw06",
+        "split": "development",
+        "ego_speed_kmh": 96.187534,
+        "right_brake_phase_s": -0.001506,
+        "rear_jitter_m": -1.176729,
+        "lead_jitter_m": 0.43897
+      },
+      "contexts": [
+        {
+          "id": "m22mw06_tight",
+          "base_group": "m22mw06",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 96.187534,
+          "right_brake_phase_s": -0.001506,
+          "right_rear_delta_m": -7.176729,
+          "right_lead_delta_m": 4.43897
+        },
+        {
+          "id": "m22mw06_open",
+          "base_group": "m22mw06",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 96.187534,
+          "right_brake_phase_s": -0.001506,
+          "right_rear_delta_m": -26.176729,
+          "right_lead_delta_m": 14.43897
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw11",
+        "split": "development",
+        "ego_speed_kmh": 99.352589,
+        "right_brake_phase_s": -0.08022,
+        "rear_jitter_m": 1.597749,
+        "lead_jitter_m": 0.358682
+      },
+      "contexts": [
+        {
+          "id": "m22mw11_tight",
+          "base_group": "m22mw11",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 99.352589,
+          "right_brake_phase_s": -0.08022,
+          "right_rear_delta_m": -4.402251,
+          "right_lead_delta_m": 4.358682
+        },
+        {
+          "id": "m22mw11_open",
+          "base_group": "m22mw11",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 99.352589,
+          "right_brake_phase_s": -0.08022,
+          "right_rear_delta_m": -23.402251,
+          "right_lead_delta_m": 14.358682
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw12",
+        "split": "development",
+        "ego_speed_kmh": 100.545049,
+        "right_brake_phase_s": -0.061445,
+        "rear_jitter_m": -0.942088,
+        "lead_jitter_m": 0.153881
+      },
+      "contexts": [
+        {
+          "id": "m22mw12_tight",
+          "base_group": "m22mw12",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 100.545049,
+          "right_brake_phase_s": -0.061445,
+          "right_rear_delta_m": -6.942088,
+          "right_lead_delta_m": 4.153881
+        },
+        {
+          "id": "m22mw12_open",
+          "base_group": "m22mw12",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 100.545049,
+          "right_brake_phase_s": -0.061445,
+          "right_rear_delta_m": -25.942088,
+          "right_lead_delta_m": 14.153881
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw19",
+        "split": "development",
+        "ego_speed_kmh": 98.687893,
+        "right_brake_phase_s": 0.043791,
+        "rear_jitter_m": 0.533788,
+        "lead_jitter_m": -0.541809
+      },
+      "contexts": [
+        {
+          "id": "m22mw19_tight",
+          "base_group": "m22mw19",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 98.687893,
+          "right_brake_phase_s": 0.043791,
+          "right_rear_delta_m": -5.466212,
+          "right_lead_delta_m": 3.4581910000000002
+        },
+        {
+          "id": "m22mw19_open",
+          "base_group": "m22mw19",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 98.687893,
+          "right_brake_phase_s": 0.043791,
+          "right_rear_delta_m": -24.466212,
+          "right_lead_delta_m": 13.458191
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw21",
+        "split": "development",
+        "ego_speed_kmh": 103.254363,
+        "right_brake_phase_s": -0.056311,
+        "rear_jitter_m": -0.705502,
+        "lead_jitter_m": 0.938206
+      },
+      "contexts": [
+        {
+          "id": "m22mw21_tight",
+          "base_group": "m22mw21",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 103.254363,
+          "right_brake_phase_s": -0.056311,
+          "right_rear_delta_m": -6.705502,
+          "right_lead_delta_m": 4.938206
+        },
+        {
+          "id": "m22mw21_open",
+          "base_group": "m22mw21",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 103.254363,
+          "right_brake_phase_s": -0.056311,
+          "right_rear_delta_m": -25.705502,
+          "right_lead_delta_m": 14.938206
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw23",
+        "split": "development",
+        "ego_speed_kmh": 99.528483,
+        "right_brake_phase_s": 0.046033,
+        "rear_jitter_m": -1.25782,
+        "lead_jitter_m": -0.45966
+      },
+      "contexts": [
+        {
+          "id": "m22mw23_tight",
+          "base_group": "m22mw23",
+          "split": "development",
+          "variant": "tight",
+          "ego_speed_kmh": 99.528483,
+          "right_brake_phase_s": 0.046033,
+          "right_rear_delta_m": -7.25782,
+          "right_lead_delta_m": 3.54034
+        },
+        {
+          "id": "m22mw23_open",
+          "base_group": "m22mw23",
+          "split": "development",
+          "variant": "open",
+          "ego_speed_kmh": 99.528483,
+          "right_brake_phase_s": 0.046033,
+          "right_rear_delta_m": -26.25782,
+          "right_lead_delta_m": 13.54034
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw02",
+        "split": "confirmation",
+        "ego_speed_kmh": 103.749052,
+        "right_brake_phase_s": -0.02579,
+        "rear_jitter_m": 0.681191,
+        "lead_jitter_m": -0.850768
+      },
+      "contexts": [
+        {
+          "id": "m22mw02_tight",
+          "base_group": "m22mw02",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 103.749052,
+          "right_brake_phase_s": -0.02579,
+          "right_rear_delta_m": -5.318809,
+          "right_lead_delta_m": 3.149232
+        },
+        {
+          "id": "m22mw02_open",
+          "base_group": "m22mw02",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 103.749052,
+          "right_brake_phase_s": -0.02579,
+          "right_rear_delta_m": -24.318809,
+          "right_lead_delta_m": 13.149232
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw08",
+        "split": "confirmation",
+        "ego_speed_kmh": 96.325985,
+        "right_brake_phase_s": 0.095833,
+        "rear_jitter_m": -1.357208,
+        "lead_jitter_m": 0.53791
+      },
+      "contexts": [
+        {
+          "id": "m22mw08_tight",
+          "base_group": "m22mw08",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 96.325985,
+          "right_brake_phase_s": 0.095833,
+          "right_rear_delta_m": -7.357208,
+          "right_lead_delta_m": 4.53791
+        },
+        {
+          "id": "m22mw08_open",
+          "base_group": "m22mw08",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 96.325985,
+          "right_brake_phase_s": 0.095833,
+          "right_rear_delta_m": -26.357208,
+          "right_lead_delta_m": 14.53791
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw09",
+        "split": "confirmation",
+        "ego_speed_kmh": 96.975185,
+        "right_brake_phase_s": -0.131703,
+        "rear_jitter_m": -1.434969,
+        "lead_jitter_m": 0.313084
+      },
+      "contexts": [
+        {
+          "id": "m22mw09_tight",
+          "base_group": "m22mw09",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 96.975185,
+          "right_brake_phase_s": -0.131703,
+          "right_rear_delta_m": -7.434969,
+          "right_lead_delta_m": 4.313084
+        },
+        {
+          "id": "m22mw09_open",
+          "base_group": "m22mw09",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 96.975185,
+          "right_brake_phase_s": -0.131703,
+          "right_rear_delta_m": -26.434969,
+          "right_lead_delta_m": 14.313084
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw10",
+        "split": "confirmation",
+        "ego_speed_kmh": 96.040832,
+        "right_brake_phase_s": 0.075552,
+        "rear_jitter_m": -0.485023,
+        "lead_jitter_m": 0.24312
+      },
+      "contexts": [
+        {
+          "id": "m22mw10_tight",
+          "base_group": "m22mw10",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 96.040832,
+          "right_brake_phase_s": 0.075552,
+          "right_rear_delta_m": -6.485023,
+          "right_lead_delta_m": 4.24312
+        },
+        {
+          "id": "m22mw10_open",
+          "base_group": "m22mw10",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 96.040832,
+          "right_brake_phase_s": 0.075552,
+          "right_rear_delta_m": -25.485022999999998,
+          "right_lead_delta_m": 14.24312
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw14",
+        "split": "confirmation",
+        "ego_speed_kmh": 101.828019,
+        "right_brake_phase_s": 0.033025,
+        "rear_jitter_m": 0.361203,
+        "lead_jitter_m": 0.588362
+      },
+      "contexts": [
+        {
+          "id": "m22mw14_tight",
+          "base_group": "m22mw14",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 101.828019,
+          "right_brake_phase_s": 0.033025,
+          "right_rear_delta_m": -5.638797,
+          "right_lead_delta_m": 4.588362
+        },
+        {
+          "id": "m22mw14_open",
+          "base_group": "m22mw14",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 101.828019,
+          "right_brake_phase_s": 0.033025,
+          "right_rear_delta_m": -24.638797,
+          "right_lead_delta_m": 14.588362
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw15",
+        "split": "confirmation",
+        "ego_speed_kmh": 98.455744,
+        "right_brake_phase_s": -0.113231,
+        "rear_jitter_m": -1.884282,
+        "lead_jitter_m": 0.692156
+      },
+      "contexts": [
+        {
+          "id": "m22mw15_tight",
+          "base_group": "m22mw15",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 98.455744,
+          "right_brake_phase_s": -0.113231,
+          "right_rear_delta_m": -7.884282,
+          "right_lead_delta_m": 4.692156
+        },
+        {
+          "id": "m22mw15_open",
+          "base_group": "m22mw15",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 98.455744,
+          "right_brake_phase_s": -0.113231,
+          "right_rear_delta_m": -26.884282,
+          "right_lead_delta_m": 14.692156
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw16",
+        "split": "confirmation",
+        "ego_speed_kmh": 101.473345,
+        "right_brake_phase_s": 0.00293,
+        "rear_jitter_m": -1.33364,
+        "lead_jitter_m": -0.539152
+      },
+      "contexts": [
+        {
+          "id": "m22mw16_tight",
+          "base_group": "m22mw16",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 101.473345,
+          "right_brake_phase_s": 0.00293,
+          "right_rear_delta_m": -7.33364,
+          "right_lead_delta_m": 3.460848
+        },
+        {
+          "id": "m22mw16_open",
+          "base_group": "m22mw16",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 101.473345,
+          "right_brake_phase_s": 0.00293,
+          "right_rear_delta_m": -26.33364,
+          "right_lead_delta_m": 13.460848
+        }
+      ]
+    },
+    {
+      "base": {
+        "id": "m22mw17",
+        "split": "confirmation",
+        "ego_speed_kmh": 98.120601,
+        "right_brake_phase_s": -0.012776,
+        "rear_jitter_m": 0.467776,
+        "lead_jitter_m": 0.314912
+      },
+      "contexts": [
+        {
+          "id": "m22mw17_tight",
+          "base_group": "m22mw17",
+          "split": "confirmation",
+          "variant": "tight",
+          "ego_speed_kmh": 98.120601,
+          "right_brake_phase_s": -0.012776,
+          "right_rear_delta_m": -5.532224,
+          "right_lead_delta_m": 4.314912
+        },
+        {
+          "id": "m22mw17_open",
+          "base_group": "m22mw17",
+          "split": "confirmation",
+          "variant": "open",
+          "ego_speed_kmh": 98.120601,
+          "right_brake_phase_s": -0.012776,
+          "right_rear_delta_m": -24.532224,
+          "right_lead_delta_m": 14.314912
+        }
+      ]
+    }
+  ],
+  "group_selection": "All 8 TRAIN and development groups; first 8 confirmation group IDs, chosen before successor collection.",
+  "prefixes": [
+    "cue/B",
+    "cue/BR"
+  ],
+  "post_action_observation_s": [
+    0.4,
+    0.8
+  ],
+  "library": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "duration": 1.6,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "duration": 1.8,
+        "stage": 0.2,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "B_g074",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.74,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "F_g09_h155",
+      "family": "F",
+      "parameters": {
+        "brake_g": 0.9,
+        "duration": 1.8,
+        "stage": 0.4,
+        "headway": 1.55,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "R_g088_d23",
+      "family": "R",
+      "parameters": {
+        "brake_g": 0.88,
+        "duration": 2.3,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "BR_g088_s055_d225",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 0.88,
+        "duration": 2.25,
+        "stage": 0.55,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "L_g088_d235",
+      "family": "L",
+      "parameters": {
+        "brake_g": 0.88,
+        "duration": 2.35,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "RA_g088_d245",
+      "family": "RA",
+      "parameters": {
+        "brake_g": 0.88,
+        "duration": 2.45,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    },
+    {
+      "id": "RA_g08_d20",
+      "family": "RA",
+      "parameters": {
+        "brake_g": 0.8,
+        "duration": 2.0,
+        "stage": 0.4,
+        "headway": 1.2,
+        "secondary_response": true
+      }
+    }
+  ],
+  "continuation_ids": {
+    "train": [
+      "B_g06",
+      "B",
+      "R_d16",
+      "R",
+      "BR_s02_d18",
+      "BR"
+    ],
+    "development": [
+      "B_g06",
+      "B",
+      "R_d16",
+      "R",
+      "BR_s02_d18",
+      "BR"
+    ],
+    "confirmation": [
+      "B",
+      "R",
+      "BR",
+      "B_g074",
+      "R_g088_d23",
+      "BR_g088_s055_d225"
+    ]
+  },
+  "continuation_initialization": {
+    "relative_lateral_start": true,
+    "lane_hold": "Nearest of -3.5, 0, +3.5 to delivered ego lateral position at query; ties choose first.",
+    "note": "The shared causal binding rule is part of each program. The executed bound descriptor is logged; the pending queue and tracker are carried."
+  },
+  "executions": {
+    "train": 64,
+    "development": 64,
+    "total": 128
+  },
+  "independent_base_groups": 24,
+  "paired_variants_per_group": 2,
+  "singleton_world": true,
+  "expansion_over_unpaired_E2": 576,
+  "evidence_budget_gib": 3.0,
+  "scientific_fit_credit": 0,
+  "query_rule": "Actual control authority plus 0.4/0.8 seconds of uninterrupted feedback, snapped to the original cue-relative 10Hz cadence; measured actuation and state change required.",
+  "label_rule": "Separate committed dynamic, remaining dynamic, and original 28s terminal constraints. Earlier violations retained and mask admission/learning; never copied to every future query.",
+  "history_rule": "Exact full physical/public/controller/queue prefix across all six branches; no state reset, horizon extension, or queue clearing.",
+  "design_context": "Initial TRAIN reference outcomes and six excluded engineering trajectories were available. No successor outcome from these groups was inspected to select groups, times, or policies.",
+  "confirmation_locked": true,
+  "held_scope": "Three held parameterizations plus three common controls; composition transfer remains a separate mandatory study.",
+  "added_control": {
+    "id": "RA_g08_d20",
+    "family": "RA",
+    "parameters": {
+      "brake_g": 0.8,
+      "duration": 2.0,
+      "stage": 0.4,
+      "headway": 1.2,
+      "secondary_response": true
+    }
+  }
+}

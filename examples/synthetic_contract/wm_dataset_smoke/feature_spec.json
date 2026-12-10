@@ -1,0 +1,883 @@
+{
+  "sequence_source": "teammate_rcx",
+  "sequence_files": "sequences/teammate_rcx__<CASE>__<NNN>.npz: at most 200 runs each, in run_id order; key <run_id>/<array> (run.sequence_file, run.sequence_key)",
+  "arrays": {
+    "t": {
+      "unit": "s",
+      "role": "input",
+      "note": "seconds from the first tick",
+      "shape": "[T]",
+      "columns": [
+        "sim_time"
+      ]
+    },
+    "ego": {
+      "unit": [
+        "m/s",
+        "m/s2",
+        "m/s2",
+        "deg",
+        "m"
+      ],
+      "role": "input",
+      "note": "accel_lat_f is the 0.2 s trailing mean, recorded by both engines; spec amendment (k), units correction: ego_yaw_rel and every yaw_rel are in degrees, positive = nose to the right of the road direction, as delivered. The v2 and v2.1 feature_spec.json named the unit rad; the values were degrees in those versions too",
+      "shape": "[T, 5]",
+      "channels": [
+        "speed",
+        "accel_long",
+        "accel_lat_f",
+        "ego_yaw_rel",
+        "ego_t"
+      ]
+    },
+    "actors_free": {
+      "unit": [
+        "m",
+        "m",
+        "m/s",
+        "m/s",
+        "deg",
+        "m",
+        "m"
+      ],
+      "role": "input",
+      "note": "role-free slots (spec amendments (i) and (j)), assigned tick by tick from that tick and earlier ones only: every visible actor that holds no slot gets the lowest free slot, in order of distance hypot(rel_s, rel_t), then |rel_s|, then the source name; an actor keeps its slot while visible and for RELEASE_S = 2.0 s after it was last visible (in ticks of the run's dt_s, rounded up), then the slot is free; when no slot is free, the slot whose actor has been out of view the longest (ties to the lowest slot) is given to the visible actor, and a slot whose actor is visible is never taken; an actor seen again after its slot was freed or taken is a new track. A slot index never changes within a track and is not computed from the actor's role. 0 where not visible",
+      "shape": "[T, 16, 7]",
+      "features": [
+        "rel_s",
+        "rel_t",
+        "rel_vs",
+        "rel_vt",
+        "yaw_rel",
+        "length",
+        "width"
+      ],
+      "reveals_role": false
+    },
+    "actor_free_visible": {
+      "unit": "0 or 1",
+      "role": "input",
+      "note": "1 where the slot's actor is visible at that tick",
+      "shape": "[T, 16]",
+      "reveals_role": false
+    },
+    "actor_free_new": {
+      "unit": "0 or 1",
+      "role": "input",
+      "note": "1 on the first tick of a track: a new actor entered the slot",
+      "shape": "[T, 16]",
+      "reveals_role": false
+    },
+    "action": {
+      "unit": [
+        "command [0, 1]",
+        "command [0, 1]",
+        "command [-1, 1]",
+        "0 or 1"
+      ],
+      "role": "input",
+      "note": "applied at that tick; hand_brake is 0 for Kent's engine (engine_notes)",
+      "shape": "[T, 4]",
+      "channels": [
+        "throttle",
+        "brake",
+        "steer",
+        "hand_brake"
+      ]
+    },
+    "valid": {
+      "unit": "0 or 1",
+      "role": "input",
+      "note": "1 for a real tick",
+      "shape": "[T]"
+    },
+    "policy_obs": {
+      "unit": "per column (policy_obs_columns)",
+      "role": "input",
+      "note": "spec amendment (k): the numeric obs_* columns of ego_observable.csv, the observation the policy itself was given, in the case's column order (policy_obs_columns), without the copies of the clock, the frame number and the absolute road position (policy_obs_excluded). Units follow summary.json units: angles in degrees where the delivery converted them (its angle_converted_from_rad list), rates in rad/s, Kent's per-RC obs_* angles otherwise in rad. True/False are 1/0; an empty cell, or a column the run does not have, is 0 with policy_obs_valid 0. Kent's engine reports nearby traffic, some of which has no seen_* column, through these columns",
+      "shape": "[T, N_case]"
+    },
+    "policy_obs_valid": {
+      "unit": "0 or 1",
+      "role": "mask",
+      "note": "0 where the policy_obs cell was empty or the run lacks the column",
+      "shape": "[T, N_case]",
+      "dtype": "uint8"
+    }
+  },
+  "units_note": "spec amendment (k), units correction: ego_yaw_rel and every yaw_rel are in degrees, positive = nose to the right of the road direction, as delivered. The v2 and v2.1 feature_spec.json named the unit rad; the values were degrees in those versions too",
+  "cue_note": "the cue is delivered to the controller (Q15) and the decision point is the cue tick, so cue_delivered would be 0 over the whole history: no array is added",
+  "engine_notes": {
+    "victor": {
+      "action": "hand_brake as recorded",
+      "decisions": "one decisions.jsonl record per tick",
+      "sim_time": "the CARLA clock",
+      "pass_rule_id": "victor-v1"
+    },
+    "kent": {
+      "action": "hand_brake is 0 (the engine records none)",
+      "decisions": "one decisions.jsonl record every second tick; the pending record of a history is the one whose frame is the largest not after the frame of its last tick",
+      "sim_time": "0 at the end of the pre-roll",
+      "pass_rule_id": "kent-v1"
+    }
+  },
+  "policy_obs_columns": {
+    "RC01": [
+      "obs_v",
+      "obs_cue"
+    ],
+    "RC10": [
+      "obs_ego_v",
+      "obs_hazard",
+      "obs_La0_present",
+      "obs_La0_dx"
+    ]
+  },
+  "policy_obs_excluded": {
+    "obs_t": "the CARLA clock (sim_time)",
+    "obs_frame": "the CARLA frame number (frame)",
+    "obs_s": "the absolute road position (ego_s)"
+  },
+  "run_fields": {
+    "run_id": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "source": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "case": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "scene_id": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "scenario": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "theta_s": {
+      "unit": "per key",
+      "role": "reference_only",
+      "note": "scene parameters: hidden simulator state, never a model input"
+    },
+    "world": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "town": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "policy_family": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the policy_descriptor one-hot carries it"
+    },
+    "policy_name": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "policy_kind": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "theta_p": {
+      "unit": "per key",
+      "role": "reference_only",
+      "note": "raw policy parameters; the policy_descriptor carries them"
+    },
+    "label": {
+      "unit": null,
+      "role": "target",
+      "note": "PASS / FAIL / INVALID, from CARLA"
+    },
+    "fail_reason": {
+      "unit": null,
+      "role": "target",
+      "note": "the source's failure reason text"
+    },
+    "contact": {
+      "unit": null,
+      "role": "target"
+    },
+    "margin_norm": {
+      "unit": "dimensionless",
+      "role": "target",
+      "note": "Fred only"
+    },
+    "terminal_ok": {
+      "unit": null,
+      "role": "target",
+      "note": "set for all three sources (spec amendment (g)): true when the run reached its end phase and every evaluated end condition held (every PASS, and a FAIL that missed a clearance or limit without a contact); false when the run ended at a contact or an evaluated end condition failed; null when the run is INVALID, has no margin, or no end condition was evaluated"
+    },
+    "in_noise_band": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "min_clearance_m": {
+      "unit": "m",
+      "role": "target"
+    },
+    "metrics": {
+      "unit": "per key",
+      "role": "reference_only"
+    },
+    "surrogate": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the source's own prediction"
+    },
+    "commands": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "superseded": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "in_default_set": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "has_telemetry": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "telemetry_file": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "telemetry_key": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "n_steps": {
+      "unit": "ticks",
+      "role": "reference_only"
+    },
+    "dt_s": {
+      "unit": "s",
+      "role": "reference_only"
+    },
+    "cue_step": {
+      "unit": "tick index",
+      "role": "reference_only"
+    },
+    "split": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "split_group": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "provenance": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "base_scenario": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "split_strict": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "policy_descriptor": {
+      "unit": "per slot",
+      "role": "input",
+      "note": "values and mask in the order of policy_descriptor.names. The slot speed_target_mps means different speeds per family (a slow-down or target speed, or a speed floor); on the teammate_rcx runs of Victor's engine it equals the scene's ego speed (policy.v_target): an observable scene value, not a searched parameter. Kent's options.* policies have no named slot: their searched parameters fill family_param_1..10"
+    },
+    "margin_signed": {
+      "unit": "dimensionless",
+      "role": "target",
+      "note": "see margin_definition; >= 0 supported, < 0 refuted"
+    },
+    "constraint_margins": {
+      "unit": "per constraint",
+      "role": "target",
+      "note": "per constraint. teammate_rcx (spec amendment (k)): one entry per delivered constraint in the delivered order: kind, unit, measured, required as delivered, and either margin (numeric: slack = measured - required for >=, required - measured for <=; m: slack / 5.0, m/s2: slack / required, fraction of the budget: slack; it passed when margin >= 0) or value (yes/no: passed). Other sources: value, required, margin (unclipped), unit. Keys that start with '_' are markers, not constraints: _unclipped_min holds the unclipped smallest margin when margin_signed was clipped to [-1, 1]; _ended_at_contact marks an older-source run that ended at a contact"
+    },
+    "validity": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "filter: train on valid runs"
+    },
+    "checks": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "has_sequence": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "sequence_file": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "sequence_key": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "decision_step": {
+      "unit": "tick index",
+      "role": "input",
+      "note": "the decision history is [:decision_step]; teammate_rcx (spec amendment (k)): the same for every run of a history, its smallest cue tick, else the end of the pre-roll (Kent's engine), else null (the full sequence, no decision point)"
+    },
+    "history_id": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "limiting_constraint": {
+      "unit": null,
+      "role": "target",
+      "note": "spec amendment (i): the constraint_margins key (keys starting with '_' excluded) whose margin is the smallest, the constraint that sets margin_signed (before clipping); when an evaluated yes/no end condition failed (margin_signed -1.0, terminal_ok false without a contact), the name of the failed condition. Ties go to the first such key in stored order. Null when margin_signed is null, and null on every fred_scenariorunner run, whose records keep only the combined margin"
+    },
+    "history_s": {
+      "unit": "s",
+      "role": "reference_only",
+      "note": "decision_step x dt_s: the length of the decision history; null without a sequence"
+    },
+    "short_history": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "history_s < MIN_HISTORY_S = 5.0 s, the world-model owner's preferred shortest history: a flag, not an exclusion; null without a sequence"
+    },
+    "actor_free_excluded": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "actors left out of actors_free because more than K_FREE actors were visible at that tick (spec amendment (j)): [{actor, first_tick}], each actor once with the first tick it was left out; null without a sequence"
+    },
+    "actor_free_tracks": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "every track of actors_free, for auditing: [{slot, actor, first_tick, last_tick}] (actor: the source's actor name; last_tick: the track's last visible tick); null without a sequence"
+    },
+    "engine": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "victor or kent, from pass_rule_id"
+    },
+    "pass_rule_id": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "victor-v1: the raw limits; kent-v1: a margin of 0.05 above each reserve (clearance reserve 0.5 m). Labels are never recomputed"
+    },
+    "role": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's batch role (search, seeds, long_history, ...)"
+    },
+    "batch": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's batch; repeats are <batch>/repeats"
+    },
+    "source_history_id": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "scene.history_id as delivered (history_id adds the keys that split it)"
+    },
+    "hidden_world": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "scene.hidden_world as delivered (world is its name)"
+    },
+    "hidden_settings": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the scene parameters the delivery declares hidden at the decision"
+    },
+    "source_uid": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "site": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "source_split": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "Kent's own split by site (train / heldout); not used for split"
+    },
+    "contact_detail": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's first-contact record (R9)"
+    },
+    "first_violated_constraint": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's first violated constraint (R9)"
+    },
+    "derived_cases": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the derived cases (RC02, RC17, RC20) that list this run (views.json)"
+    },
+    "decision_step_source": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "cue (the run's own cue tick), act (the run's own first policy tick, before any cue), history (another run's of its history), preroll_end (no run of the history has a cue: the end of the pre-roll), or null"
+    },
+    "source_short_history": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's own flag (recorded history before the cue < 3.0 s); short_history uses 5.0 s"
+    }
+  },
+  "profile_fields": {
+    "history_id": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "source": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "case": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "scene_id": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the first of scene_ids"
+    },
+    "scene_ids": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "every scene of the matched decision history"
+    },
+    "hidden_params": {
+      "unit": "per key",
+      "role": "reference_only",
+      "note": "the declared hidden settings of the history's runs that vary in it: key to its sorted values"
+    },
+    "base_scenario": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "worlds_compatible": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "decision_time_s": {
+      "unit": "s",
+      "role": "reference_only"
+    },
+    "alignment": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "status (aligned / misaligned / unverified, from the runs that are not role seeds), max_abs_diff per compared quantity (speed m/s, ego_t m, rel_s m, rel_t m, rel_vs m/s, rel_vt m/s, visibility 0 or 1, action and pending_commands command units, dt s; actors compared per source actor name; pending_commands is over the commands both runs have, null when none), n_runs_compared, n_runs_with_pending, window_ticks (shortest compared window in ticks, null when unverified), pending_count_differs (null when no pending record was compared), repeats_max_abs_diff (the same quantities over the role seeds runs, whose shifted starts exceed the position tolerance by design; null when there is none). A history whose hidden worlds differ before the decision point is split first (spec amendment (l)); what is still misaligned after that is kept and flagged"
+    },
+    "history_ref": {
+      "unit": null,
+      "role": "input",
+      "note": "a run whose sequence holds the decision history"
+    },
+    "entries": {
+      "unit": null,
+      "role": "target",
+      "note": "per policy: policy_descriptor (input), margin_robust and status (targets)"
+    },
+    "n_supported": {
+      "unit": "count",
+      "role": "target"
+    },
+    "n_refuted": {
+      "unit": "count",
+      "role": "target"
+    },
+    "n_unresolved": {
+      "unit": "count",
+      "role": "target"
+    },
+    "recoverable_in_library": {
+      "unit": null,
+      "role": "target",
+      "note": "derived, not the main target"
+    },
+    "split": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "split_strict": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "history_s": {
+      "unit": "s",
+      "role": "reference_only",
+      "note": "the history_ref run's history_s (spec amendment (i)); null without a history_ref"
+    },
+    "source_history_id": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the delivery's scene.history_id of the history's runs"
+    },
+    "observed_group": {
+      "unit": "index",
+      "role": "reference_only",
+      "note": "spec amendment (l): k when the history is group k of a history whose hidden worlds the pre-decision window tells apart; null when it was not split"
+    },
+    "split_from": {
+      "unit": null,
+      "role": "reference_only",
+      "note": "the history id before that split; null when it was not split"
+    }
+  },
+  "entry_fields": {
+    "policy_name": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "policy_family": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "policy_descriptor": {
+      "unit": "per slot",
+      "role": "input",
+      "note": "values and mask in the order of policy_descriptor.names. The slot speed_target_mps means different speeds per family (a slow-down or target speed, or a speed floor); on the teammate_rcx runs of Victor's engine it equals the scene's ego speed (policy.v_target): an observable scene value, not a searched parameter. Kent's options.* policies have no named slot: their searched parameters fill family_param_1..10"
+    },
+    "margins_by_world": {
+      "unit": "dimensionless",
+      "role": "target",
+      "note": "per compatible world: the smallest margin_signed over its valid runs; null when the world is inconclusive (no such run, or repeats that disagree in sign; the run margins stay reachable through run_ids)"
+    },
+    "margin_robust": {
+      "unit": "dimensionless",
+      "role": "target",
+      "note": "the history-level target: smallest over the conclusive worlds; only an upper bound on the robust margin when margin_robust_complete is false"
+    },
+    "status": {
+      "unit": null,
+      "role": "target",
+      "note": "supported / refuted / unresolved"
+    },
+    "run_ids": {
+      "unit": null,
+      "role": "reference_only"
+    },
+    "n_repeats": {
+      "unit": "count",
+      "role": "reference_only",
+      "note": "the largest number of valid runs with a margin in one world"
+    },
+    "worlds_missing": {
+      "unit": null,
+      "role": "target",
+      "note": "compatible worlds without a conclusive value"
+    },
+    "margin_robust_complete": {
+      "unit": null,
+      "role": "mask",
+      "note": "spec amendment (i): true when every compatible world has a conclusive value (worlds_missing is empty). When false, margin_robust is kept but is only an upper bound on the robust margin (the smallest over the worlds that have a value): use this as the mask of a regression loss on margin_robust; status is the classification target in every case"
+    }
+  },
+  "library_kind": {
+    "fred_scenariorunner": {
+      "kind": "fixed",
+      "note": "one fixed library of policies is run in every history, so recoverable_in_library = false means every library policy was refuted"
+    },
+    "teammate_search": {
+      "kind": "searched_candidates",
+      "note": "the policies are the few candidates a search that knew the scene's hidden values executed per scene, so recoverable_in_library = false means no witness was found, not a library-exhaustive refutation"
+    },
+    "teammate_rcx": {
+      "kind": "searched_candidates",
+      "note": "the policies are the few candidates a search that knew the scene's hidden values executed per scene, so recoverable_in_library = false means no witness was found, not a library-exhaustive refutation"
+    }
+  },
+  "policy_descriptor": {
+    "names": [
+      "t_intervene_s",
+      "brake_1",
+      "stage_1_s",
+      "brake_2",
+      "surge_accel",
+      "lat_target_m",
+      "lc_time_s",
+      "trigger_ttc_s",
+      "trigger_gap_m",
+      "speed_target_mps",
+      "family_param_1",
+      "family_param_2",
+      "family_param_3",
+      "family_param_4",
+      "family_param_5",
+      "family_param_6",
+      "family_param_7",
+      "family_param_8",
+      "family_param_9",
+      "family_param_10",
+      "brake_unit_is_fraction",
+      "family=options.brake:brake",
+      "family=options.keep:keep",
+      "family=profile_policy:brake",
+      "family=profile_policy:two_stage"
+    ],
+    "families": [
+      "options.brake:brake",
+      "options.keep:keep",
+      "profile_policy:brake",
+      "profile_policy:two_stage"
+    ]
+  },
+  "policy_descriptor_fields": {
+    "names": {
+      "t_intervene_s": {
+        "meaning": "when the policy starts to act. Teammate sources: the delay d0 (profile policies) or the reaction time t_react (teammate_rcx escape) after the decision point; fred_scenariorunner: the N of an enter_at_<N>s name, else the time (decision_t) of the first recorded command",
+        "unit": "s",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "brake_1": {
+        "meaning": "the first braking level (teammate: a1, a_max or a_react; teammate_rcx escape: a_brake; fred_scenariorunner: brake_frac, wait_brake_frac or trunk_brake, a number in the name, or 1.0 when the first command brakes)",
+        "unit": "m/s2 when brake_unit_is_fraction is 0 (teammate sources), a brake command fraction in [0, 1] when it is 1 (fred_scenariorunner)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "stage_1_s": {
+        "meaning": "how long the first braking level is held before the second (teammate: t1 below 90 s; fred_scenariorunner: brake_<N>s_then_ in the name, assume_left_after or brake_s)",
+        "unit": "s",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "brake_2": {
+        "meaning": "the second braking level; masked when the policy has no second stage (teammate: a2; fred_scenariorunner: branch_brake)",
+        "unit": "m/s2 when brake_unit_is_fraction is 0 (teammate sources), a brake command fraction in [0, 1] when it is 1 (fred_scenariorunner)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "surge_accel": {
+        "meaning": "the forward acceleration of a surge, when positive (teammate: a0 or surge_acc)",
+        "unit": "m/s2",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "lat_target_m": {
+        "meaning": "the lateral target offset (teammate_rcx escape:lane_change: policy.esc_dir x policy.lane_w; fred_scenariorunner: the first command's lat_target, masked for 0 and for the families that choose the side from what they observe)",
+        "unit": "m",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "lc_time_s": {
+        "meaning": "the duration of the lane change or of the return (teammate commit: t_lc; teammate abort: t_ret; teammate_rcx escape: t_lc; fred_scenariorunner: lc_time or _lc<N> in the name)",
+        "unit": "s",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "trigger_ttc_s": {
+        "meaning": "the time-to-collision that triggers the policy (teammate abort: ttc_abort; fred_scenariorunner: back_t)",
+        "unit": "s",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "trigger_gap_m": {
+        "meaning": "the gap that triggers the policy (teammate abort: gap_abort, zone or d_react; fred_scenariorunner: front_m)",
+        "unit": "m",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "speed_target_mps": {
+        "meaning": "a speed the policy aims at, which differs per family: a slow-down or target speed (teammate: v_slow or v_target), or a speed floor (fred_scenariorunner: v_floor). On every teammate_rcx run it equals the scene's ego speed (policy.v_target)",
+        "unit": "m/s",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_1": {
+        "meaning": "the family's searched parameter number 1 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 1 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_2": {
+        "meaning": "the family's searched parameter number 2 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 2 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_3": {
+        "meaning": "the family's searched parameter number 3 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 3 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_4": {
+        "meaning": "the family's searched parameter number 4 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 4 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_5": {
+        "meaning": "the family's searched parameter number 5 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 5 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_6": {
+        "meaning": "the family's searched parameter number 6 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 6 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_7": {
+        "meaning": "the family's searched parameter number 7 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 7 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_8": {
+        "meaning": "the family's searched parameter number 8 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 8 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_9": {
+        "meaning": "the family's searched parameter number 9 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 9 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "family_param_10": {
+        "meaning": "the family's searched parameter number 10 without a named slot: the theta_p key that feature_spec.json family_param_names lists at position 10 for the run's family",
+        "unit": "the unit of that theta_p key (per family)",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      },
+      "brake_unit_is_fraction": {
+        "meaning": "1 when brake_1 and brake_2 are brake command fractions (fred_scenariorunner), 0 when they are decelerations in m/s2 (teammate sources)",
+        "unit": "0 or 1",
+        "scaling": "raw, not normalized",
+        "missing": "0 with mask 0"
+      }
+    },
+    "family_one_hot": {
+      "meaning": "family=<family>: a one-hot over feature_spec.json policy_descriptor.families, after the named slots; 1 for the run's policy_family, else 0",
+      "unit": "0 or 1",
+      "scaling": "raw, not normalized",
+      "missing": "never missing: mask 1 on every family slot"
+    },
+    "note": "every run starts its candidate policy fresh at the decision point, so this data has no continuing-versus-restarting or pending-command state to record for a policy"
+  },
+  "family_param_names": {
+    "options.brake:brake": [
+      "b_frac",
+      "off"
+    ],
+    "options.keep:keep": [],
+    "profile_policy:brake": [],
+    "profile_policy:two_stage": []
+  },
+  "assumptions": [
+    {
+      "name": "PHYSICS_ENVELOPE_CAP_MPS2",
+      "value": 9.81,
+      "unit": "m/s2",
+      "cases": [
+        "RC01",
+        "RC05"
+      ],
+      "origin": "RC13's stated braking cap (rc13_carla/004_dart2@20_pre_slow_best), applied to the peak filtered planar acceleration after the cue; RC01/RC05 reasons name a physics envelope without a number",
+      "status": "assumed, unconfirmed with the teammate"
+    },
+    {
+      "name": "STOP_SPEED_MPS",
+      "value": 0.1,
+      "unit": "m/s",
+      "cases": [
+        "RC09"
+      ],
+      "origin": "mining/margin.py MarginConfigV2.stop_speed (also RC01 scenario hold_speed); the final speed must be at or below it for 'stopped'",
+      "status": "assumed, unconfirmed with the teammate"
+    },
+    {
+      "name": "RC05_IN_LANE_FRACTION",
+      "value": 0.5,
+      "unit": "lane_w",
+      "cases": [
+        "RC05"
+      ],
+      "origin": "returned_to_lane holds when abs(final ego_t) < this fraction of scenario lane_w (the lane half-width); the source's own tolerance and its stability test are unknown",
+      "status": "assumed, unconfirmed with the teammate"
+    }
+  ],
+  "margin_definition": {
+    "teammate_search": "proposed",
+    "teammate_rcx": "delivered_constraints",
+    "fred_scenariorunner": "pdf_margin"
+  },
+  "sequence_missing": {
+    "teammate_search": "old run format: what the ego observed and the true state are not separated in telemetry.csv; the teammate re-ran these cases in the new format (teammate_rcx)",
+    "fred_scenariorunner": "the records store no per-tick data",
+    "teammate_rcx": "superseded and INVALID runs, runs without tables and runs that end before the decision point (check ended_before_decision) have no sequence"
+  },
+  "reference_only_columns": {
+    "ego_observable.csv": [
+      "frame",
+      "phase",
+      "a_req",
+      "a_req_clipped",
+      "t_des",
+      "t_since_cue",
+      "contact",
+      "ego_s",
+      "accel_lat",
+      "accel_long_f",
+      "accel_planar_f",
+      "yaw_rate",
+      "r_req"
+    ],
+    "ground_truth.csv": [
+      "*"
+    ],
+    "decisions.jsonl": [
+      "*"
+    ]
+  },
+  "hidden_params": {
+    "RC01": {
+      "hidden_settings": [
+        []
+      ],
+      "split_keys": {},
+      "varies_within_history": [
+        "seed"
+      ],
+      "undeclared_varying": [],
+      "observable_before_decision": {
+        "histories_split": 0,
+        "histories_after_split": 0,
+        "settings": {}
+      }
+    },
+    "RC10": {
+      "hidden_settings": [
+        [
+          "spin",
+          "t_reveal"
+        ]
+      ],
+      "split_keys": {
+        "rear": 1
+      },
+      "varies_within_history": [
+        "spin",
+        "t_reveal"
+      ],
+      "undeclared_varying": [],
+      "observable_before_decision": {
+        "histories_split": 0,
+        "histories_after_split": 0,
+        "settings": {}
+      }
+    }
+  }
+}

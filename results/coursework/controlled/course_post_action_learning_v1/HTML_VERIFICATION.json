@@ -1,0 +1,215 @@
+{
+  "pass_": true,
+  "scope": "Cleanly extracted unmodified demo ZIP opened by file:// in local Linux Chrome with HTTP(S) blocked. All 18 view choices loaded metadata, sought to 8 seconds and played forward. Not a Mac Safari execution test.",
+  "archive_sha256": "024d89749c1ed1c40562a531a5761328d51f088b9f97ce047c3f2934ddb1719a",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/154.0.8037.97",
+    "revision": "@b510e9d7cd3a2fbd78d0ddc42234103206c5f78d",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+    "jsVersion": "15.4.80.20"
+  },
+  "checks": {
+    "rows": [
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 raw",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200534,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw/dashcam.mp4"
+      },
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 raw",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.195244,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw/overhead.mp4"
+      },
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 raw",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.196534,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw/conflict.mp4"
+      },
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 checked",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.199738,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked/dashcam.mp4"
+      },
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 checked",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200411,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked/overhead.mp4"
+      },
+      {
+        "case": "student m17 co00 occupied p0 post action equal label causal seed17 checked",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200713,
+        "status": "SUPPORTED | contact: false | progress: 226.6 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked/conflict.mp4"
+      },
+      {
+        "case": "baseline m17 co00 occupied p0 post action always B",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.198606,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_occupied_p0_post_action_always_B/dashcam.mp4"
+      },
+      {
+        "case": "baseline m17 co00 occupied p0 post action always B",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200556,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_occupied_p0_post_action_always_B/overhead.mp4"
+      },
+      {
+        "case": "baseline m17 co00 occupied p0 post action always B",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.196391,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_occupied_p0_post_action_always_B/conflict.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 raw",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.199014,
+        "status": "SUPPORTED | contact: false | progress: 491.7 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw/dashcam.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 raw",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200523,
+        "status": "SUPPORTED | contact: false | progress: 491.7 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw/overhead.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 raw",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.199364,
+        "status": "SUPPORTED | contact: false | progress: 491.7 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw/conflict.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 checked",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.19825,
+        "status": "SUPPORTED | contact: false | progress: 493.1 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked/dashcam.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 checked",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.201462,
+        "status": "SUPPORTED | contact: false | progress: 493.1 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked/overhead.mp4"
+      },
+      {
+        "case": "student m17 co00 open p0 post action equal label causal seed17 checked",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200706,
+        "status": "SUPPORTED | contact: false | progress: 493.1 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked/conflict.mp4"
+      },
+      {
+        "case": "baseline m17 co00 open p0 post action always B",
+        "view": "dashcam",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.198646,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_open_p0_post_action_always_B/dashcam.mp4"
+      },
+      {
+        "case": "baseline m17 co00 open p0 post action always B",
+        "view": "overhead",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200405,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_open_p0_post_action_always_B/overhead.mp4"
+      },
+      {
+        "case": "baseline m17 co00 open p0 post action always B",
+        "view": "conflict",
+        "width": 1920,
+        "height": 1080,
+        "duration": 28,
+        "playedTo": 8.200661,
+        "status": "SUPPORTED | contact: false | progress: 217.9 m | trajectory repeat verified: true",
+        "src": "file:///tmp/m17-offline-demo-6_behgwy/videos/baseline_m17_co00_open_p0_post_action_always_B/conflict.mp4"
+      }
+    ],
+    "images": [
+      {
+        "src": "SUMMARY.png",
+        "complete": true,
+        "width": 2560
+      }
+    ],
+    "links": [
+      "INTERPRETATION.md",
+      "SUPPORT_PROFILES.png",
+      "FINDINGS.md",
+      "results.json"
+    ],
+    "title": "Mission 17 \u2014 Recoverability"
+  },
+  "extraction": "/tmp/m17-offline-demo-6_behgwy",
+  "screenshots": {
+    "html_top.png": "1da332ad4347d1906f12574f0763c2f120d6d0c8bbcdfdf9039a8dfc5d5f67ba",
+    "html_video.png": "66ab6aaf93da755d466bdb2af23bc86a274cbc21cffe099a7a514efa2935be7a"
+  }
+}

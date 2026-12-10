@@ -1,0 +1,26 @@
+{
+  "status": "PASS_ORIGINAL_WORKERS_UNCHANGED_AND_STORAGE_FLOORS",
+  "workers": [
+    {
+      "pid": 162485,
+      "startticks": 28588390,
+      "args": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv-m07/bin/python -u -m course_mission22_full.lineage_world_campaign_v1 "
+    },
+    {
+      "pid": 2341023,
+      "startticks": 32822260,
+      "args": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv-m07/bin/python -u -m course_mission22_full.course_packed_runtime_handoff_v1 worker --module course_mission22_full.course_joint_campaign_v1 "
+    },
+    {
+      "pid": 2195626,
+      "startticks": 32139985,
+      "args": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv-m07/bin/python -B -u -m course_mission22_full.pooled_finite_runtime_v1 worker "
+    }
+  ],
+  "lexar_available_bytes": 201799503872,
+  "lexar_bytes_above_floor": 403621478.3999939,
+  "pedestrian_updates": 2432,
+  "pedestrian_required_updates": 8640,
+  "power_cap_w": 450,
+  "created_unix": 1796617864.2932873
+}

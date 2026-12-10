@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETE_DEVELOPMENT_SELECTION_AND_PROPOSAL_REASSESSMENT",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/RESEARCH_SCOPE_REASSESSMENT_V1.json": "1d899fce189391444b55dd6341add79dca6dd25b24eea2d0a2a74eb2e6973c12",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/docs/MISSION22_RESEARCH_SCOPE_REASSESSMENT.md": "fa6f2a1b075d681608624c65ba01a4ab79c50d14b25a3f97640165f479d6bf46",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/docs/MISSION22_MOTORWAY_TUNER_SELECTION.md": "1c1899f8a611177c2f74d1b2af38de0d8c70cb33a44689e6f139c5dee1e2b1c9",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_REGISTRATION_V1.json": "6362263d8f5dcd86015751d75fab44deebdb48e0935f9aa6660ccbdc8992f6ec",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_V1.json": "ca27cd29725b5003749d3af6a42ceef127df866a15598d462884e145a1a43a75",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_READBACK_V1.json": "b744b0b16797567d7e50fc00b8a7a5d91c9437610e5ad1c25b961b728d6165de",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_WORKER_HEALTH_V1.json": "8d7775fe8e5233c43dd5e87f336a5fb118c065917ee3d1b7f7ace2367338469c",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_QA_V1.json": "0e2ad665f29c38c77c4d68d83c25dc568c88b779a6b219f9355361b51976ac9e"
+  },
+  "contexts": 64,
+  "selection_cells": 28,
+  "verified_context_choices": 1792,
+  "checked_supported_contexts": 64,
+  "checked_progress_gap_m": 0.043852512905102614,
+  "imagination_changes_checked_targets": false,
+  "final_teacher_released": false,
+  "full_mission_complete": false,
+  "scientific_fit_credit": 0,
+  "created_unix": 1796617864.301118
+}

@@ -1,0 +1,8 @@
+{
+  "pass_all": true,
+  "query_frames_inspected": 18,
+  "later_external_frames_inspected": 6,
+  "summary_figure_inspected": true,
+  "observations": "All views contain the rendered street scene with no black or corrupted inspected frame. Native external cameras are wide context views; the paired physical-truth/delivered-track telemetry provides the pedestrian information detail. Full-stream decode and frame correspondence are separately verified in MEDIA_VERIFICATION.json.",
+  "recorded_unix": 1795100607.8606508
+}

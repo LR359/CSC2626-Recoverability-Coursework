@@ -1,0 +1,12 @@
+{
+ "entries": 9116,
+ "examples": [
+  [],
+  []
+ ],
+ "histories": 938,
+ "margin_robust_mismatches": 0,
+ "rule": "spec amendment (c), BAND 0.03, re-implemented in s04_profiles.py from runs_compact.csv",
+ "status_mismatches": 0,
+ "worlds_missing_mismatches": 0
+}

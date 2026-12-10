@@ -1,0 +1,121 @@
+{
+  "status": "PASS_ALL_20_REPAIRED_DIRECT_SAVED_RESULTS_AND_BUDGETS",
+  "verified_scientific_direct_fits": 20,
+  "full_mission_complete": false,
+  "completed_passes_each": 100,
+  "results_sha256": "cbc1abbd22f6256c93ee159355438b123ea53cf83a796378797b42b1d50f7791",
+  "registration_sha256": "6fe72119e718db41c6ea4f85dc5dbb709afe3b5ebc185dc475c29969b0092135",
+  "verifier_sha256": "009d156cdd33f3c98c1155b92790273e957016b17a8c5c8c28076098c99e90ea",
+  "fits": {
+    "C_101": {
+      "fit_sha256": "ab67e806af6630741c3b0b622af31cebabbe4d5bd425f73a3a140017ca2df4f4",
+      "predictions_sha256": "f09f2a2127b443ac2a4c247bb23240c807eed70a3a7ad97221f8ada2e39ab90e",
+      "all_panels_rebuilt": true
+    },
+    "C_11": {
+      "fit_sha256": "a0ac2857ef088ec29c981631d64694d0557bf3317f9b80546c2a5ec180313913",
+      "predictions_sha256": "c425f232e4850c7218f1822ad4e893c2ba414aae5c2abf9d42d142151dc07a47",
+      "all_panels_rebuilt": true
+    },
+    "C_23": {
+      "fit_sha256": "a820950bf070625568d21afff20b45aae40e7bc24cfdda74a4ab79c05001b269",
+      "predictions_sha256": "a859b0619c7c8cfca4a449b201608b235d47a249455541dbc8537567f2b4494c",
+      "all_panels_rebuilt": true
+    },
+    "C_47": {
+      "fit_sha256": "fd61a281c048e36237ebee124057433ae16746b75713032d0e13f674d8befd0e",
+      "predictions_sha256": "3b3f207bde1836792722eff13994e5de618e6a179b51c1b7ce19dc50e8284a3b",
+      "all_panels_rebuilt": true
+    },
+    "C_71": {
+      "fit_sha256": "93f6cbc65e0e8405254b334b64e684cc7e3d159fcf90d02ac3eb291a9d0376c9",
+      "predictions_sha256": "2757f4f3a756ce6c420c63ae212ea6c0b054fdfe7591e249dcbed156d56ec1cc",
+      "all_panels_rebuilt": true
+    },
+    "G_101": {
+      "fit_sha256": "9c291f81407b8498dbe268e564548f5ecb89a2e867a5caf89bad5a9432fdb670",
+      "predictions_sha256": "e67db0d34fa2c57ef6eae2b5e3a0fe79f655273aea9d4ef62e3f4836d08f541b",
+      "all_panels_rebuilt": true
+    },
+    "G_11": {
+      "fit_sha256": "8c5bc182fec3bca028bdaf2812ecc09860e7593622f071263eeb6d789cf7bc06",
+      "predictions_sha256": "44f06f96ede74ac14b68e3f5e596e1f8ee9cf1c5189614052e2ab72f022dbd8a",
+      "all_panels_rebuilt": true
+    },
+    "G_23": {
+      "fit_sha256": "fd80ad40d10ff27a8611d1e4d8e00454bab1d4a2e0d694b2cfd00b9136369b07",
+      "predictions_sha256": "611826e5af471cdfedd8f8297f20bc588a45aeb8a02145bcea65c4af2d9c7891",
+      "all_panels_rebuilt": true
+    },
+    "G_47": {
+      "fit_sha256": "3acd9b5a3a044e7b45b1009d079af7b33c6c716d88293acaee058317efd3e7f1",
+      "predictions_sha256": "24f9757d66aa048f39d61dbb35046cb6411ef354b853ac4367d6bdeb8b073709",
+      "all_panels_rebuilt": true
+    },
+    "G_71": {
+      "fit_sha256": "8ecaebf170b976869e779e4972383330f2138ca1b61a8dda50a8021b536552e1",
+      "predictions_sha256": "7fa26e120dad58d81c9deff59db691b5a7349bbcd572bf29de88602e61408d32",
+      "all_panels_rebuilt": true
+    },
+    "L_101": {
+      "fit_sha256": "650e93d268f33018e3327ee4f053618cace4e758a04570c4299d43e32f8b69c6",
+      "predictions_sha256": "868e24e3bda8a9d4a8c2efff07020f16fdd633ab07feda4ed605153cfc322e5a",
+      "all_panels_rebuilt": true
+    },
+    "L_11": {
+      "fit_sha256": "b1cc0ca152e941576216c9c66bf4f6e1a4bcd16da8ae89db3f4b1a46f7773267",
+      "predictions_sha256": "544d1558c8fe1b0ec1e43acbf1ad8797f6b813f1839259d4a5cd36e7f9f27468",
+      "all_panels_rebuilt": true
+    },
+    "L_23": {
+      "fit_sha256": "9a3702365ff6ac017ab8b32b99ef2c3dbd58021a1c33d904b3243e0a58fd5dd0",
+      "predictions_sha256": "af739217b08a6e85915dad1bd6d5b392bd18245fee8dda8c64c21a99a9cd209c",
+      "all_panels_rebuilt": true
+    },
+    "L_47": {
+      "fit_sha256": "3c556824102daa3bd925bb2c44c566dbae7041715575bc2bcfefc77053f216cb",
+      "predictions_sha256": "228d58d845da23d6f8a38b5562efe5adb781a55d8a6fbaeb9030eccfb360896a",
+      "all_panels_rebuilt": true
+    },
+    "L_71": {
+      "fit_sha256": "baaf56d9e5e5a99fe7dace62242094c4da98b91d68dcfbac2c6180fc304f4050",
+      "predictions_sha256": "a07300dc2fef99cf4cdd89b6d335171d5afd9cbf6f861c05c6c2e2260cbc835e",
+      "all_panels_rebuilt": true
+    },
+    "T_101": {
+      "fit_sha256": "0133e03849006f0e9e0bb1fa3dd678e134263c77f9720983779ee2d74293476a",
+      "predictions_sha256": "8f938507d6de3e11358411415c4c808e3d0fccdd94a824363f6be20ec1c02fd8",
+      "all_panels_rebuilt": true
+    },
+    "T_11": {
+      "fit_sha256": "61527b3bd350e3d845d09eb532d08e4cca88080aaf68af874dd19021e667de29",
+      "predictions_sha256": "7ad348792cca73f70d163ab964cbc324189146658195bf84d3a8873aa6b8882b",
+      "all_panels_rebuilt": true
+    },
+    "T_23": {
+      "fit_sha256": "d9c04a81702e9ce54989cb29eb40b401547951cca4f663c8f7146efa6d111cde",
+      "predictions_sha256": "cf5d426cb7de3b1c60187dade491cab1d5240d08023fc26104d844545c29ef00",
+      "all_panels_rebuilt": true
+    },
+    "T_47": {
+      "fit_sha256": "0edcb82e16ccb38f4c0184db112c97979733997247b8ab92aabb5be577287705",
+      "predictions_sha256": "6d7b76531bf8a492242d61b9bf4127f8f71a81b15797906da3feba3722e11709",
+      "all_panels_rebuilt": true
+    },
+    "T_71": {
+      "fit_sha256": "6453a9f9758f38dce224ba5477c99b7b1a76e188115068192e683be384be76ca",
+      "predictions_sha256": "781e04fcbbfcebe94fd7f0714130e1522ab5108f629782f55fac341e2ffd23c8",
+      "all_panels_rebuilt": true
+    }
+  },
+  "actual_profile_draws_total": 75555500,
+  "equal_seed_schedule_hashes": {
+    "11": "531878b5ebc3944ad07b8b42cb2dd2105626f7d5e479394c45314dfaa1f60385",
+    "23": "d980c50b155bf22317acb955e315fd1dc059003cd84df009793720174f83e203",
+    "47": "454b02a51db81d054502b3dcc53e80f848c259b1cb8063336d197ae090fea89d",
+    "71": "8ce3aa3a01578a777764febf5e836f70b0c4425f04024283087b3386bca1077a",
+    "101": "9bb512b3005b30f395b20de5e09a46a8558d16153fa33701147930be40945c21"
+  },
+  "independent_metrics_and_bootstrap": true,
+  "scope": "Independent CPU reconstruction of saved metrics, budgets, selection and hashes. Exact neural reload was performed by the frozen evaluator; this audit does not independently rerun GPU inference. Retrospective native evidence only; no fresh-driving or objective benefit claim."
+}

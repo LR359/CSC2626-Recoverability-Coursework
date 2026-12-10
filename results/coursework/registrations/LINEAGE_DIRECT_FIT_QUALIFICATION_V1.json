@@ -1,0 +1,68 @@
+{
+  "status": "PASS_FOUR_REPAIRED_CUDA_FITS_AND_ISOLATED_CHECKPOINT_SELECTION",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/qualify_lineage_direct_fit_v1.py": "756b446269f9b5fc06cbd4aa67a7bbd4b29311d3397954779ab03bcf45b059b6",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_runtime_v1.py": "65174ced86a542461b8880f10823826da63db768450cf4d7632b8c2c108f727f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_study_v1.py": "3471219550958ba1535fcf2631c6b9f5a6e2c9428a921cd690018a9a36e3ce5b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_reader_v1.py": "3854c1541aa58859b541c265e7c8f015ec37c817c2038ac3bfb190ac0d092514",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_runtime.py": "ed8a930754a707859708953df84b67ee05418b8fa0d03bf06081b8443b0afbe0",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_study.py": "aeea7d4d1e56c950114b0fc7cae053ddb0f8fab21ea41d88befdc3c863de2a8a",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_objective.py": "380a5d2c1de277c3d00a22ed41f8c63492c7f82433888873c3c6a159ea72d3ab",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/networks.py": "7432518defb218571457162ced15692e96886ee6ac09309214621e304a53cd8e",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/archive/RECEIPT.json": "c31335120d9c68c15bd1a3cd5f8ce03c0ca25eb0721bd898f613693a702f9325",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/archive.json": "1942cb9552cb2a19c2d2c848e87eb93585474b8b8653bc0b98562fcc1b348c03"
+  },
+  "scientific_fit_credit": 0,
+  "discarded_weights": true,
+  "batch_size": 256,
+  "arms": {
+    "G": {
+      "restart_max_weight_difference": 0.0,
+      "reload_max_prediction_difference": 0.0,
+      "bf16_fp32_max_margin_difference": 0.0026248693466186523,
+      "precision_tolerance": 0.01,
+      "validation_component_mae": 0.5294909675199003,
+      "independent_reducer_difference": 2.0639601139293973e-11,
+      "validation_groups": 81,
+      "nonvalidation_poison_exact": true,
+      "admitted_validation_negative_control": true,
+      "training_validation_components_disjoint": true
+    },
+    "T": {
+      "restart_max_weight_difference": 0.0,
+      "reload_max_prediction_difference": 0.0,
+      "bf16_fp32_max_margin_difference": 0.0032857656478881836,
+      "precision_tolerance": 0.01,
+      "validation_component_mae": 0.518263968183238,
+      "independent_reducer_difference": 1.3216462368959014e-09,
+      "validation_groups": 81,
+      "nonvalidation_poison_exact": true,
+      "admitted_validation_negative_control": true,
+      "training_validation_components_disjoint": true
+    },
+    "L": {
+      "restart_max_weight_difference": 0.0,
+      "reload_max_prediction_difference": 0.0,
+      "bf16_fp32_max_margin_difference": 0.004801273345947266,
+      "precision_tolerance": 0.01,
+      "validation_component_mae": 0.4832175742467683,
+      "independent_reducer_difference": 9.778148846173451e-10,
+      "validation_groups": 81,
+      "nonvalidation_poison_exact": true,
+      "admitted_validation_negative_control": true,
+      "training_validation_components_disjoint": true
+    },
+    "C": {
+      "restart_max_weight_difference": 0.0,
+      "reload_max_prediction_difference": 0.0,
+      "bf16_fp32_max_margin_difference": 0.004630982875823975,
+      "precision_tolerance": 0.01,
+      "validation_component_mae": 0.5480955497447584,
+      "independent_reducer_difference": 4.365905192926789e-09,
+      "validation_groups": 81,
+      "nonvalidation_poison_exact": true,
+      "admitted_validation_negative_control": true,
+      "training_validation_components_disjoint": true
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "status": "REGISTERED_BEFORE_REPAIRED_SUBSTANTIVE_DIRECT_FITS",
+  "config": {
+    "study": "core_architectures_direct_archive_v1",
+    "arms": [
+      "G",
+      "T",
+      "L",
+      "C"
+    ],
+    "seeds": [
+      11,
+      23,
+      47,
+      71,
+      101
+    ],
+    "context_s": 4,
+    "target_parameters": 8000000,
+    "batch_size": 256,
+    "evaluation_batch_size": 64,
+    "initial_joint_equivalent_passes": 30,
+    "maximum_joint_equivalent_passes": 100,
+    "trajectory_anchor_to_profile_exposure_ratio": 8,
+    "representation_pretraining": "None: these four arms are direct supervised predictors, not dynamics models.",
+    "sampling": "Same seed-specific draws for all arms; engine/case/component/profile balanced; family/program balanced inside each profile.",
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.0003,
+      "minimum_lr": 3e-05,
+      "weight_decay": 0.01,
+      "clip_norm": 5,
+      "warmup_fraction_initial_budget": 0.05
+    },
+    "loss": {
+      "margin_gaussian_nll": 1,
+      "incomplete_upper_bound_hinge_squared": 1,
+      "component_huber": 1,
+      "predicate_bce": 1,
+      "ranking_softplus": 0.25,
+      "ranking_minimum_target_gap": 0.06
+    },
+    "precision": "BF16 forward; FP32 loss/reductions and evaluation tensors; TF32 eligible under high matmul precision. No power-cap change.",
+    "validation": {
+      "interval_equivalent_passes": 1,
+      "selection": "minimum complete-margin component-equal MAE; earliest exact tie",
+      "test_access": "Only after all 20 fits finish the common budget and final checkpoint hashes are frozen."
+    },
+    "extension": {
+      "decision": "If any arm has median paired relative improvement >= 0.01 across five seeds comparing best validation at passes 25-27 versus 28-30, extend all 20 fits to 100 equivalent passes.",
+      "later_learning_rate": 3e-05,
+      "maximum_extensions": 1
+    },
+    "evaluation": {
+      "admission_threshold": 0.03,
+      "incomplete_refutation_threshold": -0.03,
+      "prediction_reload_tolerance": 0,
+      "interval_bootstrap_draws": 2000,
+      "bootstrap_seed": 2203,
+      "primary": "Retrospective native-profile component-equal MAE",
+      "additional": "All candidate support/refutation/unknown, false admissions, supported retention, top selection, incomplete-bound violations, per-case and engine results, predictive uncertainty and exact counts."
+    },
+    "scope": "20 of 45 core architecture fits and 20 of 297 planned substantive fits. Initial-query native archive only; not physical qualification, fresh confirmation, policy transfer or proposal objective attribution.",
+    "abort": "Nonfinite optimization or input/source/hash drift stops the affected job, retains evidence and requires an explicit amendment. Never count a failed fit as completed."
+  },
+  "configurations": {
+    "G": {
+      "config": {
+        "arm": "G",
+        "width": 448,
+        "latent": 64,
+        "ego_dim": 32,
+        "actor_dim": 11,
+        "policy_obs_dim": 112,
+        "policy_dim": 1460,
+        "action_dim": 4,
+        "components": 23,
+        "events": 17,
+        "mixture_modes": 6
+      },
+      "parameters": 7666731
+    },
+    "T": {
+      "config": {
+        "arm": "T",
+        "width": 320,
+        "latent": 64,
+        "ego_dim": 32,
+        "actor_dim": 11,
+        "policy_obs_dim": 112,
+        "policy_dim": 1460,
+        "action_dim": 4,
+        "components": 23,
+        "events": 17,
+        "mixture_modes": 6
+      },
+      "parameters": 7985387
+    },
+    "L": {
+      "config": {
+        "arm": "L",
+        "width": 576,
+        "latent": 64,
+        "ego_dim": 32,
+        "actor_dim": 11,
+        "policy_obs_dim": 112,
+        "policy_dim": 1460,
+        "action_dim": 4,
+        "components": 23,
+        "events": 17,
+        "mixture_modes": 6
+      },
+      "parameters": 8368811
+    },
+    "C": {
+      "config": {
+        "arm": "C",
+        "width": 1024,
+        "latent": 64,
+        "ego_dim": 32,
+        "actor_dim": 11,
+        "policy_obs_dim": 112,
+        "policy_dim": 1460,
+        "action_dim": 4,
+        "components": 23,
+        "events": 17,
+        "mixture_modes": 6
+      },
+      "parameters": 7903339
+    }
+  },
+  "created_unix": 1796551048.130508,
+  "dependencies": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/qualify_lineage_direct_fit_v1.py": "756b446269f9b5fc06cbd4aa67a7bbd4b29311d3397954779ab03bcf45b059b6",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_runtime_v1.py": "65174ced86a542461b8880f10823826da63db768450cf4d7632b8c2c108f727f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_study_v1.py": "3471219550958ba1535fcf2631c6b9f5a6e2c9428a921cd690018a9a36e3ce5b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_reader_v1.py": "3854c1541aa58859b541c265e7c8f015ec37c817c2038ac3bfb190ac0d092514",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_runtime.py": "ed8a930754a707859708953df84b67ee05418b8fa0d03bf06081b8443b0afbe0",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_study.py": "aeea7d4d1e56c950114b0fc7cae053ddb0f8fab21ea41d88befdc3c863de2a8a",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_objective.py": "380a5d2c1de277c3d00a22ed41f8c63492c7f82433888873c3c6a159ea72d3ab",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/networks.py": "7432518defb218571457162ced15692e96886ee6ac09309214621e304a53cd8e",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/archive/RECEIPT.json": "c31335120d9c68c15bd1a3cd5f8ce03c0ca25eb0721bd898f613693a702f9325",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/archive.json": "1942cb9552cb2a19c2d2c848e87eb93585474b8b8653bc0b98562fcc1b348c03",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/configs/mission22_full/direct_archive_v1.json": "abf3b2a5a69f3bca0f90db95176c99086dad1a04d90fdc6605c4f1ca26b11330",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_DIRECT_FIT_QUALIFICATION_V1.json": "cb86f60382af050fc9aba8e1cff06f2f5f0ee802a3c1e73e7062fda4464c885b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_SCHEDULES_V1.json": "ab18d63367cf5b97f794ad82f3b4524522a65b96d77fe3db7979451b55139bd2",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_SCHEDULE_VERIFICATION_V1.json": "f44d9893fc2580a044bf75543c2678003ee103fa7c794886aded23f699e48c0c",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/DIRECT_ARCHIVE_REGISTRATION_V1.json": "50cfc7edbca1df10bd2fed49c2b4df19b83cb4edf4254a0fdab0a8fa96d84293"
+  },
+  "training_fixed_anchors": 302222,
+  "initial_profile_draws": 1133333,
+  "maximum_profile_draws": 3777775,
+  "actual_repaired_training_fixed_anchors": 285964,
+  "exposure_unit": "Historical 302222-anchor budget unit retained for exact original absolute draw counts; not a claim of current population size.",
+  "extension": "Re-evaluate the unchanged paired validation rule on repaired fits. Original extension decision is not reused. All 20 share the resulting budget.",
+  "initialization": "Fresh seeded weights only; no old archive checkpoint or optimizer state is allowed.",
+  "qualification_scope": "Corrected native initial-query archive direct fitting and validation selection only. Other archive blocks remain held until separately qualified.",
+  "evaluation_release": "Freeze all 20 selected checkpoints before retrospective evaluation. Repaired non-neural controls and evaluator still required; training completion alone earns zero scientific fit credit.",
+  "prior_information": "Original retrospective results and tuning history are known. Repaired archive test is not new blind confirmation. No new hyperparameter trial is introduced.",
+  "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 67.66 W, 5945 MiB, 7 %",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8"
+}

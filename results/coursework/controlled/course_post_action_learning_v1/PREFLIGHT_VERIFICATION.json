@@ -1,0 +1,609 @@
+{
+  "pass_": true,
+  "assigned": 24,
+  "replayed_ticks": 33600,
+  "states": 4,
+  "pairs": 2,
+  "records": [
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_B",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_B_g06",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_R_d16",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_R",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_BR_s02_d18",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_early_BR",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 17,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.33999999999999986,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -1.8450676673259245,
+        "lateral_change_m": -2.9867629297756202e-05,
+        "continuous_active": true,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_B",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_B_g06",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_R_d16",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_R",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_BR_s02_d18",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p0_post_action_BR",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.140000000000001,
+        "decision_after_cue_s": 1.1000000000000005,
+        "first_application_s": 5.7,
+        "scheduled_first_application_s": 5.7,
+        "active_ticks": 22,
+        "held_ticks": 33,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7447571341058143,
+        "lateral_change_m": -3.4909605796868026e-05,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_B",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_B_g06",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_R_d16",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_R",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_BR_s02_d18",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_early_BR",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.04,
+        "decision_after_cue_s": 1.0,
+        "first_application_s": null,
+        "scheduled_first_application_s": null,
+        "active_ticks": 0,
+        "held_ticks": 50,
+        "observed_after_application_s": null,
+        "post_action_pass": false
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_B",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_B_g06",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "SUPPORTED",
+      "contact": false
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_R_d16",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_R",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_BR_s02_d18",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    },
+    {
+      "tag": "ref_m17_tr00_occupied_p1_post_action_BR",
+      "timing": {
+        "query_s": 5.04,
+        "decision_s": 6.640000000000001,
+        "decision_after_cue_s": 1.6000000000000005,
+        "first_application_s": 6.2,
+        "scheduled_first_application_s": 6.2,
+        "active_ticks": 22,
+        "held_ticks": 58,
+        "observed_after_application_s": 0.4400000000000004,
+        "max_actuator_change": 0.709236539785008,
+        "speed_change_mps": -2.7068379036106585,
+        "lateral_change_m": 0.004299341642529303,
+        "continuous_active": true,
+        "post_action_pass": true
+      },
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "status": "REFUTED",
+      "contact": true
+    }
+  ]
+}

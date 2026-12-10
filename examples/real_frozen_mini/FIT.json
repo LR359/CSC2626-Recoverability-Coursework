@@ -1,0 +1,1030 @@
+{
+  "registration_sha256": "6fe72119e718db41c6ea4f85dc5dbb709afe3b5ebc185dc475c29969b0092135",
+  "config": {
+    "arm": "T",
+    "width": 320,
+    "latent": 64,
+    "ego_dim": 32,
+    "actor_dim": 11,
+    "policy_obs_dim": 112,
+    "policy_dim": 1460,
+    "action_dim": 4,
+    "components": 23,
+    "events": 17,
+    "mixture_modes": 6
+  },
+  "seed": 11,
+  "arm": "T",
+  "completed_passes": 100,
+  "draws": 3777775,
+  "curve": [
+    {
+      "pass": 1,
+      "draws": 37778,
+      "validation_component_mae": 0.3471855315059809,
+      "last_batch_loss": 1.0782418251037598,
+      "last_batch_unclipped_gradient_norm": 10.324435234069824,
+      "learning_rate": 0.0001992335880098788,
+      "elapsed_invocation_seconds": 6.237595568003599,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 347.23 W, 15585 MiB, 100 %"
+    },
+    {
+      "pass": 2,
+      "draws": 75556,
+      "validation_component_mae": 0.32483659322151615,
+      "last_batch_loss": 0.6107862591743469,
+      "last_batch_unclipped_gradient_norm": 19.59989356994629,
+      "learning_rate": 0.000299798129089266,
+      "elapsed_invocation_seconds": 12.597126364009455,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 352.57 W, 15582 MiB, 100 %"
+    },
+    {
+      "pass": 3,
+      "draws": 113334,
+      "validation_component_mae": 0.2942686215962691,
+      "last_batch_loss": 2.69315242767334,
+      "last_batch_unclipped_gradient_norm": 886.7030029296875,
+      "learning_rate": 0.0002981681200301593,
+      "elapsed_invocation_seconds": 19.21131443500053,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 355.00 W, 15584 MiB, 100 %"
+    },
+    {
+      "pass": 4,
+      "draws": 151111,
+      "validation_component_mae": 0.2779580623726184,
+      "last_batch_loss": -0.013126224279403687,
+      "last_batch_unclipped_gradient_norm": 61.46184539794922,
+      "learning_rate": 0.0002949216104400692,
+      "elapsed_invocation_seconds": 26.094838702993002,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.64 W, 12428 MiB, 100 %"
+    },
+    {
+      "pass": 5,
+      "draws": 188889,
+      "validation_component_mae": 0.27326953195780596,
+      "last_batch_loss": -0.3666567802429199,
+      "last_batch_unclipped_gradient_norm": 86.93646240234375,
+      "learning_rate": 0.00029009815711408197,
+      "elapsed_invocation_seconds": 33.3287371280021,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 340.97 W, 17584 MiB, 100 %"
+    },
+    {
+      "pass": 6,
+      "draws": 226667,
+      "validation_component_mae": 0.24955806707400296,
+      "last_batch_loss": -0.1450589895248413,
+      "last_batch_unclipped_gradient_norm": 166.44839477539062,
+      "learning_rate": 0.0002837560558581769,
+      "elapsed_invocation_seconds": 40.31246453302447,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 341.31 W, 17164 MiB, 100 %"
+    },
+    {
+      "pass": 7,
+      "draws": 264445,
+      "validation_component_mae": 0.23750744334628274,
+      "last_batch_loss": -0.3985903263092041,
+      "last_batch_unclipped_gradient_norm": 72.41630554199219,
+      "learning_rate": 0.0002759723991661152,
+      "elapsed_invocation_seconds": 47.0756298310007,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.76 W, 16055 MiB, 100 %"
+    },
+    {
+      "pass": 8,
+      "draws": 302222,
+      "validation_component_mae": 0.23828037875588076,
+      "last_batch_loss": -0.6432719826698303,
+      "last_batch_unclipped_gradient_norm": 315.71099853515625,
+      "learning_rate": 0.0002668416712520831,
+      "elapsed_invocation_seconds": 54.17135269800201,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 336.96 W, 14872 MiB, 100 %"
+    },
+    {
+      "pass": 9,
+      "draws": 340000,
+      "validation_component_mae": 0.24648635542895914,
+      "last_batch_loss": -0.5083909034729004,
+      "last_batch_unclipped_gradient_norm": 199.24371337890625,
+      "learning_rate": 0.00025647499785213347,
+      "elapsed_invocation_seconds": 60.73514470004011,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 354.81 W, 14861 MiB, 100 %"
+    },
+    {
+      "pass": 10,
+      "draws": 377778,
+      "validation_component_mae": 0.23033732043675503,
+      "last_batch_loss": -0.2261248677968979,
+      "last_batch_unclipped_gradient_norm": 832.0313110351562,
+      "learning_rate": 0.00024499766961185387,
+      "elapsed_invocation_seconds": 67.679715529026,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 338.02 W, 15083 MiB, 100 %"
+    },
+    {
+      "pass": 11,
+      "draws": 415556,
+      "validation_component_mae": 0.2393423654211054,
+      "last_batch_loss": -0.4994736909866333,
+      "last_batch_unclipped_gradient_norm": 399.7507629394531,
+      "learning_rate": 0.00023254926604682156,
+      "elapsed_invocation_seconds": 74.37934194901027,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 350.08 W, 15085 MiB, 87 %"
+    },
+    {
+      "pass": 12,
+      "draws": 453333,
+      "validation_component_mae": 0.23245169359950052,
+      "last_batch_loss": -0.8086569905281067,
+      "last_batch_unclipped_gradient_norm": 178.03408813476562,
+      "learning_rate": 0.00021928089577799044,
+      "elapsed_invocation_seconds": 81.35211070498917,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 341.64 W, 15338 MiB, 100 %"
+    },
+    {
+      "pass": 13,
+      "draws": 491111,
+      "validation_component_mae": 0.22718027875636065,
+      "last_batch_loss": -1.1942784786224365,
+      "last_batch_unclipped_gradient_norm": 516.0045166015625,
+      "learning_rate": 0.00020535399673899974,
+      "elapsed_invocation_seconds": 87.91221520002,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 332.42 W, 15519 MiB, 99 %"
+    },
+    {
+      "pass": 14,
+      "draws": 528889,
+      "validation_component_mae": 0.23153852389696544,
+      "last_batch_loss": -1.1526806354522705,
+      "last_batch_unclipped_gradient_norm": 650.55322265625,
+      "learning_rate": 0.00019093688812968408,
+      "elapsed_invocation_seconds": 94.92214093502844,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 351.77 W, 15481 MiB, 100 %"
+    },
+    {
+      "pass": 15,
+      "draws": 566667,
+      "validation_component_mae": 0.24205351808691952,
+      "last_batch_loss": -0.5273414254188538,
+      "last_batch_unclipped_gradient_norm": 463.30255126953125,
+      "learning_rate": 0.0001762049369482559,
+      "elapsed_invocation_seconds": 101.65424432599684,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 334.34 W, 16366 MiB, 100 %"
+    },
+    {
+      "pass": 16,
+      "draws": 604444,
+      "validation_component_mae": 0.22441155661442327,
+      "last_batch_loss": -0.9296380877494812,
+      "last_batch_unclipped_gradient_norm": 142.52578735351562,
+      "learning_rate": 0.0001613369713324241,
+      "elapsed_invocation_seconds": 108.38655032298993,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 350.79 W, 15713 MiB, 94 %"
+    },
+    {
+      "pass": 17,
+      "draws": 642222,
+      "validation_component_mae": 0.22059492721214877,
+      "last_batch_loss": -0.8843116760253906,
+      "last_batch_unclipped_gradient_norm": 1047.26318359375,
+      "learning_rate": 0.00014651386067553052,
+      "elapsed_invocation_seconds": 114.9268234600313,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.82 W, 15709 MiB, 100 %"
+    },
+    {
+      "pass": 18,
+      "draws": 680000,
+      "validation_component_mae": 0.2211234518557582,
+      "last_batch_loss": -1.0624115467071533,
+      "last_batch_unclipped_gradient_norm": 409.5470275878906,
+      "learning_rate": 0.0001319147557072419,
+      "elapsed_invocation_seconds": 121.51876894303132,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.98 W, 15713 MiB, 100 %"
+    },
+    {
+      "pass": 19,
+      "draws": 717778,
+      "validation_component_mae": 0.21863044368727927,
+      "last_batch_loss": -1.6064168214797974,
+      "last_batch_unclipped_gradient_norm": 308.6650390625,
+      "learning_rate": 0.00011771726574226517,
+      "elapsed_invocation_seconds": 127.92599941202207,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 354.88 W, 15713 MiB, 100 %"
+    },
+    {
+      "pass": 20,
+      "draws": 755555,
+      "validation_component_mae": 0.22796635682549785,
+      "last_batch_loss": -0.7917180061340332,
+      "last_batch_unclipped_gradient_norm": 485.3927917480469,
+      "learning_rate": 0.00010409373120308161,
+      "elapsed_invocation_seconds": 134.76096619002055,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 331.87 W, 12427 MiB, 100 %"
+    },
+    {
+      "pass": 21,
+      "draws": 793333,
+      "validation_component_mae": 0.22776928963512158,
+      "last_batch_loss": -1.1842892169952393,
+      "last_batch_unclipped_gradient_norm": 520.5946655273438,
+      "learning_rate": 9.120985524812238e-05,
+      "elapsed_invocation_seconds": 141.80489275604486,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 324.57 W, 17618 MiB, 100 %"
+    },
+    {
+      "pass": 22,
+      "draws": 831111,
+      "validation_component_mae": 0.21547404650885066,
+      "last_batch_loss": -1.4175713062286377,
+      "last_batch_unclipped_gradient_norm": 931.1180419921875,
+      "learning_rate": 7.92213511977352e-05,
+      "elapsed_invocation_seconds": 148.70413110399386,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 344.64 W, 16903 MiB, 100 %"
+    },
+    {
+      "pass": 23,
+      "draws": 868889,
+      "validation_component_mae": 0.21424054507962662,
+      "last_batch_loss": -1.5780408382415771,
+      "last_batch_unclipped_gradient_norm": 87.33133697509766,
+      "learning_rate": 6.827409659432147e-05,
+      "elapsed_invocation_seconds": 155.35608702304307,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 359.13 W, 16054 MiB, 100 %"
+    },
+    {
+      "pass": 24,
+      "draws": 906666,
+      "validation_component_mae": 0.21932030109854456,
+      "last_batch_loss": -1.4132676124572754,
+      "last_batch_unclipped_gradient_norm": 268.2500915527344,
+      "learning_rate": 5.8500977919084224e-05,
+      "elapsed_invocation_seconds": 162.50226157199359,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 343.67 W, 14852 MiB, 100 %"
+    },
+    {
+      "pass": 25,
+      "draws": 944444,
+      "validation_component_mae": 0.21389845413590958,
+      "last_batch_loss": -1.5404374599456787,
+      "last_batch_unclipped_gradient_norm": 332.8546142578125,
+      "learning_rate": 5.002083548194977e-05,
+      "elapsed_invocation_seconds": 168.9993678870378,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 341.62 W, 15154 MiB, 100 %"
+    },
+    {
+      "pass": 26,
+      "draws": 982222,
+      "validation_component_mae": 0.21448234365368157,
+      "last_batch_loss": -1.752531886100769,
+      "last_batch_unclipped_gradient_norm": 171.3347930908203,
+      "learning_rate": 4.293615949165067e-05,
+      "elapsed_invocation_seconds": 176.03208939102478,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 352.39 W, 15085 MiB, 100 %"
+    },
+    {
+      "pass": 27,
+      "draws": 1020000,
+      "validation_component_mae": 0.21120378596928183,
+      "last_batch_loss": -1.8557162284851074,
+      "last_batch_unclipped_gradient_norm": 230.76458740234375,
+      "learning_rate": 3.7333191457812335e-05,
+      "elapsed_invocation_seconds": 182.69552462600404,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 328.19 W, 16006 MiB, 100 %"
+    },
+    {
+      "pass": 28,
+      "draws": 1057777,
+      "validation_component_mae": 0.2176702148501446,
+      "last_batch_loss": -1.5349477529525757,
+      "last_batch_unclipped_gradient_norm": 397.01995849609375,
+      "learning_rate": 3.3279944661689616e-05,
+      "elapsed_invocation_seconds": 189.55674677802017,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 359.09 W, 15224 MiB, 100 %"
+    },
+    {
+      "pass": 29,
+      "draws": 1095555,
+      "validation_component_mae": 0.21143309153185025,
+      "last_batch_loss": -2.0540168285369873,
+      "last_batch_unclipped_gradient_norm": 408.46563720703125,
+      "learning_rate": 3.082566413510604e-05,
+      "elapsed_invocation_seconds": 196.34271743003046,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 333.32 W, 15703 MiB, 100 %"
+    },
+    {
+      "pass": 30,
+      "draws": 1133333,
+      "validation_component_mae": 0.2120132231612451,
+      "last_batch_loss": -2.1431996822357178,
+      "last_batch_unclipped_gradient_norm": 230.72816467285156,
+      "learning_rate": 3.0000012083068477e-05,
+      "elapsed_invocation_seconds": 202.95278933900408,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 361.66 W, 15481 MiB, 100 %"
+    },
+    {
+      "pass": 31,
+      "draws": 1171111,
+      "validation_component_mae": 0.2121947848693526,
+      "last_batch_loss": -1.899041771888733,
+      "last_batch_unclipped_gradient_norm": 515.2965698242188,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 6.220333486038726,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 361.30 W, 17698 MiB, 100 %"
+    },
+    {
+      "pass": 32,
+      "draws": 1208888,
+      "validation_component_mae": 0.2119526816787052,
+      "last_batch_loss": -2.094411849975586,
+      "last_batch_unclipped_gradient_norm": 861.2740478515625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 12.627464044024237,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.27 W, 17696 MiB, 100 %"
+    },
+    {
+      "pass": 33,
+      "draws": 1246666,
+      "validation_component_mae": 0.21139011497176097,
+      "last_batch_loss": -2.249298572540283,
+      "last_batch_unclipped_gradient_norm": 287.9701232910156,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 19.089608200010844,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 359.51 W, 17699 MiB, 100 %"
+    },
+    {
+      "pass": 34,
+      "draws": 1284444,
+      "validation_component_mae": 0.21130416823655143,
+      "last_batch_loss": -2.226044178009033,
+      "last_batch_unclipped_gradient_norm": 357.4086608886719,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 25.738816755998414,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.21 W, 14400 MiB, 100 %"
+    },
+    {
+      "pass": 35,
+      "draws": 1322222,
+      "validation_component_mae": 0.2125082108077235,
+      "last_batch_loss": -1.78449285030365,
+      "last_batch_unclipped_gradient_norm": 318.1640930175781,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 32.89001135400031,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 335.02 W, 20159 MiB, 100 %"
+    },
+    {
+      "pass": 36,
+      "draws": 1359999,
+      "validation_component_mae": 0.2074640005548246,
+      "last_batch_loss": -2.1102683544158936,
+      "last_batch_unclipped_gradient_norm": 204.44430541992188,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 39.684370063012466,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 347.48 W, 18061 MiB, 100 %"
+    },
+    {
+      "pass": 37,
+      "draws": 1397777,
+      "validation_component_mae": 0.2084117385934245,
+      "last_batch_loss": -2.3047525882720947,
+      "last_batch_unclipped_gradient_norm": 351.8760070800781,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 46.45122857001843,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 335.64 W, 18916 MiB, 100 %"
+    },
+    {
+      "pass": 38,
+      "draws": 1435555,
+      "validation_component_mae": 0.2161741143195791,
+      "last_batch_loss": -1.8529770374298096,
+      "last_batch_unclipped_gradient_norm": 461.841796875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 53.263713525026105,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.34 W, 16861 MiB, 99 %"
+    },
+    {
+      "pass": 39,
+      "draws": 1473333,
+      "validation_component_mae": 0.21167075416514558,
+      "last_batch_loss": -2.0126192569732666,
+      "last_batch_unclipped_gradient_norm": 271.72119140625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 59.99156838800991,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 333.31 W, 17340 MiB, 100 %"
+    },
+    {
+      "pass": 40,
+      "draws": 1511110,
+      "validation_component_mae": 0.2078061592186026,
+      "last_batch_loss": -2.2653679847717285,
+      "last_batch_unclipped_gradient_norm": 866.2899780273438,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 66.6518168260227,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.76 W, 17084 MiB, 100 %"
+    },
+    {
+      "pass": 41,
+      "draws": 1548888,
+      "validation_component_mae": 0.20814140447822274,
+      "last_batch_loss": -2.137403726577759,
+      "last_batch_unclipped_gradient_norm": 234.50157165527344,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 73.5215008680243,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 345.19 W, 17262 MiB, 100 %"
+    },
+    {
+      "pass": 42,
+      "draws": 1586666,
+      "validation_component_mae": 0.20947561703979245,
+      "last_batch_loss": -2.1113219261169434,
+      "last_batch_unclipped_gradient_norm": 433.992431640625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 80.10970711801201,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 361.95 W, 17259 MiB, 100 %"
+    },
+    {
+      "pass": 43,
+      "draws": 1624444,
+      "validation_component_mae": 0.2100293297516807,
+      "last_batch_loss": -2.1893370151519775,
+      "last_batch_unclipped_gradient_norm": 502.6634521484375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 87.03738076903392,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.79 W, 17481 MiB, 100 %"
+    },
+    {
+      "pass": 44,
+      "draws": 1662221,
+      "validation_component_mae": 0.2077385045964351,
+      "last_batch_loss": -2.134445905685425,
+      "last_batch_unclipped_gradient_norm": 244.50477600097656,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 93.60790619498584,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.63 W, 17485 MiB, 100 %"
+    },
+    {
+      "pass": 45,
+      "draws": 1699999,
+      "validation_component_mae": 0.20897302150775535,
+      "last_batch_loss": -2.455543279647827,
+      "last_batch_unclipped_gradient_norm": 114.506591796875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 100.56657668703701,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 348.08 W, 17611 MiB, 100 %"
+    },
+    {
+      "pass": 46,
+      "draws": 1737777,
+      "validation_component_mae": 0.2080256645125453,
+      "last_batch_loss": -2.122840642929077,
+      "last_batch_unclipped_gradient_norm": 382.9680480957031,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 107.06865546503104,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.81 W, 17611 MiB, 100 %"
+    },
+    {
+      "pass": 47,
+      "draws": 1775555,
+      "validation_component_mae": 0.20621528521060603,
+      "last_batch_loss": -2.4972164630889893,
+      "last_batch_unclipped_gradient_norm": 681.827880859375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 113.52786396100419,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.26 W, 17611 MiB, 100 %"
+    },
+    {
+      "pass": 48,
+      "draws": 1813332,
+      "validation_component_mae": 0.2075453488682678,
+      "last_batch_loss": -2.3717575073242188,
+      "last_batch_unclipped_gradient_norm": 431.8935546875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 120.14835992403096,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 358.32 W, 17614 MiB, 100 %"
+    },
+    {
+      "pass": 49,
+      "draws": 1851110,
+      "validation_component_mae": 0.20679355016770695,
+      "last_batch_loss": -2.271497964859009,
+      "last_batch_unclipped_gradient_norm": 463.5045471191406,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 126.56100955803413,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 366.46 W, 12742 MiB, 100 %"
+    },
+    {
+      "pass": 50,
+      "draws": 1888888,
+      "validation_component_mae": 0.20616181478875648,
+      "last_batch_loss": -2.382711887359619,
+      "last_batch_unclipped_gradient_norm": 195.41981506347656,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 133.25478706503054,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 349.33 W, 16592 MiB, 99 %"
+    },
+    {
+      "pass": 51,
+      "draws": 1926666,
+      "validation_component_mae": 0.20767367960131822,
+      "last_batch_loss": -2.224804162979126,
+      "last_batch_unclipped_gradient_norm": 510.6391906738281,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 140.45351901999675,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 345.92 W, 21332 MiB, 100 %"
+    },
+    {
+      "pass": 52,
+      "draws": 1964443,
+      "validation_component_mae": 0.20771785511345245,
+      "last_batch_loss": -2.5665926933288574,
+      "last_batch_unclipped_gradient_norm": 399.9217224121094,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 147.2476124429959,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 358.03 W, 18026 MiB, 100 %"
+    },
+    {
+      "pass": 53,
+      "draws": 2002221,
+      "validation_component_mae": 0.2445944579112348,
+      "last_batch_loss": -1.2876631021499634,
+      "last_batch_unclipped_gradient_norm": 401.2103271484375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 153.9661901060026,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.83 W, 19080 MiB, 100 %"
+    },
+    {
+      "pass": 54,
+      "draws": 2039999,
+      "validation_component_mae": 0.20230902014820654,
+      "last_batch_loss": -2.221379518508911,
+      "last_batch_unclipped_gradient_norm": 444.6292724609375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 160.69212706701364,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.53 W, 16850 MiB, 100 %"
+    },
+    {
+      "pass": 55,
+      "draws": 2077777,
+      "validation_component_mae": 0.20390125430170852,
+      "last_batch_loss": -2.4543826580047607,
+      "last_batch_unclipped_gradient_norm": 558.9686279296875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 167.66691987001104,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 332.98 W, 17274 MiB, 100 %"
+    },
+    {
+      "pass": 56,
+      "draws": 2115554,
+      "validation_component_mae": 0.2031558874267465,
+      "last_batch_loss": -2.2695064544677734,
+      "last_batch_unclipped_gradient_norm": 779.546875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 174.37801369803492,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.87 W, 17055 MiB, 100 %"
+    },
+    {
+      "pass": 57,
+      "draws": 2153332,
+      "validation_component_mae": 0.20273563858998694,
+      "last_batch_loss": -2.2096996307373047,
+      "last_batch_unclipped_gradient_norm": 143.529052734375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 181.22293840599013,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 344.65 W, 17360 MiB, 100 %"
+    },
+    {
+      "pass": 58,
+      "draws": 2191110,
+      "validation_component_mae": 0.20592203740323078,
+      "last_batch_loss": -2.444669246673584,
+      "last_batch_unclipped_gradient_norm": 228.1543731689453,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 187.78073340601986,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.66 W, 17355 MiB, 100 %"
+    },
+    {
+      "pass": 59,
+      "draws": 2228888,
+      "validation_component_mae": 0.20549156848620875,
+      "last_batch_loss": -2.2663328647613525,
+      "last_batch_unclipped_gradient_norm": 165.947509765625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 194.7019957890152,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 348.01 W, 17571 MiB, 100 %"
+    },
+    {
+      "pass": 60,
+      "draws": 2266665,
+      "validation_component_mae": 0.20277554983772123,
+      "last_batch_loss": -2.541982412338257,
+      "last_batch_unclipped_gradient_norm": 482.5805358886719,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 201.2409244350274,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 361.41 W, 17577 MiB, 100 %"
+    },
+    {
+      "pass": 61,
+      "draws": 2304443,
+      "validation_component_mae": 0.20372868908806094,
+      "last_batch_loss": -2.5982563495635986,
+      "last_batch_unclipped_gradient_norm": 369.3227844238281,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 208.1787673230283,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.10 W, 17576 MiB, 100 %"
+    },
+    {
+      "pass": 62,
+      "draws": 2342221,
+      "validation_component_mae": 0.20530368419706407,
+      "last_batch_loss": -2.0796103477478027,
+      "last_batch_unclipped_gradient_norm": 747.0317993164062,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 214.688976888021,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.73 W, 17567 MiB, 100 %"
+    },
+    {
+      "pass": 63,
+      "draws": 2379999,
+      "validation_component_mae": 0.20463857960541781,
+      "last_batch_loss": -2.5442867279052734,
+      "last_batch_unclipped_gradient_norm": 316.82061767578125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 221.13358989101835,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 360.18 W, 17572 MiB, 100 %"
+    },
+    {
+      "pass": 64,
+      "draws": 2417776,
+      "validation_component_mae": 0.20786558912722924,
+      "last_batch_loss": -2.4881627559661865,
+      "last_batch_unclipped_gradient_norm": 465.1632995605469,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 227.94638338900404,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.15 W, 17570 MiB, 100 %"
+    },
+    {
+      "pass": 65,
+      "draws": 2455554,
+      "validation_component_mae": 0.2108342013774535,
+      "last_batch_loss": -2.473439931869507,
+      "last_batch_unclipped_gradient_norm": 546.4351196289062,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 234.35855783801526,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 364.04 W, 12724 MiB, 100 %"
+    },
+    {
+      "pass": 66,
+      "draws": 2493332,
+      "validation_component_mae": 0.20442315914817277,
+      "last_batch_loss": -2.595700263977051,
+      "last_batch_unclipped_gradient_norm": 432.0511474609375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 241.14871120400494,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 352.75 W, 16107 MiB, 99 %"
+    },
+    {
+      "pass": 67,
+      "draws": 2531110,
+      "validation_component_mae": 0.2063970970497245,
+      "last_batch_loss": -1.4753360748291016,
+      "last_batch_unclipped_gradient_norm": 786.1319580078125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 248.3192544830381,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 338.50 W, 21366 MiB, 100 %"
+    },
+    {
+      "pass": 68,
+      "draws": 2568887,
+      "validation_component_mae": 0.20397925376223403,
+      "last_batch_loss": -2.4353318214416504,
+      "last_batch_unclipped_gradient_norm": 230.48028564453125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 255.09795361501165,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.34 W, 18054 MiB, 100 %"
+    },
+    {
+      "pass": 69,
+      "draws": 2606665,
+      "validation_component_mae": 0.20825562771483647,
+      "last_batch_loss": -2.6455790996551514,
+      "last_batch_unclipped_gradient_norm": 231.06410217285156,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 261.7493419490056,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 330.87 W, 19037 MiB, 100 %"
+    },
+    {
+      "pass": 70,
+      "draws": 2644443,
+      "validation_component_mae": 0.2077096859520492,
+      "last_batch_loss": -2.656296730041504,
+      "last_batch_unclipped_gradient_norm": 560.4598999023438,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 268.544556613022,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 359.64 W, 17118 MiB, 100 %"
+    },
+    {
+      "pass": 71,
+      "draws": 2682221,
+      "validation_component_mae": 0.20499032616666932,
+      "last_batch_loss": -2.5634894371032715,
+      "last_batch_unclipped_gradient_norm": 282.5797119140625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 275.3508326910087,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 335.43 W, 17319 MiB, 100 %"
+    },
+    {
+      "pass": 72,
+      "draws": 2719998,
+      "validation_component_mae": 0.20326400369628106,
+      "last_batch_loss": -2.436373233795166,
+      "last_batch_unclipped_gradient_norm": 544.65966796875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 281.9936614190228,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.05 W, 17223 MiB, 100 %"
+    },
+    {
+      "pass": 73,
+      "draws": 2757776,
+      "validation_component_mae": 0.20500174877365593,
+      "last_batch_loss": -2.6613404750823975,
+      "last_batch_unclipped_gradient_norm": 241.71900939941406,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 288.90174741501687,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 347.70 W, 17484 MiB, 100 %"
+    },
+    {
+      "pass": 74,
+      "draws": 2795554,
+      "validation_component_mae": 0.20312075129112794,
+      "last_batch_loss": -2.515369415283203,
+      "last_batch_unclipped_gradient_norm": 206.66795349121094,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 295.42725969303865,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.05 W, 17489 MiB, 100 %"
+    },
+    {
+      "pass": 75,
+      "draws": 2833332,
+      "validation_component_mae": 0.20226879703295436,
+      "last_batch_loss": -2.5435097217559814,
+      "last_batch_unclipped_gradient_norm": 661.65478515625,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 302.3915895220125,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 348.22 W, 17622 MiB, 100 %"
+    },
+    {
+      "pass": 76,
+      "draws": 2871109,
+      "validation_component_mae": 0.2040686914482008,
+      "last_batch_loss": -2.671086072921753,
+      "last_batch_unclipped_gradient_norm": 286.536865234375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 309.1329538290156,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 347.30 W, 17815 MiB, 98 %"
+    },
+    {
+      "pass": 77,
+      "draws": 2908887,
+      "validation_component_mae": 0.20015337553294044,
+      "last_batch_loss": -2.5399844646453857,
+      "last_batch_unclipped_gradient_norm": 265.3482971191406,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 316.05023346398957,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.19 W, 17591 MiB, 100 %"
+    },
+    {
+      "pass": 78,
+      "draws": 2946665,
+      "validation_component_mae": 0.19917065306116766,
+      "last_batch_loss": -2.7863550186157227,
+      "last_batch_unclipped_gradient_norm": 196.6212615966797,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 322.66669362201355,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 358.46 W, 17595 MiB, 100 %"
+    },
+    {
+      "pass": 79,
+      "draws": 2984443,
+      "validation_component_mae": 0.2001968008053539,
+      "last_batch_loss": -2.5288965702056885,
+      "last_batch_unclipped_gradient_norm": 283.6444091796875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 329.2484752080054,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.43 W, 17591 MiB, 100 %"
+    },
+    {
+      "pass": 80,
+      "draws": 3022220,
+      "validation_component_mae": 0.1985085793358828,
+      "last_batch_loss": -2.794950485229492,
+      "last_batch_unclipped_gradient_norm": 419.8881530761719,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 335.70280539500527,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 358.87 W, 17593 MiB, 100 %"
+    },
+    {
+      "pass": 81,
+      "draws": 3059998,
+      "validation_component_mae": 0.20101940024584763,
+      "last_batch_loss": -2.5882160663604736,
+      "last_batch_unclipped_gradient_norm": 512.0753173828125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 342.4071625340148,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 366.35 W, 13526 MiB, 100 %"
+    },
+    {
+      "pass": 82,
+      "draws": 3097776,
+      "validation_component_mae": 0.19998099097952665,
+      "last_batch_loss": -2.5049993991851807,
+      "last_batch_unclipped_gradient_norm": 882.5857543945312,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 349.28815265302546,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 341.42 W, 18639 MiB, 100 %"
+    },
+    {
+      "pass": 83,
+      "draws": 3135554,
+      "validation_component_mae": 0.19959203004421502,
+      "last_batch_loss": -2.8374595642089844,
+      "last_batch_unclipped_gradient_norm": 592.3356323242188,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 356.25060930498876,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.36 W, 19511 MiB, 100 %"
+    },
+    {
+      "pass": 84,
+      "draws": 3173331,
+      "validation_component_mae": 0.20127576894633006,
+      "last_batch_loss": -2.5166192054748535,
+      "last_batch_unclipped_gradient_norm": 581.2885131835938,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 362.8630772680044,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 357.64 W, 18002 MiB, 100 %"
+    },
+    {
+      "pass": 85,
+      "draws": 3211109,
+      "validation_component_mae": 0.2008543470384948,
+      "last_batch_loss": -2.310826539993286,
+      "last_batch_unclipped_gradient_norm": 931.694580078125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 369.7737700440339,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 346.73 W, 16938 MiB, 100 %"
+    },
+    {
+      "pass": 86,
+      "draws": 3248887,
+      "validation_component_mae": 0.19920163485589695,
+      "last_batch_loss": -2.7958996295928955,
+      "last_batch_unclipped_gradient_norm": 624.0545654296875,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 376.27436163800303,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.77 W, 16943 MiB, 100 %"
+    },
+    {
+      "pass": 87,
+      "draws": 3286665,
+      "validation_component_mae": 0.1987531782489325,
+      "last_batch_loss": -2.4588637351989746,
+      "last_batch_unclipped_gradient_norm": 1413.4564208984375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 383.2311266780016,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 345.85 W, 17060 MiB, 100 %"
+    },
+    {
+      "pass": 88,
+      "draws": 3324442,
+      "validation_component_mae": 0.1994096556955219,
+      "last_batch_loss": -2.82377028465271,
+      "last_batch_unclipped_gradient_norm": 434.06195068359375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 389.7353283650009,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 358.17 W, 17066 MiB, 100 %"
+    },
+    {
+      "pass": 89,
+      "draws": 3362220,
+      "validation_component_mae": 0.19615848335480612,
+      "last_batch_loss": -2.831878185272217,
+      "last_batch_unclipped_gradient_norm": 308.0484313964844,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 396.6921036700369,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 347.70 W, 17312 MiB, 100 %"
+    },
+    {
+      "pass": 90,
+      "draws": 3399998,
+      "validation_component_mae": 0.20229049047783856,
+      "last_batch_loss": -2.3047616481781006,
+      "last_batch_unclipped_gradient_norm": 991.2539672851562,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 403.4845409760019,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 325.00 W, 18028 MiB, 98 %"
+    },
+    {
+      "pass": 91,
+      "draws": 3437776,
+      "validation_component_mae": 0.20018283677582308,
+      "last_batch_loss": -2.6164190769195557,
+      "last_batch_unclipped_gradient_norm": 209.98617553710938,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 410.44125198799884,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 355.20 W, 17336 MiB, 100 %"
+    },
+    {
+      "pass": 92,
+      "draws": 3475553,
+      "validation_component_mae": 0.19783983864255947,
+      "last_batch_loss": -2.795764684677124,
+      "last_batch_unclipped_gradient_norm": 746.7594604492188,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 417.1752905070316,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 338.18 W, 18342 MiB, 100 %"
+    },
+    {
+      "pass": 93,
+      "draws": 3513331,
+      "validation_component_mae": 0.20237847075218157,
+      "last_batch_loss": -2.6760573387145996,
+      "last_batch_unclipped_gradient_norm": 401.93792724609375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 423.8562116610119,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 361.94 W, 17692 MiB, 100 %"
+    },
+    {
+      "pass": 94,
+      "draws": 3551109,
+      "validation_component_mae": 0.20396074756806162,
+      "last_batch_loss": -2.4711177349090576,
+      "last_batch_unclipped_gradient_norm": 282.81195068359375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 430.28713945602067,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 356.77 W, 17695 MiB, 100 %"
+    },
+    {
+      "pass": 95,
+      "draws": 3588887,
+      "validation_component_mae": 0.1942797804583489,
+      "last_batch_loss": -2.85563063621521,
+      "last_batch_unclipped_gradient_norm": 296.6723937988281,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 436.6945517770364,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.52 W, 17695 MiB, 100 %"
+    },
+    {
+      "pass": 96,
+      "draws": 3626664,
+      "validation_component_mae": 0.19787205808399486,
+      "last_batch_loss": -2.577863931655884,
+      "last_batch_unclipped_gradient_norm": 281.962646484375,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 443.2796370279975,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 362.57 W, 17695 MiB, 100 %"
+    },
+    {
+      "pass": 97,
+      "draws": 3664442,
+      "validation_component_mae": 0.19597622532514739,
+      "last_batch_loss": -2.649121046066284,
+      "last_batch_unclipped_gradient_norm": 194.73916625976562,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 449.8807474570349,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 355.52 W, 13961 MiB, 99 %"
+    },
+    {
+      "pass": 98,
+      "draws": 3702220,
+      "validation_component_mae": 0.19398773433349034,
+      "last_batch_loss": -2.880066156387329,
+      "last_batch_unclipped_gradient_norm": 308.0500793457031,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 456.86611177102895,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 332.02 W, 19426 MiB, 100 %"
+    },
+    {
+      "pass": 99,
+      "draws": 3739998,
+      "validation_component_mae": 0.19520333575581078,
+      "last_batch_loss": -2.562216281890869,
+      "last_batch_unclipped_gradient_norm": 1108.9453125,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 463.93540000903886,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 348.14 W, 18814 MiB, 100 %"
+    },
+    {
+      "pass": 100,
+      "draws": 3777775,
+      "validation_component_mae": 0.20214989126348817,
+      "last_batch_loss": -2.620241641998291,
+      "last_batch_unclipped_gradient_norm": 535.6443481445312,
+      "learning_rate": 3e-05,
+      "elapsed_invocation_seconds": 470.4702131089871,
+      "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 359.43 W, 18008 MiB, 100 %"
+    }
+  ],
+  "status": "TARGET_BUDGET_COMPLETE",
+  "best_score": 0.19398773433349034,
+  "best_pass": 98,
+  "best_sha256": "944f7f58afb57541a2cca1eb4042f0fbbbd715102eea6a1449988d5460102a9c",
+  "last_sha256": "285c619bf58b6d18c5ea21800054c0f417c6a154e184023bfc04485ce4d98a1a",
+  "schedule_sha256": "531878b5ebc3944ad07b8b42cb2dd2105626f7d5e479394c45314dfaa1f60385",
+  "invocation_profiles_per_second": 5617.822685002487,
+  "peak_allocated_gib": 6.563805103302002
+}

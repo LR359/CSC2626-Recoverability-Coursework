@@ -1,0 +1,1708 @@
+{
+  "records": [
+    {
+      "anchor": "sr1_val_s2pv00_occupied_equal_label_causal_seed17",
+      "name": "equal_label_causal_seed17",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "6ca1870e784dbdc139db20378746aebd4fa65f4163049c92002b7f2125f22a39",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.1975288987159729
+        },
+        {
+          "plan": "B",
+          "prediction": 0.17250970005989075
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07037767767906189
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06122471019625664
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.04159141704440117
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.021470997482538223
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_equal_label_causal_seed29",
+      "name": "equal_label_causal_seed29",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "1dcb41407bc56295b5d0e9a9280c090bfd9ed9bf5d256c67f267a0c62cd4622f",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.22057104110717773
+        },
+        {
+          "plan": "B",
+          "prediction": 0.19582641124725342
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.06058701500296593
+        },
+        {
+          "plan": "R",
+          "prediction": 0.048499491065740585
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.03292549028992653
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.017352525144815445
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_equal_label_causal_seed43",
+      "name": "equal_label_causal_seed43",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "75cb9f0be7724804d92dd7fa9086fb73f33c7dd9b38e79ef44cc580f159f7b44",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.19722014665603638
+        },
+        {
+          "plan": "B",
+          "prediction": 0.15923532843589783
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0790584608912468
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07360602170228958
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.055684931576251984
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.03815997391939163
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_causal_seed17",
+      "name": "full_causal_seed17",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "1fcd7076ad3a1b7d6eae5ef5a68be1945889d4ad112d46c23f49b0f316b278af",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.33861684799194336
+        },
+        {
+          "plan": "B",
+          "prediction": 0.28793615102767944
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0228596031665802
+        },
+        {
+          "plan": "R",
+          "prediction": 0.00040359050035476685
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": -0.026183269917964935
+        },
+        {
+          "plan": "BR",
+          "prediction": -0.052582986652851105
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_causal_seed29",
+      "name": "full_causal_seed29",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "87a5172f1763c258a67b079d61a8469d61a9d5b0b77f17c8032fc7b105604ad8",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.23043668270111084
+        },
+        {
+          "plan": "B",
+          "prediction": 0.1868508756160736
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.059071920812129974
+        },
+        {
+          "plan": "R",
+          "prediction": 0.04384959489107132
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.02850811928510666
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.012750200927257538
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_causal_seed43",
+      "name": "full_causal_seed43",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "95864e329c35b8888d0a0741d8f4b3e3b840a225f186e203b41407055e656f85",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.20284610986709595
+        },
+        {
+          "plan": "B",
+          "prediction": 0.16947722434997559
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08138270676136017
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07274197041988373
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.05887556076049805
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.04516516625881195
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_no_propagation_seed17",
+      "name": "full_no_propagation_seed17",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "8d50be7b1701141283e8313b147b4e41ba31379e2ecdf84e41348841bb893249",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.33861684799194336
+        },
+        {
+          "plan": "B",
+          "prediction": 0.28793615102767944
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0228596031665802
+        },
+        {
+          "plan": "R",
+          "prediction": 0.00040359050035476685
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": -0.026183269917964935
+        },
+        {
+          "plan": "BR",
+          "prediction": -0.052582986652851105
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_no_propagation_seed29",
+      "name": "full_no_propagation_seed29",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "008a880148340e66ccff4abca4a7fd9288b5896f610413b562fcf55beb0b97c7",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.23043668270111084
+        },
+        {
+          "plan": "B",
+          "prediction": 0.1868508756160736
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.059071920812129974
+        },
+        {
+          "plan": "R",
+          "prediction": 0.04384959489107132
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.02850811928510666
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.012750200927257538
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_occupied_full_no_propagation_seed43",
+      "name": "full_no_propagation_seed43",
+      "context": "s2pv00_occupied",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "f7c1e9fbdb23c321b0b8f379b60d7e5fde79a287b97861bab87d3fc41dc54d33",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.20284610986709595
+        },
+        {
+          "plan": "B",
+          "prediction": 0.16947722434997559
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08138270676136017
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07274197041988373
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.05887556076049805
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.04516516625881195
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_equal_label_causal_seed17",
+      "name": "equal_label_causal_seed17",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "0e0ba3be8bc55f2941170bed44db7abac8b1aad61aaaa68fa0a8ecc39ff63a5d",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.11393234133720398
+        },
+        {
+          "plan": "B",
+          "prediction": 0.08959192037582397
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0715215653181076
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06927841901779175
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.05797966942191124
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.046357739716768265
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_equal_label_causal_seed29",
+      "name": "equal_label_causal_seed29",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "d16dc6784d43e9bb929e3cf840c9296b805580ae70760b5c4299277a81d82071",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.05193999037146568
+        },
+        {
+          "plan": "B",
+          "prediction": 0.0347004197537899
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.10564498603343964
+        },
+        {
+          "plan": "R",
+          "prediction": 0.10914748907089233
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.10537272691726685
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.1017024964094162
+        }
+      ],
+      "teacher_shortlist": [
+        "R",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_equal_label_causal_seed43",
+      "name": "equal_label_causal_seed43",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "c6bc735b5af3c5dee9b19dae9b99cf7b662690cef33dfd99df11398e8e6f0820",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.16245803236961365
+        },
+        {
+          "plan": "B",
+          "prediction": 0.12799736857414246
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.09713874012231827
+        },
+        {
+          "plan": "R",
+          "prediction": 0.09564580768346786
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.08104939013719559
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06691152602434158
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_causal_seed17",
+      "name": "full_causal_seed17",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "8af9597f7ba9f4a4f425ea62cd043d711425fa9464abc2aaec96b146fe9491c9",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.11660463362932205
+        },
+        {
+          "plan": "B",
+          "prediction": 0.07658983021974564
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08732379972934723
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08128025382757187
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.07086531072854996
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06021498888731003
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_causal_seed29",
+      "name": "full_causal_seed29",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "50a0f1bbf33a6bf6072d597ce64e72f3c4524c3b7b978439accdec812a20f630",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.13604894280433655
+        },
+        {
+          "plan": "B",
+          "prediction": 0.09545931965112686
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.027686968445777893
+        },
+        {
+          "plan": "R",
+          "prediction": 0.01570674031972885
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.0076027847826480865
+        },
+        {
+          "plan": "BR",
+          "prediction": -0.0012362673878669739
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_causal_seed43",
+      "name": "full_causal_seed43",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "bc73ee18492b22c2f10d718a8d753a0b729c4cc4cd926096e5f0c8bfe4d14e96",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.13605555891990662
+        },
+        {
+          "plan": "B",
+          "prediction": 0.10691216588020325
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0732879489660263
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06840567290782928
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.05971820652484894
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.05107766389846802
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_no_propagation_seed17",
+      "name": "full_no_propagation_seed17",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "cfbca1999f2abff939df48dc17107621ff5df6c643576592fcf18b28bed1fde2",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.11660463362932205
+        },
+        {
+          "plan": "B",
+          "prediction": 0.07658983021974564
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08732379972934723
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08128025382757187
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.07086531072854996
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06021498888731003
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_no_propagation_seed29",
+      "name": "full_no_propagation_seed29",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "42d550a506b6a86cf0d436f820f8007550b87131e697aabd6913c37d33d399e1",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.09252796322107315
+        },
+        {
+          "plan": "B",
+          "prediction": 0.054516471922397614
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.09329146891832352
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08934134989976883
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.08620051294565201
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.08241983503103256
+        }
+      ],
+      "teacher_shortlist": [
+        "R_d16",
+        "B_g06",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv00_open_full_no_propagation_seed43",
+      "name": "full_no_propagation_seed43",
+      "context": "s2pv00_open",
+      "group": "s2pv00",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "04367338c73856365d5be464f65be0000a5a83909f12b6dbb75eb0a7bae3e679",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.08142425119876862
+        },
+        {
+          "plan": "B",
+          "prediction": 0.0531824454665184
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07184092700481415
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07078463584184647
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06462763994932175
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.058550819754600525
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_equal_label_causal_seed17",
+      "name": "equal_label_causal_seed17",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "244a20de2b78abc71c1d4d24a65977ea45817dcf74be480ea435a1226bc6f394",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.1948777139186859
+        },
+        {
+          "plan": "B",
+          "prediction": 0.17011120915412903
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07679161429405212
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06824755668640137
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.04922919347882271
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.02973456308245659
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_equal_label_causal_seed29",
+      "name": "equal_label_causal_seed29",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "1d18545433e2ce8136508553d95faa64319013efe75df536abb00af8a9af0e3f",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.2068507969379425
+        },
+        {
+          "plan": "B",
+          "prediction": 0.18341171741485596
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0796501636505127
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06965489685535431
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.055623751133680344
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.04160163179039955
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_equal_label_causal_seed43",
+      "name": "equal_label_causal_seed43",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "8f5782df69935af5c8c1169edda992370d1a433d42fb74998f82255e2af6a8ea",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.19660621881484985
+        },
+        {
+          "plan": "B",
+          "prediction": 0.15906193852424622
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08886203914880753
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08408186584711075
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06646065413951874
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.04924384504556656
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_causal_seed17",
+      "name": "full_causal_seed17",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "d0fd1b19c24d76925dc428c8e8c2584d1955f45c8ab8ae6e32a54c84df722bfc",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.3045867383480072
+        },
+        {
+          "plan": "B",
+          "prediction": 0.2555699348449707
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.039706841111183167
+        },
+        {
+          "plan": "R",
+          "prediction": 0.02006886899471283
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": -0.0038842037320137024
+        },
+        {
+          "plan": "BR",
+          "prediction": -0.02771608531475067
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_causal_seed29",
+      "name": "full_causal_seed29",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "46e19f1942180ed88eb58ea742d461ef2a78db42fa501bf331a1ab5bd5497258",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.2093355655670166
+        },
+        {
+          "plan": "B",
+          "prediction": 0.16718724370002747
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07339980453252792
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06035127490758896
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.04716312140226364
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.03351137042045593
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_causal_seed43",
+      "name": "full_causal_seed43",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "94f51d222fbb68fbee7d6b8b35863241fab53adffaa3d46cb0c2e8d95df71cec",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.18508656322956085
+        },
+        {
+          "plan": "B",
+          "prediction": 0.15257056057453156
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08375115692615509
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07637391984462738
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06370936334133148
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.05118681490421295
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_no_propagation_seed17",
+      "name": "full_no_propagation_seed17",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "732dfe10a9afb22efc2baa994af731030f8a6d3573ad6cb3c9633f66406783df",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.3045867383480072
+        },
+        {
+          "plan": "B",
+          "prediction": 0.2555699348449707
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.039706841111183167
+        },
+        {
+          "plan": "R",
+          "prediction": 0.02006886899471283
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": -0.0038842037320137024
+        },
+        {
+          "plan": "BR",
+          "prediction": -0.02771608531475067
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_no_propagation_seed29",
+      "name": "full_no_propagation_seed29",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "31a1e522eec14fd7d92fa3d4669b9cf3a4caab8aa95b7cce210d62ca191aeb50",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.2093355655670166
+        },
+        {
+          "plan": "B",
+          "prediction": 0.16718724370002747
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07339980453252792
+        },
+        {
+          "plan": "R",
+          "prediction": 0.06035127490758896
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.04716312140226364
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.03351137042045593
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_occupied_full_no_propagation_seed43",
+      "name": "full_no_propagation_seed43",
+      "context": "s2pv01_occupied",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "37c0a66f02f99b3a720848d64685f02f1d0208e0b781c31f858a59656e68eb76",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.18508656322956085
+        },
+        {
+          "plan": "B",
+          "prediction": 0.15257056057453156
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08375115692615509
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07637391984462738
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06370936334133148
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.05118681490421295
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_equal_label_causal_seed17",
+      "name": "equal_label_causal_seed17",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "10712cab5da5f1183e665de9f504f79fc78705ec45ae283504506543b7f33c89",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.1129017174243927
+        },
+        {
+          "plan": "B",
+          "prediction": 0.0885162204504013
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07154087722301483
+        },
+        {
+          "plan": "R",
+          "prediction": 0.0693887323141098
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.058172110468149185
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.04663384333252907
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_equal_label_causal_seed29",
+      "name": "equal_label_causal_seed29",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "58e4e1f476f72b735ce68e4145a14c4e4e30235ffbe98231e8e6f231eaa21d74",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.04975759610533714
+        },
+        {
+          "plan": "B",
+          "prediction": 0.032553818076848984
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.10462628304958344
+        },
+        {
+          "plan": "R",
+          "prediction": 0.1082412600517273
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.10454452037811279
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.10095353424549103
+        }
+      ],
+      "teacher_shortlist": [
+        "R",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_equal_label_causal_seed43",
+      "name": "equal_label_causal_seed43",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "ee72edbb373036203bd99a3aa33c2a1009781b7f2fffaf8b2ea0ee0dafa83643",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.16288572549819946
+        },
+        {
+          "plan": "B",
+          "prediction": 0.12846705317497253
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0978168323636055
+        },
+        {
+          "plan": "R",
+          "prediction": 0.09634477645158768
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.08174238353967667
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06760036200284958
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_causal_seed17",
+      "name": "full_causal_seed17",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "2226655e8f90608ba35ccab0a73a8716355eeef3d4208c4031052dce15ed65dc",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.10788480192422867
+        },
+        {
+          "plan": "B",
+          "prediction": 0.06816854327917099
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08959203958511353
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08422116190195084
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.07448583841323853
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06449650973081589
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_causal_seed29",
+      "name": "full_causal_seed29",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "6a630a0c17c72ac6dc79c86bcee44f16ac48e2b30605ab6a4014e34166cd4170",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.13189035654067993
+        },
+        {
+          "plan": "B",
+          "prediction": 0.0922994390130043
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.058547280728816986
+        },
+        {
+          "plan": "R",
+          "prediction": 0.04894152283668518
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.04295416921377182
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.03622255474328995
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_causal_seed43",
+      "name": "full_causal_seed43",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "a5007e1d2218a7f18e10881fcce88340746bba9780dd0aeb1f3faa30d5ca6286",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.13062988221645355
+        },
+        {
+          "plan": "B",
+          "prediction": 0.10183069109916687
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.07782295346260071
+        },
+        {
+          "plan": "R",
+          "prediction": 0.07363470643758774
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06555373221635818
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.05751822888851166
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_no_propagation_seed17",
+      "name": "full_no_propagation_seed17",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "869a570c6271fc6dfae12ec55a82b8665f85254f3ed1a5fed5d998b03f585db2",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.10788480192422867
+        },
+        {
+          "plan": "B",
+          "prediction": 0.06816854327917099
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.08959203958511353
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08422116190195084
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.07448583841323853
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.06449650973081589
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_no_propagation_seed29",
+      "name": "full_no_propagation_seed29",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "4ea93ae3eac78e4f248043110cf9df1d32e54c26f9874bbd37b082aad3eb2639",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.0834306851029396
+        },
+        {
+          "plan": "B",
+          "prediction": 0.045529402792453766
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.09208307415246964
+        },
+        {
+          "plan": "R",
+          "prediction": 0.08871114999055862
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.08630610257387161
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.08325842767953873
+        }
+      ],
+      "teacher_shortlist": [
+        "R_d16",
+        "R",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    },
+    {
+      "anchor": "sr1_val_s2pv01_open_full_no_propagation_seed43",
+      "name": "full_no_propagation_seed43",
+      "context": "s2pv01_open",
+      "group": "s2pv01",
+      "query_s": 5.04,
+      "has_successor": true,
+      "trace_sha256": "eb5f247a0a91f0b65dc3b1c4757a401e48a8f634cfdb1ec78c7abfe520508ba5",
+      "predictions": [
+        {
+          "plan": "B_g06",
+          "prediction": 0.07707659900188446
+        },
+        {
+          "plan": "B",
+          "prediction": 0.0489766001701355
+        },
+        {
+          "plan": "R_d16",
+          "prediction": 0.0708116739988327
+        },
+        {
+          "plan": "R",
+          "prediction": 0.0700022429227829
+        },
+        {
+          "plan": "BR_s02_d18",
+          "prediction": 0.06409050524234772
+        },
+        {
+          "plan": "BR",
+          "prediction": 0.05825783312320709
+        }
+      ],
+      "teacher_shortlist": [
+        "B_g06",
+        "R_d16",
+        "B"
+      ],
+      "prefix": {
+        "physical_valid": true,
+        "safety_valid": true,
+        "invalid": {},
+        "safety": {}
+      },
+      "successor_s": 6.04
+    }
+  ],
+  "world_hashes": {
+    "reports/course_successor_stage2_v2/models/equal_label_seed17/model.pt": "68b90eb235f54afa6de80ac2605f6ad9bdc99b1e7b52f0cf40b09f9812079b19",
+    "reports/course_successor_stage2_v2/models/equal_label_seed29/model.pt": "4f6511e2361335be5e757cb03c712b8bdc79d942df80b4315045d1bc19390ecf",
+    "reports/course_successor_stage2_v2/models/equal_label_seed43/model.pt": "7f50fbc5ef4137296b6415a04c50f7e033879e37086455dd49fa99e0fcc7cfc7",
+    "reports/course_successor_stage2_v2/models/full_seed17/model.pt": "955261618bfcf291194b22a0c0ee2ccfd75b147a106368d4e7349f8569b5a3bd",
+    "reports/course_successor_stage2_v2/models/full_seed29/model.pt": "1deb38bda18ecc6e2087bbf50c0739e02ed3d12f06d5a0aed8e1d88a0f60c2ad",
+    "reports/course_successor_stage2_v2/models/full_seed43/model.pt": "d5d148ae122a29878ee42d08253263d5cac5d0c66e2af59a89f3f1ef0a688c0f"
+  },
+  "source_sha256": "13e6baa3d0b93577d96660ff4e44869533ee6dcecda92dd10881bff89e9b0c11",
+  "checks_manifest_sha256": "99dcfef81c4d1ffa8d33331074be9c2b0fbab69674750abd3c6154a6cd100412",
+  "checks": 216,
+  "scope": "All-six physical diagnostic coverage; teaching selects only its frozen three proposals."
+}

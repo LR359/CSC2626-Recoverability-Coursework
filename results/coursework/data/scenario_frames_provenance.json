@@ -1,0 +1,20 @@
+[
+  {
+    "source_package": "Kent contribution_report",
+    "original_path": "figures/_frames/RC03-S1-opt_train_03_brakeX_brake_4.50.png",
+    "packaged_path": "figures/rc03_braking.png",
+    "sha256": "9a2b2ba7eab52e7fc1cc7d251fab4d2127cbbd1c5a4a96c1496fb6294fff5755",
+    "source_pixels": "1280 x 1330; unmodified",
+    "display_crop": "main camera, top 130 and bottom 480 pixels excluded by LaTeX viewport",
+    "outcome_source": "Kent report.md section 8.4, RC03-S1-opt variation 2, Town06 site A"
+  },
+  {
+    "source_package": "Kent contribution_report",
+    "original_path": "figures/_frames/RC03-S1-opt_train_04_brakeX_left_4.50.png",
+    "packaged_path": "figures/rc03_lateral.png",
+    "sha256": "42fdb4ba66ac6bf48032e6c529c456ed63542ab0dfd5ce4a54d2d9cf27f2b5ce",
+    "source_pixels": "1280 x 1330; unmodified",
+    "display_crop": "main camera, top 130 and bottom 480 pixels excluded by LaTeX viewport",
+    "outcome_source": "Kent report.md section 8.4, RC03-S1-opt variation 2, Town06 site A"
+  }
+]

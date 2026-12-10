@@ -1,0 +1,81 @@
+{
+  "protocol_sha256": "92a88b68cac769fac8cf1672a9af58f93d52ba950349f1b7f6ab60f21ebdc9c9",
+  "data_sha256": "492d7685942e5960db7b0d474d21b5e6cd95b624fc9529afbdc51e3596db123a",
+  "metadata_sha256": "49555cd45862eefe81414c9666398b273cf8d786fc35933128e5915a5e6c95b6",
+  "sources": {
+    "course_pedestrian_belief/model.py": "f8b32e356d927edd70a84414f2350a46b9c84f2157469f8839ad97ece71d4f60",
+    "course_pedestrian_belief/learning.py": "9519be22e0b45f368cb44316c577cb6b188881c47d2430343e9502b4ad621788",
+    "course_pedestrian_belief/encoding.py": "8d6c2ab742f146a6acd93f50a6fed66aaad4269e74bb23b2685c6b62bfd87ac7",
+    "course_pedestrian_belief/dataset.py": "a34ccb7f68de992c9861fb73d23ca1cfe5931a008d9a4e2ef89bc703effda4cc",
+    "course_pedestrian_belief/train_main.py": "e23ae57a6c4b73972373084d825ad9281438c42fa369dab5c0fa38ffcb155a89",
+    "course_pedestrian_belief/online.py": "217693546168cb3257da46786809f413f8c80af7365a804040fbecff1af153a3"
+  },
+  "arms": [
+    "direct",
+    "finite_mode",
+    "deterministic",
+    "stochastic",
+    "full",
+    "scalar",
+    "no_terminal"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "settings": {
+    "learning_rate": 0.002,
+    "updates": 600,
+    "batch_size": 24,
+    "kl_weight": 0.01,
+    "profile_weight": 0.1,
+    "training_release_values": [
+      4.1,
+      4.5,
+      3.9,
+      4.3,
+      4.7,
+      4.2,
+      4.8,
+      4.0
+    ],
+    "prior_samples_train": 4,
+    "prior_samples_evaluation": 64,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "checkpoint_rule": "Fixed final update; no validation selection",
+    "likelihood": "Gaussian observation and recovery mixture likelihood; Bernoulli support; posterior-prior KL warmup 100 updates",
+    "recovery_heads": "Separate robust compatible-mode and realized-physical-mode margin, support and progress targets. All profile arms receive both with equal weights; scalar receives robust nominal only.",
+    "profile_scope": "Observed-successor posterior profile-distance term, weight 0.1; no confirmation tuning"
+  },
+  "terminal_changed_training_groups": [
+    "m18_g01",
+    "m18_g06"
+  ],
+  "terminal_identifiable": true,
+  "fixed_shortlist": [
+    "immediate",
+    "conditioned"
+  ],
+  "fixed_shortlist_training_scores": [
+    {
+      "action": "nominal",
+      "supported": 96,
+      "mean_supported_progress": 107.51961306839182
+    },
+    {
+      "action": "conditioned",
+      "supported": 96,
+      "mean_supported_progress": 111.51522108388055
+    }
+  ],
+  "mode_mixture": [
+    0.5,
+    0.5
+  ],
+  "checkpoint_selection": "Fixed final update; validation diagnostics only"
+}

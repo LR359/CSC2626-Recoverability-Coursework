@@ -1,0 +1,1 @@
+{"definition": "RC02: rc01 scenes where nothing passes", "rule": "no policy passes", "scenes": [{"scene": {"gap": 20.0}, "runs": [{"run_id": "001_g20_brake_boundary", "dir": "results_search/rc01/carla/baseline/runs/001_g20_brake_boundary", "label": "FAIL"}, {"run_id": "000_g15_brake_best", "dir": "results_search/rc01/carla/old_batch/runs/000_g15_brake_best", "label": "FAIL"}]}]}

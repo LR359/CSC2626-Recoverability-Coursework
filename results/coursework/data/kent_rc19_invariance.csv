@@ -1,0 +1,4 @@
+batch,B_compared,C_compared,D_compared,S_FAIL->PASS,S_PASS->FAIL,S_changed,S_compared,groups
+on_rc03,51,51,51,0,2,2,50,51
+on_rc07,124,124,124,0,59,59,124,124
+on_rc10,48,49,49,1,13,14,49,49

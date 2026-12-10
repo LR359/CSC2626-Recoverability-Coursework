@@ -1,0 +1,47 @@
+{
+  "reason": "A single worker failed during CARLA map metadata acquisition, before trajectory creation. Its failed attempt is archived and the identical job is retried. Other completed runs are unchanged.",
+  "source_config_checkpoints_unchanged": true,
+  "replacement_worker_environment": {
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "runtime_diagnostic": {
+    "single_replay_seconds": {
+      "one": 1.304999828338623,
+      "default": 1.312652349472046
+    },
+    "parallel": [
+      {
+        "mode": "default",
+        "parallel_replays": 4,
+        "elapsed_s": 3.1472835540771484,
+        "outputs": [
+          "2.939530372619629 0.0",
+          "2.862271785736084 0.0",
+          "3.042196273803711 0.0",
+          "1.4675707817077637 0.0"
+        ]
+      },
+      {
+        "mode": "one",
+        "parallel_replays": 4,
+        "elapsed_s": 1.6240909099578857,
+        "outputs": [
+          "1.3311047554016113 0.0",
+          "1.3804571628570557 0.0",
+          "1.5182223320007324 0.0",
+          "1.5105016231536865 0.0"
+        ]
+      }
+    ],
+    "experiment_settings_changed": false
+  },
+  "fit_receipt_preservation": {
+    "original": "STUDENTS_COMPLETE.json",
+    "preserved": "STUDENT_FITS_COMPLETE.json",
+    "sha256": "357f4afbb4fee1f246d15d0ac61d0336ebc8b0ccb8e9b3f76704c6c867dccf68",
+    "reason": "Frozen physical collector reuses the original filename for the physical phase receipt. Preserve the complete original fit receipt before that write."
+  },
+  "resume_script": "scripts/mission17_finish_after_retry.py",
+  "resume_sha256": "19089814736e22b09b48b991ad1add1e040dafc807e09e079b28f6e3d0165927",
+  "resume_source": "\"\"\"Finish the frozen campaign after the separately archived worker-3 timeout.\"\"\"\nimport sys,time,subprocess\nfrom pathlib import Path\nROOT=Path(__file__).resolve().parents[1]\nsys.path.insert(0,str(ROOT))\nfrom course_post_action_learning.common import BASE,read,sha,immutable\nfrom course_post_action_learning.campaign import run,verify_learning\nfrom course_post_action_learning.complete import record\n\ndef state(unit):\n    return subprocess.check_output(['systemctl','--user','show',unit,'-p','ActiveState','--value'],text=True).strip()\n\ndef main():\n    record('worker_retry_recovery','WAITING',reason='Original worker 3 exited on a pre-trajectory CARLA map timeout. Replacement executes unchanged assigned jobs; original coordinator retains its nonzero worker exit.')\n    units=['course-m17-complete.service','course-m17-student-worker3-retry.service']\n    while any(state(u) in ['active','activating','deactivating'] for u in units):time.sleep(10)\n    jobs=read(BASE/'STUDENTS_JOBS.json')\n    missing=[j['tag'] for j in jobs if not (BASE/'runs'/j['tag']/'provenance.json').exists()]\n    assert not missing,'Do not advance with missing physical assignments: '+str(missing)\n    assert len(jobs)==936\n    verify_learning()\n    fit_receipt=read(BASE/'STUDENT_FITS_COMPLETE.json');assert len(fit_receipt['fits'])==12\n    record('worker_retry_recovery','COMPLETE',physical_assignments=len(jobs),fit_receipt_sha256=sha(BASE/'STUDENT_FITS_COMPLETE.json'))\n    # The frozen physical collector uses STUDENTS_COMPLETE.json for its phase\n    # receipt. Its earlier fit receipt is preserved verbatim under the explicit\n    # STUDENT_FITS_COMPLETE.json name before that phase receipt is written.\n    for phase in ['students','demos','close']:\n        record(phase,'RESUMED_AFTER_ARCHIVED_INFRASTRUCTURE_FAILURE');start=time.time()\n        try:run('campaign',phase)\n        except BaseException as e:\n            record(phase,'FAILED',reason=str(e),elapsed_seconds=time.time()-start);raise\n        record(phase,'COMPLETE',elapsed_seconds=time.time()-start)\n    assert read(BASE/'RELEASE.json')['complete']\n    record('mission17','PACKAGES_READY_FOR_VISUAL_REVIEW')\nif __name__=='__main__':main()\n"
+}

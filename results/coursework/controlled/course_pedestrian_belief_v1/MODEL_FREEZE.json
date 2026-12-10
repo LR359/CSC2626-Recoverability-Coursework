@@ -1,0 +1,133 @@
+{
+  "fits": [
+    {
+      "arm": "direct",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/direct_17/model.pt",
+      "sha256": "f01b17fcb0c8683d1d6f1da2581db490edc852ef760aae72dadece92563f39cc"
+    },
+    {
+      "arm": "direct",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/direct_29/model.pt",
+      "sha256": "0bc75680d3c0fa0a8098162cd5e5a68cbb0bd051c8fdb26d4a0bb1c695247822"
+    },
+    {
+      "arm": "direct",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/direct_43/model.pt",
+      "sha256": "2f577a6bb4159aa7c5c2730fee7c004e7704ecac17853b1261ac146d006e23e9"
+    },
+    {
+      "arm": "finite_mode",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/finite_mode_17/model.pt",
+      "sha256": "ae93404bcd01304a4b314e89048097b50ef5c94a837e42653aacabda4cb658ba"
+    },
+    {
+      "arm": "finite_mode",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/finite_mode_29/model.pt",
+      "sha256": "868e371c7e8e93d5311b0904a99ca0dca96d0c844b7fd382b88e383a37464cb4"
+    },
+    {
+      "arm": "finite_mode",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/finite_mode_43/model.pt",
+      "sha256": "163e7e85591fe67df1ec0c52321596b93f7ae8221955b9739bdba619d91b86f2"
+    },
+    {
+      "arm": "deterministic",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/deterministic_17/model.pt",
+      "sha256": "638c0a372af5b6b5af2de906aad492312d52d904f8c4cfb2c7925cfab69d5c30"
+    },
+    {
+      "arm": "deterministic",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/deterministic_29/model.pt",
+      "sha256": "42f12a6649f5d7740cba60684bc644ee07578a0ab9db08d4cde472eb5616779b"
+    },
+    {
+      "arm": "deterministic",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/deterministic_43/model.pt",
+      "sha256": "a808060d83682300fecc43116e7ab7a55edd071525c088706108491a26917340"
+    },
+    {
+      "arm": "stochastic",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/stochastic_17/model.pt",
+      "sha256": "5176131cbe4a16ea7fb88cbcf17dc5e3059caa1687a5859ea380d1dab61e7175"
+    },
+    {
+      "arm": "stochastic",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/stochastic_29/model.pt",
+      "sha256": "d15cb848ee0162dd227d838316a69d9fd8c402efcb2ddbe4f9f69ad4cc95d931"
+    },
+    {
+      "arm": "stochastic",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/stochastic_43/model.pt",
+      "sha256": "1f4c0991e44f9c5830e38ef285af7580813092a8ea795e969d46f92ada001047"
+    },
+    {
+      "arm": "full",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/full_17/model.pt",
+      "sha256": "7dd5ad33a69b14eae1f17f14fa1a7f4aae1c8caa707e773a3c30586a2f8ada2b"
+    },
+    {
+      "arm": "full",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/full_29/model.pt",
+      "sha256": "c861f9b921bc056d3fb810d9dfd71547fd531f67d071c9556b5942479038e095"
+    },
+    {
+      "arm": "full",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/full_43/model.pt",
+      "sha256": "736e017b6f76ad787b1049bbf389f0a504e67e176ade16b7920a9e2cbd401033"
+    },
+    {
+      "arm": "scalar",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/scalar_17/model.pt",
+      "sha256": "b60faf04316446aae6838a6dcc7e8b1bfab05cdc10f25a94561616b07a95fb9f"
+    },
+    {
+      "arm": "scalar",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/scalar_29/model.pt",
+      "sha256": "4d6b1190e0f2338e26e7d76e2671ae9ffb174ffcb1bdd1f5495cfd46f51b40c6"
+    },
+    {
+      "arm": "scalar",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/scalar_43/model.pt",
+      "sha256": "10d7fff438438be35b06fa94d5420c0dbb9196330599a2b11a54a057837732bd"
+    },
+    {
+      "arm": "no_terminal",
+      "seed": 17,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/no_terminal_17/model.pt",
+      "sha256": "49b56cfd6bead77446495ac8ae3c238875258c85a6e503faaec039e520218b4c"
+    },
+    {
+      "arm": "no_terminal",
+      "seed": 29,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/no_terminal_29/model.pt",
+      "sha256": "146a333354638e1b1328e2be84fd76fa909a20612aec2f69354c8f8331b122d7"
+    },
+    {
+      "arm": "no_terminal",
+      "seed": 43,
+      "checkpoint": "reports/course_pedestrian_belief_v1/models/no_terminal_43/model.pt",
+      "sha256": "7b12770f025caac8a9c70d717dae616d73f9648e19642325bf87afd13e4249da"
+    }
+  ],
+  "learning_registration_sha256": "ccbd8e505dc6165a4732aa53cb46ed28527916406c9821f16ee3fd3c61ca8c62",
+  "online_source_sha256": "217693546168cb3257da46786809f413f8c80af7365a804040fbecff1af153a3",
+  "frozen_time_unix": 1795097280.4841125
+}

@@ -1,0 +1,113 @@
+{
+  "fits": [
+    {
+      "name": "equal_label_causal_seed17",
+      "condition": "control",
+      "numpy_sha256": "a2863006ae549c00641052060acc4d972908072f088387f6686cec574de952db",
+      "checkpoint_sha256": "9865d7ee7a0252b203edcc3c543d3bf28a5d0cb516b70b31e415a7c84663a81d"
+    },
+    {
+      "name": "equal_label_causal_seed17",
+      "condition": "standardized",
+      "numpy_sha256": "f23e3e7a941e29a221786cef6f106c4f867137ff949a374a236ab40669cf06d5",
+      "checkpoint_sha256": "701e94beebe00873a7981b92dfd240fdcf438304ba5a75862b34b22f26b55266"
+    },
+    {
+      "name": "full_causal_seed17",
+      "condition": "control",
+      "numpy_sha256": "a2863006ae549c00641052060acc4d972908072f088387f6686cec574de952db",
+      "checkpoint_sha256": "62fc797619040527e1b074ed9e16a79024066a5db207dd08628212ade7c0246b"
+    },
+    {
+      "name": "full_causal_seed17",
+      "condition": "standardized",
+      "numpy_sha256": "f23e3e7a941e29a221786cef6f106c4f867137ff949a374a236ab40669cf06d5",
+      "checkpoint_sha256": "44c6c0183bb713e346e4a26659a3d99cca7250d4da6a4d1b8c50b2f8ad8c7c86"
+    },
+    {
+      "name": "full_no_propagation_seed17",
+      "condition": "control",
+      "numpy_sha256": "a2863006ae549c00641052060acc4d972908072f088387f6686cec574de952db",
+      "checkpoint_sha256": "401ce4b3ed8d6d5dea62a90360e431919173240c6ba08dbc592ecb2925bb69fb"
+    },
+    {
+      "name": "full_no_propagation_seed17",
+      "condition": "standardized",
+      "numpy_sha256": "f23e3e7a941e29a221786cef6f106c4f867137ff949a374a236ab40669cf06d5",
+      "checkpoint_sha256": "536899fa356e143a0781a4b00b63b1f21e81bff0361b729add8356c61405026b"
+    },
+    {
+      "name": "equal_label_causal_seed29",
+      "condition": "control",
+      "numpy_sha256": "200fa478f86189ea991680ce93953e9c8665e438ac7c7e2e04135f59c021deb8",
+      "checkpoint_sha256": "f9e101f6d5305ca3ee550e321e3231c3525df51cf01cee171c0a0182a0202b5b"
+    },
+    {
+      "name": "equal_label_causal_seed29",
+      "condition": "standardized",
+      "numpy_sha256": "b4460cb38e99221e5a5c737a11683d59971d09f34c8bfed7378611529c801c4e",
+      "checkpoint_sha256": "e2a93e7cb54643ddafcfd03fc4b4692ac7a751f8a6e3e32d65c882ac6795880f"
+    },
+    {
+      "name": "full_causal_seed29",
+      "condition": "control",
+      "numpy_sha256": "5d6af689f52e5e72c766b2afc314d5dcd9b7361d851043e8938f9bb2ea4159b0",
+      "checkpoint_sha256": "344f915054cb5b6673f9e3bde786b9e8b90bf50ca1d91c6b99f9ff8305f94233"
+    },
+    {
+      "name": "full_causal_seed29",
+      "condition": "standardized",
+      "numpy_sha256": "9d93429f50e16de6bb228034207dc2375686c71fd02ef57019d1efc9714480d9",
+      "checkpoint_sha256": "11b4fe2c4ee176a0f7309f431c39f0893ae19440c4b352151dc5c6f90230c0c6"
+    },
+    {
+      "name": "full_no_propagation_seed29",
+      "condition": "control",
+      "numpy_sha256": "60c62cb12a5f94ae90ea0e23248dd03c395d97106cc071a8efcab83031fb3998",
+      "checkpoint_sha256": "d70e55f50fd67d321a3d1f2794046414a90fc601a272238ffb7d911cdef59f30"
+    },
+    {
+      "name": "full_no_propagation_seed29",
+      "condition": "standardized",
+      "numpy_sha256": "dc87a3cf583ea95a3cc0def4770deb7adfaf11916fa2fb71f17f89157dc53c54",
+      "checkpoint_sha256": "0a937f0be820daa6535d833db54632d4d36ea4d44f816c6af7b3cb0e3444497b"
+    },
+    {
+      "name": "equal_label_causal_seed43",
+      "condition": "control",
+      "numpy_sha256": "ee170855c8e56b238f866f729d9b6ee18a47f1c19dd066195d753cd437d5b89a",
+      "checkpoint_sha256": "809fe450c8909def7d35c39a3c736a323c943a6a06607d14d3f289ff6f8470a7"
+    },
+    {
+      "name": "equal_label_causal_seed43",
+      "condition": "standardized",
+      "numpy_sha256": "a544bd7fefb4c98599eab841625fcfb265a998bcc266734e2afb2e17847883ca",
+      "checkpoint_sha256": "5391c3db37c4f9290e37a7c9890a1164df7d3b13c35ce0dcfefb5671281fce12"
+    },
+    {
+      "name": "full_causal_seed43",
+      "condition": "control",
+      "numpy_sha256": "2b09044e2cb4dc1b0265ce518b47727e10a18b160888ef97ae0ff50019b3a9f1",
+      "checkpoint_sha256": "92400833b0f55e4940511db3c8cee7e4bd58e31bd91048c473e2807e8e8b7675"
+    },
+    {
+      "name": "full_causal_seed43",
+      "condition": "standardized",
+      "numpy_sha256": "83ab0ef35be1c292d8644a09e8f16ac3e86d81a3c4d3ec3035e8f72efb4a4c66",
+      "checkpoint_sha256": "7a3945f7804929d4ea475095f5e2426f61cf0779563755e5362e124ccd13ba2e"
+    },
+    {
+      "name": "full_no_propagation_seed43",
+      "condition": "control",
+      "numpy_sha256": "ee170855c8e56b238f866f729d9b6ee18a47f1c19dd066195d753cd437d5b89a",
+      "checkpoint_sha256": "359036da12e41d3bb6915288912f018ee74c6c438b86bec40734d723ec117aa1"
+    },
+    {
+      "name": "full_no_propagation_seed43",
+      "condition": "standardized",
+      "numpy_sha256": "a544bd7fefb4c98599eab841625fcfb265a998bcc266734e2afb2e17847883ca",
+      "checkpoint_sha256": "c9d6abaeb36b4da901891cbc7883db71a39df82986de3ecaf0738ae3b7fed2d7"
+    }
+  ],
+  "fit_protocol_sha256": "7b58cd4b0538ef89fb7939d92cf5d1a2ffe4fa69779f1957d4d93370d64cf86f"
+}

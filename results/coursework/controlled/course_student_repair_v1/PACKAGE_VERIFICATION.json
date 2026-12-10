@@ -1,0 +1,8 @@
+{
+  "pass_": true,
+  "zip_sha256": "f086c9ce355d180db52aae030a305e96eb16491d0f6d2611f135516078e185d2",
+  "members_verified": 790,
+  "evaluation_exactly_reproduced": true,
+  "extraction": "/tmp/course_student_repair_review_1cqi673u",
+  "scope": "Fresh extraction, CPU offline evaluation, exact full JSON equality. Raw CARLA replay not rerun from package."
+}

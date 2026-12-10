@@ -1,0 +1,34 @@
+{
+  "pass_all": true,
+  "repository": "LR359/recoverability-project",
+  "private": true,
+  "branch": "coursework",
+  "release_url": "https://github.com/LR359/recoverability-project/releases/tag/course-pedestrian-belief-v1",
+  "tag": "course-pedestrian-belief-v1",
+  "target": "21b6014789b862f2e5b8e3bb68712278f03913fa",
+  "assets": [
+    {
+      "name": "mission18_llm_review.zip",
+      "bytes": 305533007,
+      "sha256": "3dc0261d3aa4265c4cea892ab3bd53704a5d28f8599d82483a8ed7ff3b2132c7",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-pedestrian-belief-v1/mission18_llm_review.zip",
+      "checks": {
+        "size": true,
+        "sha256": true,
+        "uploaded": true
+      }
+    },
+    {
+      "name": "mission18_portable_demo.zip",
+      "bytes": 172999880,
+      "sha256": "5d68901280c672887accb2cb356cd858fa0713e22c82bd4d55ca44b364dcb03e",
+      "url": "https://github.com/LR359/recoverability-project/releases/download/course-pedestrian-belief-v1/mission18_portable_demo.zip",
+      "checks": {
+        "size": true,
+        "sha256": true,
+        "uploaded": true
+      }
+    }
+  ],
+  "verified_unix": 1795101148.4802372
+}

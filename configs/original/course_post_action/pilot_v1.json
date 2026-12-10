@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-18T18:33:34.876296+00:00",
+  "scope": "TRAIN-only paired engineering pilot. No fitting, validation/test use or learned-method performance claim.",
+  "parent_sha256": "bc1b8289c06377d42af1d41ac0e7567e60d24b040236991fb48237a446a0ec51",
+  "groups": [
+    {
+      "id": "s2pt00_occupied",
+      "base_group": "s2pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt00_open",
+      "base_group": "s2pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt05_occupied",
+      "base_group": "s2pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt05_open",
+      "base_group": "s2pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "plans": [
+    "cue/BR",
+    "BR/h0.5/R_d16"
+  ],
+  "library": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    }
+  ],
+  "continuations": [
+    "B_g06",
+    "B",
+    "R_d16",
+    "R",
+    "BR_s02_d18",
+    "BR"
+  ],
+  "conditions": [
+    "early",
+    "post_action"
+  ],
+  "observation_s": 0.4,
+  "observer_cadence_s": 0.1,
+  "timing": "Early: cue+1s. Post-action: first cue-relative 10Hz decision tick at least .4s after the first emergency tracker output actually applies. Clock uses causal release metadata; traces independently verify it. Prior plan switches reset the unchanged .65s hold.",
+  "physical": "28s, dt .02s, original .65s delay, retained pending queue, unchanged tracking/envelope/terminal/reference checks. Each second decision still incurs the original .65s hold.",
+  "selection": "Two endpoint TRAIN parameter groups, both occupied/open; one unswitched and one .5s switched plan. Fixed initial plans isolate timing from student seed/fit. Not representative of every learned plan.",
+  "evaluation": "Six continuations per timing/plan/context. Count physical validity and prefix safety separately; invalid prefixes never become positive training labels. Retain all failures and unresolved cases.",
+  "gate": {
+    "mechanical": "All 8 post-action states: exact replay, verified first application, >=.4s non-held feedback, changed actuator output and observable ego motion; all six continuations share exact predecision state/queue; early/post conditions share prefix through early decision.",
+    "learning_readiness": "All 8 post-action prefixes physically and safety valid, every context has at least one prefix with both supported and refuted complete continuations; no unresolved complete references. This is an engineering gate, not generalization evidence."
+  },
+  "stopping": "No adaptive timing sweep. A failed gate yields a documented diagnosis and separately registered repair; do not loosen constraints or silently omit failed cases."
+}

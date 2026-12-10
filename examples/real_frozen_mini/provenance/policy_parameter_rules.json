@@ -1,0 +1,299 @@
+{
+  "escape:brake": {
+    "parameter": "t_react",
+    "bounds": [
+      0.13718398313961208,
+      0.14960910758226387,
+      0.5407440728364757,
+      0.5734590579313668
+    ],
+    "training_unique_values": 26,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "escape:lane_change": {
+    "parameter": "t_react",
+    "bounds": [
+      0.14142779812846867,
+      0.17277986371775603,
+      0.5447982316361792,
+      0.5898473373173985
+    ],
+    "training_unique_values": 54,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "escape:staged": {
+    "parameter": "t_react",
+    "bounds": [
+      0.15728712060223338,
+      0.21714042050005855,
+      0.44492425461667134,
+      0.5471539560748313
+    ],
+    "training_unique_values": 24,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "lane_change_family:abort": {
+    "parameter": "ttc_abort",
+    "bounds": [
+      3.9627142362763985,
+      4.899689238920723,
+      7.022205032429266,
+      7.259200216624659
+    ],
+    "training_unique_values": 21,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "lane_change_family:abort_surge": {
+    "parameter": "ttc_abort",
+    "bounds": [
+      3.3712557958875013,
+      3.9746832158417003,
+      6.669964148132897,
+      6.983544412086624
+    ],
+    "training_unique_values": 20,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "lane_change_family:commit_surge": {
+    "parameter": "surge_dur",
+    "bounds": [
+      3.0121686049739735,
+      3.0714151497171174,
+      3.6727459805465763,
+      3.7216931231709895
+    ],
+    "training_unique_values": 12,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.brake:brake": {
+    "parameter": "b_frac",
+    "bounds": [
+      0.666706673798852,
+      0.6962456055925438,
+      0.9157886997645189,
+      0.9651744333975552
+    ],
+    "training_unique_values": 223,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.brake_free:brake_free": {
+    "parameter": "b_frac",
+    "bounds": [
+      0.40917805842323435,
+      0.5326245628065169,
+      0.9015083425808736,
+      0.9462678444048307
+    ],
+    "training_unique_values": 145,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.left:left": {
+    "parameter": "t_start",
+    "bounds": [
+      0.005059535306827482,
+      0.013723234729479039,
+      0.10095140451653802,
+      0.13203313695902832
+    ],
+    "training_unique_values": 139,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.memory_left:memory_left": {
+    "parameter": "A_lat",
+    "bounds": [
+      3.3937675728108143,
+      3.754527774929572,
+      5.237403782326124,
+      5.662383574615819
+    ],
+    "training_unique_values": 83,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.merge_back:merge_back": {
+    "parameter": "A_lat",
+    "bounds": [
+      3.669319189754272,
+      4.058112822111607,
+      5.996463151561526,
+      6.720663198280252
+    ],
+    "training_unique_values": 119,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.merge_front:merge_front": {
+    "parameter": "A_lat",
+    "bounds": [
+      3.6331087015201606,
+      3.94165347882383,
+      5.278652506972531,
+      5.338268147578086
+    ],
+    "training_unique_values": 51,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.overtake:overtake": {
+    "parameter": "A_lat",
+    "bounds": [
+      3.638309273489269,
+      3.921671799140326,
+      5.1854375633529095,
+      5.490254187333625
+    ],
+    "training_unique_values": 31,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.right:right": {
+    "parameter": "t_start",
+    "bounds": [
+      0.01063788623171824,
+      0.01944930777200092,
+      0.10717701431303302,
+      0.12330565786001596
+    ],
+    "training_unique_values": 86,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.right>away:right>away": {
+    "parameter": "t_start",
+    "bounds": [
+      0.005530989733811151,
+      0.016982457273545675,
+      0.11322650736180481,
+      0.126023892760207
+    ],
+    "training_unique_values": 29,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.right>return:right>return": {
+    "parameter": "t_start",
+    "bounds": [
+      0.018119874217023525,
+      0.03332499618186124,
+      0.11181529822033555,
+      0.1679429812155414
+    ],
+    "training_unique_values": 24,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.right>stay:right>stay": {
+    "parameter": "t_start",
+    "bounds": [
+      0.009884184737744543,
+      0.020302274206756402,
+      0.11604798425834845,
+      0.12736035051893652
+    ],
+    "training_unique_values": 25,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.shift_pass:shift_pass": {
+    "parameter": "D",
+    "bounds": [
+      7.318383995913806,
+      7.814592143334916,
+      14.109227132324154,
+      22.42840889991667
+    ],
+    "training_unique_values": 37,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.stop_end:stop_end": {
+    "parameter": "d_gap",
+    "bounds": [
+      3.751725816198506,
+      5.475575534487834,
+      22.472798467029854,
+      24.149625808242742
+    ],
+    "training_unique_values": 85,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.wait_overtake:wait_overtake": {
+    "parameter": "A_lat",
+    "bounds": [
+      2.821567803454497,
+      3.000280446126033,
+      4.064991278983423,
+      4.270302937723008
+    ],
+    "training_unique_values": 41,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "options.watch_merge:watch_merge": {
+    "parameter": "A_lat",
+    "bounds": [
+      3.7784672123821403,
+      4.098796020883178,
+      5.186450162196073,
+      5.386094175115254
+    ],
+    "training_unique_values": 51,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "pre_slow:pre_slow": {
+    "parameter": "v_slow",
+    "bounds": [
+      3.912454612539448,
+      4.365687103308294,
+      5.871170684558514,
+      6.23638065446733
+    ],
+    "training_unique_values": 30,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "profile_policy:brake": {
+    "parameter": "d0",
+    "bounds": [
+      0.3786656403578781,
+      0.7069227741742411,
+      1.7187379169624717,
+      1.847813867453881
+    ],
+    "training_unique_values": 38,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "profile_policy:surge_brake": {
+    "parameter": "d0",
+    "bounds": [
+      0.29911445030982053,
+      0.5587635569780449,
+      1.6466413355536516,
+      1.7787212668822738
+    ],
+    "training_unique_values": 37,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "profile_policy:two_stage": {
+    "parameter": "d0",
+    "bounds": [
+      0.1779090044394001,
+      0.45306136948035874,
+      1.8568435830631955,
+      1.9411815647599973
+    ],
+    "training_unique_values": 37,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "reachable_set_pedestrian:reachable_set": {
+    "parameter": "v_ped_max",
+    "bounds": [
+      2.023939714267192,
+      3.0797453925202394,
+      4.0925551861455585,
+      4.211484133109575
+    ],
+    "training_unique_values": 24,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  },
+  "react_to_motion:react": {
+    "parameter": "thr",
+    "bounds": [
+      0.32158334919118187,
+      0.7924982424288209,
+      2.157338757020855,
+      2.4386895794872983
+    ],
+    "training_unique_values": 24,
+    "source": "Revised TRAIN executed-program active searched parameters only"
+  }
+}

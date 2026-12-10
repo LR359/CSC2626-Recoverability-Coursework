@@ -1,0 +1,2816 @@
+{
+  "direct_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 7,
+      "missed_supports": 24,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 37,
+      "exact_sets": 52,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.15501153649268173,
+          "brier": 0.0771924400297858,
+          "logloss": 0.23478198796740057,
+          "progress_mae": 28.54906385490215,
+          "coverage90": 1.0,
+          "nll": -1.3773716952445456
+        },
+        "m18_g01": {
+          "mae": 0.18800450098195443,
+          "brier": 0.0795226810769423,
+          "logloss": 0.2543271439354638,
+          "progress_mae": 21.079865118617175,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.1739689953367884
+        },
+        "m18_g02": {
+          "mae": 0.16642781130350193,
+          "brier": 0.07701683007887544,
+          "logloss": 0.23370283550308096,
+          "progress_mae": 24.81066533059998,
+          "coverage90": 1.0,
+          "nll": -1.1849795576038844
+        },
+        "m18_g03": {
+          "mae": 0.17848785099478498,
+          "brier": 0.06722390789204222,
+          "logloss": 0.2130381355182761,
+          "progress_mae": 20.342264499468804,
+          "coverage90": 0.8888888888888888,
+          "nll": -1.2412025186865858
+        },
+        "m18_g04": {
+          "mae": 0.14141104380298702,
+          "brier": 0.041897262408342587,
+          "logloss": 0.14698968048427294,
+          "progress_mae": 32.61827159655134,
+          "coverage90": 0.96875,
+          "nll": -1.4381990277291408
+        },
+        "m18_g05": {
+          "mae": 0.14642126118459597,
+          "brier": 0.05098998306049632,
+          "logloss": 0.1727010214650449,
+          "progress_mae": 26.937306715042542,
+          "coverage90": 0.9705882352941176,
+          "nll": -1.374227203030145
+        },
+        "m18_g06": {
+          "mae": 0.19114086807241662,
+          "brier": 0.073464551433981,
+          "logloss": 0.23261665798930023,
+          "progress_mae": 22.001336845638047,
+          "coverage90": 0.8888888888888888,
+          "nll": -1.2405211673822047
+        },
+        "m18_g07": {
+          "mae": 0.15770316204171372,
+          "brier": 0.0562485314402067,
+          "logloss": 0.1832806210147351,
+          "progress_mae": 24.311319725586962,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.3377334456032077
+        }
+      },
+      "mae": 0.16557600435932954,
+      "brier": 0.06544452342758406,
+      "logloss": 0.20892976048469683,
+      "progress_mae": 25.081261710800874,
+      "coverage90": 0.9499208869153721,
+      "nll": -1.2960254513270628,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 6,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.2356190909819492,
+          "brier": 0.09976768655879055,
+          "logloss": 0.3036374401356189,
+          "progress_mae": 20.368216397857502,
+          "coverage90": 0.6666666666666666,
+          "nll": -0.9172732005407405
+        },
+        "m18_g09": {
+          "mae": 0.14585643397719075,
+          "brier": 0.06770121074255041,
+          "logloss": 0.2095316751197136,
+          "progress_mae": 24.247322812958107,
+          "coverage90": 0.8235294117647058,
+          "nll": -1.1904329707432904
+        }
+      },
+      "mae": 0.19073776247956997,
+      "brier": 0.08373444865067048,
+      "logloss": 0.25658455762766624,
+      "progress_mae": 22.307769605407806,
+      "coverage90": 0.7450980392156863,
+      "nll": -1.0538530856420154,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "direct_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 5,
+      "missed_supports": 28,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 37,
+      "exact_sets": 52,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.18582723096722054,
+          "brier": 0.08277410936957365,
+          "logloss": 0.24857380102554152,
+          "progress_mae": 27.684890262544315,
+          "coverage90": 1.0,
+          "nll": -1.199720072871824
+        },
+        "m18_g01": {
+          "mae": 0.22612293936639796,
+          "brier": 0.09834481092940595,
+          "logloss": 0.29671551943468394,
+          "progress_mae": 19.537546105570176,
+          "coverage90": 0.8857142857142857,
+          "nll": -1.0348009738137158
+        },
+        "m18_g02": {
+          "mae": 0.20012835165424253,
+          "brier": 0.08561700356991263,
+          "logloss": 0.2542932740127837,
+          "progress_mae": 24.869982449233255,
+          "coverage90": 0.7777777777777778,
+          "nll": -0.7163003221274465
+        },
+        "m18_g03": {
+          "mae": 0.15559811117316513,
+          "brier": 0.059415602598924325,
+          "logloss": 0.20053069188788616,
+          "progress_mae": 22.956353265770808,
+          "coverage90": 1.0,
+          "nll": -1.280063189821964
+        },
+        "m18_g04": {
+          "mae": 0.13903297081834998,
+          "brier": 0.04544065972890336,
+          "logloss": 0.15867467699917176,
+          "progress_mae": 29.999145012278625,
+          "coverage90": 0.8125,
+          "nll": -1.283996805552818
+        },
+        "m18_g05": {
+          "mae": 0.12622765102107633,
+          "brier": 0.059151510147017056,
+          "logloss": 0.19284439397808686,
+          "progress_mae": 24.503322503102968,
+          "coverage90": 1.0,
+          "nll": -1.504625171038368
+        },
+        "m18_g06": {
+          "mae": 0.21267048093457108,
+          "brier": 0.07706470614725897,
+          "logloss": 0.24530724394932127,
+          "progress_mae": 20.8017641526652,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.9942971610654526
+        },
+        "m18_g07": {
+          "mae": 0.1682752973593044,
+          "brier": 0.06002721549014127,
+          "logloss": 0.1937983575769263,
+          "progress_mae": 23.706330434048564,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.3420056128952669
+        }
+      },
+      "mae": 0.176735379161791,
+      "brier": 0.07097945224764216,
+      "logloss": 0.22384224485805018,
+      "progress_mae": 24.25741677315174,
+      "coverage90": 0.9130343614718615,
+      "nll": -1.169476163648357,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 8,
+      "missed_supports": 2,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 4,
+      "exact_sets": 14,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.23198948541259767,
+          "brier": 0.09603102506233309,
+          "logloss": 0.28219403535984017,
+          "progress_mae": 19.483813216094713,
+          "coverage90": 0.8666666666666667,
+          "nll": -1.2749009475606923
+        },
+        "m18_g09": {
+          "mae": 0.13714486124487626,
+          "brier": 0.060201111649816064,
+          "logloss": 0.1958373319610507,
+          "progress_mae": 24.1269504538672,
+          "coverage90": 1.0,
+          "nll": -1.3036262403131038
+        }
+      },
+      "mae": 0.18456717332873696,
+      "brier": 0.07811606835607457,
+      "logloss": 0.23901568366044543,
+      "progress_mae": 21.805381834980956,
+      "coverage90": 0.9333333333333333,
+      "nll": -1.289263593936898,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "direct_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 13,
+      "missed_supports": 10,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 33,
+      "exact_sets": 54,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 108,
+      "admission_false": 0,
+      "admission_missed": 61,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.16926056690386723,
+          "brier": 0.05171241898817189,
+          "logloss": 0.17875960202765478,
+          "progress_mae": 31.99605361041684,
+          "coverage90": 1.0,
+          "nll": -1.1002496407339386
+        },
+        "m18_g01": {
+          "mae": 0.20707799209146616,
+          "brier": 0.09131994588444227,
+          "logloss": 0.28208828976223116,
+          "progress_mae": 16.937597548357815,
+          "coverage90": 0.6857142857142857,
+          "nll": -0.6484463167170705
+        },
+        "m18_g02": {
+          "mae": 0.17537173961870833,
+          "brier": 0.04609970997814299,
+          "logloss": 0.16581873715503445,
+          "progress_mae": 29.681705234326177,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.6903049917816241
+        },
+        "m18_g03": {
+          "mae": 0.22172210304172824,
+          "brier": 0.07359254013477551,
+          "logloss": 0.22086405674039,
+          "progress_mae": 25.94848460328647,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.8000135583391411
+        },
+        "m18_g04": {
+          "mae": 0.1551295363664396,
+          "brier": 0.046017809144829364,
+          "logloss": 0.154290743454654,
+          "progress_mae": 30.894625909448063,
+          "coverage90": 0.75,
+          "nll": -0.969388194180857
+        },
+        "m18_g05": {
+          "mae": 0.14247372539120762,
+          "brier": 0.06479093938116139,
+          "logloss": 0.19949364946230985,
+          "progress_mae": 26.06745425816592,
+          "coverage90": 1.0,
+          "nll": -1.2786591127872313
+        },
+        "m18_g06": {
+          "mae": 0.20930150264944383,
+          "brier": 0.0745559334753688,
+          "logloss": 0.23797853746327405,
+          "progress_mae": 18.254386768828294,
+          "coverage90": 0.7222222222222222,
+          "nll": -0.5527176088494712
+        },
+        "m18_g07": {
+          "mae": 0.1436901020093243,
+          "brier": 0.047485007563335783,
+          "logloss": 0.16001989534328934,
+          "progress_mae": 25.498283326047975,
+          "coverage90": 0.8181818181818182,
+          "nll": -1.1486392491485493
+        }
+      },
+      "mae": 0.1780034085090232,
+      "brier": 0.0619467880687785,
+      "logloss": 0.1999141889261047,
+      "progress_mae": 25.659823907359694,
+      "coverage90": 0.8372925685425686,
+      "nll": -0.8985523340672354,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 10,
+      "missed_supports": 0,
+      "sign_false_admissions": 4,
+      "sign_missed_supports": 2,
+      "exact_sets": 10,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 26,
+      "admission_false": 0,
+      "admission_missed": 6,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.24423351085162615,
+          "brier": 0.11334526209852934,
+          "logloss": 0.34278911627058745,
+          "progress_mae": 19.006145137456134,
+          "coverage90": 0.6666666666666666,
+          "nll": -0.4395073360374886
+        },
+        "m18_g09": {
+          "mae": 0.1817426015044339,
+          "brier": 0.08396914248058661,
+          "logloss": 0.24087121437120818,
+          "progress_mae": 25.68023652315876,
+          "coverage90": 0.8235294117647058,
+          "nll": -1.01858576036133
+        }
+      },
+      "mae": 0.21298805617803002,
+      "brier": 0.09865720228955797,
+      "logloss": 0.2918301653208978,
+      "progress_mae": 22.34319083030745,
+      "coverage90": 0.7450980392156863,
+      "nll": -0.7290465481994093,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "finite_mode_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 44,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 45,
+      "exact_sets": 40,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.29628745193356815,
+          "brier": 0.1283261247280142,
+          "logloss": 0.35727119148831543,
+          "progress_mae": 29.740245885473982,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.6093310891394815
+        },
+        "m18_g01": {
+          "mae": 0.2448076213443359,
+          "brier": 0.1011315099012654,
+          "logloss": 0.3032646221293139,
+          "progress_mae": 17.75916240068725,
+          "coverage90": 0.8857142857142857,
+          "nll": -0.9635255346440713
+        },
+        "m18_g02": {
+          "mae": 0.3015677939588681,
+          "brier": 0.13138882804255095,
+          "logloss": 0.3638124511362802,
+          "progress_mae": 25.28087488539698,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.7648166074050817
+        },
+        "m18_g03": {
+          "mae": 0.2437385274222497,
+          "brier": 0.09037819805320065,
+          "logloss": 0.27820706878049195,
+          "progress_mae": 20.573900546832082,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.8330768621229507
+        },
+        "m18_g04": {
+          "mae": 0.1797880820008158,
+          "brier": 0.06530673449294909,
+          "logloss": 0.2160379429376157,
+          "progress_mae": 30.481334092682673,
+          "coverage90": 0.875,
+          "nll": -1.2771242079180238
+        },
+        "m18_g05": {
+          "mae": 0.2038883527940459,
+          "brier": 0.07466420155080535,
+          "logloss": 0.24175774092471064,
+          "progress_mae": 24.962846185744002,
+          "coverage90": 0.7647058823529411,
+          "nll": -0.8031963351025189
+        },
+        "m18_g06": {
+          "mae": 0.23291873507160135,
+          "brier": 0.08949914151898479,
+          "logloss": 0.27872048019658346,
+          "progress_mae": 19.48573584592881,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.225045103764633
+        },
+        "m18_g07": {
+          "mae": 0.22588344798236587,
+          "brier": 0.08588088675586475,
+          "logloss": 0.2612818532116044,
+          "progress_mae": 22.938973109594635,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.1118201618505625
+        }
+      },
+      "mae": 0.24111000156348134,
+      "brier": 0.0958219531304544,
+      "logloss": 0.28754416885061446,
+      "progress_mae": 23.90288411904255,
+      "coverage90": 0.8879628745437569,
+      "nll": -0.9484919877434154,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 2,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.20705618052657446,
+          "brier": 0.07960697697108363,
+          "logloss": 0.244824139111702,
+          "progress_mae": 18.112893461594915,
+          "coverage90": 0.8666666666666667,
+          "nll": -1.2305510585567079
+        },
+        "m18_g09": {
+          "mae": 0.1935332706706424,
+          "brier": 0.07365981157455966,
+          "logloss": 0.2390788966809163,
+          "progress_mae": 24.086854477532853,
+          "coverage90": 0.8823529411764706,
+          "nll": -1.1117095626526388
+        }
+      },
+      "mae": 0.20029472559860845,
+      "brier": 0.07663339427282165,
+      "logloss": 0.24195151789630914,
+      "progress_mae": 21.099873969563884,
+      "coverage90": 0.8745098039215686,
+      "nll": -1.1711303106046733,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "finite_mode_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 44,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.26429988493879586,
+          "brier": 0.11607850168788086,
+          "logloss": 0.3188391776761974,
+          "progress_mae": 31.587476207508967,
+          "coverage90": 1.0,
+          "nll": -1.1503800258025563
+        },
+        "m18_g01": {
+          "mae": 0.2561709893909968,
+          "brier": 0.0923275757381341,
+          "logloss": 0.28110174548063294,
+          "progress_mae": 18.411118608907607,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.1613758521633302
+        },
+        "m18_g02": {
+          "mae": 0.2719701538358134,
+          "brier": 0.1198771262871327,
+          "logloss": 0.32704200236593584,
+          "progress_mae": 25.353263554027194,
+          "coverage90": 1.0,
+          "nll": -1.0675223522896111
+        },
+        "m18_g03": {
+          "mae": 0.21600417349083592,
+          "brier": 0.08515781382053605,
+          "logloss": 0.2563366307835572,
+          "progress_mae": 18.739869641444155,
+          "coverage90": 1.0,
+          "nll": -1.2792150475804307
+        },
+        "m18_g04": {
+          "mae": 0.1693441566142842,
+          "brier": 0.05363820834089792,
+          "logloss": 0.17990222205046713,
+          "progress_mae": 27.674479356458452,
+          "coverage90": 1.0,
+          "nll": -1.530873707448208
+        },
+        "m18_g05": {
+          "mae": 0.18484543313022397,
+          "brier": 0.0635959873214539,
+          "logloss": 0.20998955460358074,
+          "progress_mae": 21.919806680947225,
+          "coverage90": 1.0,
+          "nll": -1.4056084822272021
+        },
+        "m18_g06": {
+          "mae": 0.2255211380420144,
+          "brier": 0.08983912088895532,
+          "logloss": 0.2759711580234928,
+          "progress_mae": 17.623644242536294,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.0727716786000714
+        },
+        "m18_g07": {
+          "mae": 0.19857287564353912,
+          "brier": 0.07941035237478763,
+          "logloss": 0.23550027919704633,
+          "progress_mae": 20.637968970863664,
+          "coverage90": 1.0,
+          "nll": -1.3825115356496542
+        }
+      },
+      "mae": 0.22334110063581297,
+      "brier": 0.08749058580747232,
+      "logloss": 0.26058534627261376,
+      "progress_mae": 22.743453407836697,
+      "coverage90": 0.9893849206349207,
+      "nll": -1.256282335220133,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 2,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.19549007255808515,
+          "brier": 0.08822348361796796,
+          "logloss": 0.26986958607043665,
+          "progress_mae": 16.953833138430046,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.3734986525140394
+        },
+        "m18_g09": {
+          "mae": 0.1762929575914838,
+          "brier": 0.06022483393074965,
+          "logloss": 0.20006249290894304,
+          "progress_mae": 21.107205098180376,
+          "coverage90": 1.0,
+          "nll": -1.4039579517003282
+        }
+      },
+      "mae": 0.18589151507478446,
+      "brier": 0.07422415877435881,
+      "logloss": 0.23496603948968986,
+      "progress_mae": 19.03051911830521,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.3887283021071837,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "finite_mode_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 11,
+      "missed_supports": 26,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.23969426980231823,
+          "brier": 0.08654579295087153,
+          "logloss": 0.26286286844197215,
+          "progress_mae": 31.99336179707355,
+          "coverage90": 1.0,
+          "nll": -1.1018226161110487
+        },
+        "m18_g01": {
+          "mae": 0.26996719201654396,
+          "brier": 0.11829502453805607,
+          "logloss": 0.33248868253081154,
+          "progress_mae": 17.79005138075154,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.1763931882578196
+        },
+        "m18_g02": {
+          "mae": 0.24770572867507948,
+          "brier": 0.08823307036490415,
+          "logloss": 0.2660709502941444,
+          "progress_mae": 26.094704265098773,
+          "coverage90": 1.0,
+          "nll": -1.1142525575168944
+        },
+        "m18_g03": {
+          "mae": 0.22082529374494708,
+          "brier": 0.078791980821804,
+          "logloss": 0.24699932717598935,
+          "progress_mae": 21.166646119500903,
+          "coverage90": 1.0,
+          "nll": -1.3009690918952643
+        },
+        "m18_g04": {
+          "mae": 0.18415157460306136,
+          "brier": 0.06458791151566809,
+          "logloss": 0.20552823811175422,
+          "progress_mae": 29.54524754388939,
+          "coverage90": 1.0,
+          "nll": -1.5698198342176393
+        },
+        "m18_g05": {
+          "mae": 0.18802484699932442,
+          "brier": 0.07824588827932254,
+          "logloss": 0.23980893660944982,
+          "progress_mae": 25.231608895119326,
+          "coverage90": 1.0,
+          "nll": -1.4592776919101613
+        },
+        "m18_g06": {
+          "mae": 0.24468633811784204,
+          "brier": 0.10006384053242763,
+          "logloss": 0.2946682692823436,
+          "progress_mae": 19.75900430572727,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.2916988343653306
+        },
+        "m18_g07": {
+          "mae": 0.19395810613419473,
+          "brier": 0.06626417384946376,
+          "logloss": 0.21247525434663295,
+          "progress_mae": 22.563329231883674,
+          "coverage90": 1.0,
+          "nll": -1.429821562489601
+        }
+      },
+      "mae": 0.2236266687616639,
+      "brier": 0.08512846035656471,
+      "logloss": 0.25761281584913726,
+      "progress_mae": 24.267994192380556,
+      "coverage90": 0.9893849206349207,
+      "nll": -1.3055069220954698,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 8,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.22952495507872334,
+          "brier": 0.10333098657622183,
+          "logloss": 0.288514751503467,
+          "progress_mae": 16.446947818789678,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.4561545114399599
+        },
+        "m18_g09": {
+          "mae": 0.18446321111118236,
+          "brier": 0.07892256982030191,
+          "logloss": 0.24109803255351658,
+          "progress_mae": 23.981069608162784,
+          "coverage90": 1.0,
+          "nll": -1.4453577374004918
+        }
+      },
+      "mae": 0.20699408309495285,
+      "brier": 0.09112677819826187,
+      "logloss": 0.26480639202849177,
+      "progress_mae": 20.214008713476233,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.4507561244202258,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "deterministic_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 33,
+      "missed_supports": 18,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.27738823675521096,
+          "brier": 0.12157890047798364,
+          "logloss": 0.3581080312630011,
+          "progress_mae": 30.26123282103663,
+          "coverage90": 0.7777777777777778,
+          "nll": -0.21519268612621978
+        },
+        "m18_g01": {
+          "mae": 0.27527059362296746,
+          "brier": 0.1272902992707518,
+          "logloss": 0.36548290648643295,
+          "progress_mae": 25.40296210501752,
+          "coverage90": 0.8285714285714286,
+          "nll": -0.5210646153044857
+        },
+        "m18_g02": {
+          "mae": 0.2760334409013205,
+          "brier": 0.12171331950238476,
+          "logloss": 0.3583936448375005,
+          "progress_mae": 30.158590712028,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.523586224410992
+        },
+        "m18_g03": {
+          "mae": 0.2434965331853433,
+          "brier": 0.09361039654617812,
+          "logloss": 0.29463486355204,
+          "progress_mae": 27.56473241619337,
+          "coverage90": 0.7777777777777778,
+          "nll": -0.2948151015938978
+        },
+        "m18_g04": {
+          "mae": 0.19416119097559223,
+          "brier": 0.08223612750142603,
+          "logloss": 0.2613233073104578,
+          "progress_mae": 32.543442021189946,
+          "coverage90": 0.875,
+          "nll": -0.7591281030386938
+        },
+        "m18_g05": {
+          "mae": 0.20539964390175658,
+          "brier": 0.09644348744059301,
+          "logloss": 0.2954781105643527,
+          "progress_mae": 32.65601050123599,
+          "coverage90": 0.7647058823529411,
+          "nll": -0.35630640482592235
+        },
+        "m18_g06": {
+          "mae": 0.24476196916424386,
+          "brier": 0.10116756278138316,
+          "logloss": 0.30970738106557844,
+          "progress_mae": 26.0873580721996,
+          "coverage90": 0.9722222222222222,
+          "nll": -0.8385328952475811
+        },
+        "m18_g07": {
+          "mae": 0.2171451365796404,
+          "brier": 0.08493120580520466,
+          "logloss": 0.270802576317285,
+          "progress_mae": 31.688388879877287,
+          "coverage90": 0.8787878787878788,
+          "nll": -0.7210180811861311
+        }
+      },
+      "mae": 0.24170709313575942,
+      "brier": 0.10362141241573815,
+      "logloss": 0.31424135267458103,
+      "progress_mae": 29.54533969109729,
+      "coverage90": 0.8454664820473644,
+      "nll": -0.5287055139667405,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 12,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.22992034990564983,
+          "brier": 0.09348279388800598,
+          "logloss": 0.28066801262848873,
+          "progress_mae": 27.35096989720646,
+          "coverage90": 0.8,
+          "nll": -0.7501933837331102
+        },
+        "m18_g09": {
+          "mae": 0.19940770907419403,
+          "brier": 0.09643786686129661,
+          "logloss": 0.2954436839091842,
+          "progress_mae": 31.41361188327685,
+          "coverage90": 0.8823529411764706,
+          "nll": -0.6407466982425098
+        }
+      },
+      "mae": 0.21466402948992191,
+      "brier": 0.09496033037465129,
+      "logloss": 0.28805584826883646,
+      "progress_mae": 29.382290890241656,
+      "coverage90": 0.8411764705882353,
+      "nll": -0.6954700409878101,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "deterministic_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 11,
+      "missed_supports": 26,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.27348861901370564,
+          "brier": 0.1124448095902062,
+          "logloss": 0.3228154019272463,
+          "progress_mae": 29.141089585633583,
+          "coverage90": 1.0,
+          "nll": -0.8710644480733457
+        },
+        "m18_g01": {
+          "mae": 0.2719802173046958,
+          "brier": 0.12063212130874221,
+          "logloss": 0.3546096755301611,
+          "progress_mae": 17.984407433149844,
+          "coverage90": 0.8285714285714286,
+          "nll": -0.6768182781416984
+        },
+        "m18_g02": {
+          "mae": 0.2799528162828606,
+          "brier": 0.11108626184131004,
+          "logloss": 0.3194837259922412,
+          "progress_mae": 25.234148528752776,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.6391877091940844
+        },
+        "m18_g03": {
+          "mae": 0.23749010008442292,
+          "brier": 0.08667777101589338,
+          "logloss": 0.2687134477165919,
+          "progress_mae": 20.540977788802792,
+          "coverage90": 1.0,
+          "nll": -0.9222555705204135
+        },
+        "m18_g04": {
+          "mae": 0.19383859038982837,
+          "brier": 0.06837083787495397,
+          "logloss": 0.22018946846518228,
+          "progress_mae": 30.23053479921857,
+          "coverage90": 1.0,
+          "nll": -1.0170842499380492
+        },
+        "m18_g05": {
+          "mae": 0.19759329588998242,
+          "brier": 0.0795060198499991,
+          "logloss": 0.24886623916809583,
+          "progress_mae": 25.763092578191195,
+          "coverage90": 1.0,
+          "nll": -1.0489296081161117
+        },
+        "m18_g06": {
+          "mae": 0.25119881859533405,
+          "brier": 0.09667996126438533,
+          "logloss": 0.29760243799008473,
+          "progress_mae": 19.339541106377293,
+          "coverage90": 0.75,
+          "nll": -0.4535263415032335
+        },
+        "m18_g07": {
+          "mae": 0.21884214990359768,
+          "brier": 0.07806677292638735,
+          "logloss": 0.24310170607159756,
+          "progress_mae": 23.87600496913573,
+          "coverage90": 0.8787878787878788,
+          "nll": -0.9051718963614944
+        }
+      },
+      "mae": 0.24054807593305344,
+      "brier": 0.09418306945898469,
+      "logloss": 0.2844227628576501,
+      "progress_mae": 24.013724598657724,
+      "coverage90": 0.9182810245310246,
+      "nll": -0.8167547627310539,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 8,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.21660682452198093,
+          "brier": 0.09425219845128131,
+          "logloss": 0.2883740714236131,
+          "progress_mae": 18.580724752021517,
+          "coverage90": 0.8,
+          "nll": -0.9312031738141638
+        },
+        "m18_g09": {
+          "mae": 0.19878712936962495,
+          "brier": 0.07929604574969812,
+          "logloss": 0.2482101215127816,
+          "progress_mae": 24.602394075945284,
+          "coverage90": 1.0,
+          "nll": -0.9252335355163706
+        }
+      },
+      "mae": 0.20769697694580294,
+      "brier": 0.08677412210048971,
+      "logloss": 0.26829209646819735,
+      "progress_mae": 21.5915594139834,
+      "coverage90": 0.9,
+      "nll": -0.9282183546652671,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "deterministic_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 11,
+      "missed_supports": 26,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.2460753963117803,
+          "brier": 0.13359440439105644,
+          "logloss": 0.3716432917129743,
+          "progress_mae": 30.94875856986237,
+          "coverage90": 0.7777777777777778,
+          "nll": -0.2890925883046686
+        },
+        "m18_g01": {
+          "mae": 0.2932552393302341,
+          "brier": 0.11306256177262913,
+          "logloss": 0.3309273317118032,
+          "progress_mae": 20.80672494702119,
+          "coverage90": 0.8,
+          "nll": -0.47849386621117396
+        },
+        "m18_g02": {
+          "mae": 0.23870998577101185,
+          "brier": 0.12617861178934708,
+          "logloss": 0.35202119017672495,
+          "progress_mae": 27.787195237651954,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.6016047569566589
+        },
+        "m18_g03": {
+          "mae": 0.22003434701199012,
+          "brier": 0.08459620331260731,
+          "logloss": 0.2628900087757825,
+          "progress_mae": 24.04544244416778,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.5654752069967622
+        },
+        "m18_g04": {
+          "mae": 0.18380347550368392,
+          "brier": 0.06739067563458118,
+          "logloss": 0.21653218208651964,
+          "progress_mae": 33.03241945040266,
+          "coverage90": 0.875,
+          "nll": -0.9000745524174183
+        },
+        "m18_g05": {
+          "mae": 0.18839922252393132,
+          "brier": 0.0790647422248526,
+          "logloss": 0.24613871384634506,
+          "progress_mae": 29.493094139973135,
+          "coverage90": 0.8823529411764706,
+          "nll": -0.6408461759801929
+        },
+        "m18_g06": {
+          "mae": 0.2415222665301312,
+          "brier": 0.09169051843633316,
+          "logloss": 0.2822767965097542,
+          "progress_mae": 22.383472448801022,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.7676051544732443
+        },
+        "m18_g07": {
+          "mae": 0.1871429706264934,
+          "brier": 0.07875382452368697,
+          "logloss": 0.24323101170353567,
+          "progress_mae": 28.079186380416505,
+          "coverage90": 0.8787878787878788,
+          "nll": -0.8536790841440249
+        }
+      },
+      "mae": 0.22486786295115702,
+      "brier": 0.09679144276063674,
+      "logloss": 0.28820756581542994,
+      "progress_mae": 27.07203670228708,
+      "coverage90": 0.8461842691622103,
+      "nll": -0.637108923185518,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 8,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.23095560907300314,
+          "brier": 0.08829715928337503,
+          "logloss": 0.2656008413786668,
+          "progress_mae": 22.52357274144474,
+          "coverage90": 0.8666666666666667,
+          "nll": -0.7443054710210142
+        },
+        "m18_g09": {
+          "mae": 0.18429875276963933,
+          "brier": 0.07913974228089694,
+          "logloss": 0.24603020316950014,
+          "progress_mae": 28.3300161642093,
+          "coverage90": 0.8823529411764706,
+          "nll": -0.8265589032404961
+        }
+      },
+      "mae": 0.20762718092132124,
+      "brier": 0.083718450782136,
+      "logloss": 0.25581552227408344,
+      "progress_mae": 25.42679445282702,
+      "coverage90": 0.8745098039215686,
+      "nll": -0.7854321871307551,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "stochastic_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 29,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.2863088433883936,
+          "brier": 0.11062611085466229,
+          "logloss": 0.3024985914394594,
+          "progress_mae": 28.18372014141364,
+          "coverage90": 0.9722222222222222,
+          "nll": -0.9297197068347121
+        },
+        "m18_g01": {
+          "mae": 0.25014252955453403,
+          "brier": 0.10819649119367661,
+          "logloss": 0.32295950238163673,
+          "progress_mae": 18.380102061755622,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.073904801322353
+        },
+        "m18_g02": {
+          "mae": 0.28259291905940415,
+          "brier": 0.10470615505529778,
+          "logloss": 0.2897964960876491,
+          "progress_mae": 25.04622963008957,
+          "coverage90": 1.0,
+          "nll": -1.051309538280827
+        },
+        "m18_g03": {
+          "mae": 0.21757342389536025,
+          "brier": 0.07285696961792956,
+          "logloss": 0.22545534187558458,
+          "progress_mae": 21.51849843566104,
+          "coverage90": 1.0,
+          "nll": -1.0882443770690358
+        },
+        "m18_g04": {
+          "mae": 0.17199939291942928,
+          "brier": 0.0536485251748347,
+          "logloss": 0.17354837724899347,
+          "progress_mae": 30.75634899903873,
+          "coverage90": 0.96875,
+          "nll": -1.432311682613226
+        },
+        "m18_g05": {
+          "mae": 0.1828349832484079,
+          "brier": 0.061087420851738315,
+          "logloss": 0.19500404648145148,
+          "progress_mae": 26.306721828296887,
+          "coverage90": 0.9705882352941176,
+          "nll": -1.1853909217433898
+        },
+        "m18_g06": {
+          "mae": 0.21371529399953287,
+          "brier": 0.08709278462456818,
+          "logloss": 0.26978792874517565,
+          "progress_mae": 19.993383179781002,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.2436100110464288
+        },
+        "m18_g07": {
+          "mae": 0.202812825723899,
+          "brier": 0.06823853302011884,
+          "logloss": 0.20563732291914374,
+          "progress_mae": 25.00857749361106,
+          "coverage90": 1.0,
+          "nll": -1.3598898260573433
+        }
+      },
+      "mae": 0.22599752647362012,
+      "brier": 0.08330662379910328,
+      "logloss": 0.24808595089738678,
+      "progress_mae": 24.399197721205944,
+      "coverage90": 0.9783299778244632,
+      "nll": -1.1705476081209145,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 6,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.2012149322323135,
+          "brier": 0.10354368635399228,
+          "logloss": 0.3068981152464653,
+          "progress_mae": 19.11894902436978,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.3721747541579608
+        },
+        "m18_g09": {
+          "mae": 0.17557904399935811,
+          "brier": 0.06307183329868914,
+          "logloss": 0.1984419275974994,
+          "progress_mae": 25.57694344133954,
+          "coverage90": 1.0,
+          "nll": -1.337703972298836
+        }
+      },
+      "mae": 0.1883969881158358,
+      "brier": 0.0833077598263407,
+      "logloss": 0.25267002142198236,
+      "progress_mae": 22.34794623285466,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.3549393632283984,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "stochastic_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 44,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.2654774796794227,
+          "brier": 0.10958749476996361,
+          "logloss": 0.3064406829704256,
+          "progress_mae": 33.79825915986482,
+          "coverage90": 1.0,
+          "nll": -1.0214548989079342
+        },
+        "m18_g01": {
+          "mae": 0.25385105522509327,
+          "brier": 0.10866622101701852,
+          "logloss": 0.3249313495340778,
+          "progress_mae": 20.472090122453977,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.0301566816815497
+        },
+        "m18_g02": {
+          "mae": 0.27156003365647163,
+          "brier": 0.10939359367915386,
+          "logloss": 0.30596996654839403,
+          "progress_mae": 27.807834000203854,
+          "coverage90": 1.0,
+          "nll": -0.9480466276231075
+        },
+        "m18_g03": {
+          "mae": 0.23273435088815825,
+          "brier": 0.08319885757757751,
+          "logloss": 0.2531833063285507,
+          "progress_mae": 20.701724404570445,
+          "coverage90": 1.0,
+          "nll": -1.0685775309518109
+        },
+        "m18_g04": {
+          "mae": 0.17751078085104882,
+          "brier": 0.05752107018891315,
+          "logloss": 0.18856539271951928,
+          "progress_mae": 31.586982054285144,
+          "coverage90": 0.96875,
+          "nll": -1.28727423982352
+        },
+        "m18_g05": {
+          "mae": 0.18839154977443925,
+          "brier": 0.06583909303596143,
+          "logloss": 0.2122409234844774,
+          "progress_mae": 24.45943269665595,
+          "coverage90": 1.0,
+          "nll": -1.1767062763101224
+        },
+        "m18_g06": {
+          "mae": 0.24122907824600034,
+          "brier": 0.09302618489465134,
+          "logloss": 0.28455705906282786,
+          "progress_mae": 19.192156173184753,
+          "coverage90": 0.9722222222222222,
+          "nll": -0.9564199761251042
+        },
+        "m18_g07": {
+          "mae": 0.210381071140646,
+          "brier": 0.07515992363116399,
+          "logloss": 0.22764185682984545,
+          "progress_mae": 22.643679114869844,
+          "coverage90": 1.0,
+          "nll": -1.2164709953657271
+        }
+      },
+      "mae": 0.23014192493266006,
+      "brier": 0.08779905484930042,
+      "logloss": 0.26294131718476477,
+      "progress_mae": 25.0827697157611,
+      "coverage90": 0.9854786706349207,
+      "nll": -1.0881384033486095,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 2,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.20747191728938125,
+          "brier": 0.09190926235347224,
+          "logloss": 0.2780885142796791,
+          "progress_mae": 21.267799506352368,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.331346139867611
+        },
+        "m18_g09": {
+          "mae": 0.18754716748427086,
+          "brier": 0.06543472152632263,
+          "logloss": 0.2112910261590767,
+          "progress_mae": 23.289295947496036,
+          "coverage90": 1.0,
+          "nll": -1.1792989586408544
+        }
+      },
+      "mae": 0.19750954238682605,
+      "brier": 0.07867199193989743,
+      "logloss": 0.2446897702193779,
+      "progress_mae": 22.278547726924202,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.2553225492542328,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "stochastic_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 21,
+      "missed_supports": 9,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.2537462435896515,
+          "brier": 0.08533452527060263,
+          "logloss": 0.25497706073192217,
+          "progress_mae": 29.051517148645328,
+          "coverage90": 1.0,
+          "nll": -0.987868307820797
+        },
+        "m18_g01": {
+          "mae": 0.27535661398360173,
+          "brier": 0.12453346626559955,
+          "logloss": 0.3648355427423594,
+          "progress_mae": 19.812867373482295,
+          "coverage90": 0.9428571428571428,
+          "nll": -0.8981521266026651
+        },
+        "m18_g02": {
+          "mae": 0.2526610155886568,
+          "brier": 0.07932486360924923,
+          "logloss": 0.2425167015645394,
+          "progress_mae": 26.977944514364587,
+          "coverage90": 1.0,
+          "nll": -0.9959149129940035
+        },
+        "m18_g03": {
+          "mae": 0.21096008063976587,
+          "brier": 0.06984901701872588,
+          "logloss": 0.22445451320481416,
+          "progress_mae": 22.924206654615553,
+          "coverage90": 1.0,
+          "nll": -1.0416537608184475
+        },
+        "m18_g04": {
+          "mae": 0.17529930093890062,
+          "brier": 0.05432860166713816,
+          "logloss": 0.17853207142409816,
+          "progress_mae": 31.10722944340938,
+          "coverage90": 1.0,
+          "nll": -1.3236056224364017
+        },
+        "m18_g05": {
+          "mae": 0.1778530306351609,
+          "brier": 0.06635585607472302,
+          "logloss": 0.20988995545536157,
+          "progress_mae": 27.69624898194358,
+          "coverage90": 1.0,
+          "nll": -1.1932511933749135
+        },
+        "m18_g06": {
+          "mae": 0.22872655597029481,
+          "brier": 0.09799930752298253,
+          "logloss": 0.29546312282249726,
+          "progress_mae": 21.397735124889653,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.018586435251806
+        },
+        "m18_g07": {
+          "mae": 0.18594776699062163,
+          "brier": 0.05881410636879396,
+          "logloss": 0.1911113127009084,
+          "progress_mae": 26.137490577734578,
+          "coverage90": 1.0,
+          "nll": -1.2477129171491859
+        }
+      },
+      "mae": 0.22006882604208172,
+      "brier": 0.07956746797472687,
+      "logloss": 0.24522253508081254,
+      "progress_mae": 25.638154977385618,
+      "coverage90": 0.9893849206349207,
+      "nll": -1.0883431595560276,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 11,
+      "missed_supports": 0,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.21727381309136812,
+          "brier": 0.11486457247908438,
+          "logloss": 0.33183684918985057,
+          "progress_mae": 20.767717737452024,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.2013268541882427
+        },
+        "m18_g09": {
+          "mae": 0.1758996235167748,
+          "brier": 0.07113350424487139,
+          "logloss": 0.22041024745042528,
+          "progress_mae": 26.747547940941825,
+          "coverage90": 1.0,
+          "nll": -1.2051469163697586
+        }
+      },
+      "mae": 0.19658671830407146,
+      "brier": 0.09299903836197788,
+      "logloss": 0.2761235483201379,
+      "progress_mae": 23.757632839196923,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.2032368852790007,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "full_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 27,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.30493371606095915,
+          "brier": 0.1077355857809819,
+          "logloss": 0.2958633117097825,
+          "progress_mae": 30.068517666776895,
+          "coverage90": 1.0,
+          "nll": -0.9188188104677918
+        },
+        "m18_g01": {
+          "mae": 0.23308768606438898,
+          "brier": 0.10640438330851394,
+          "logloss": 0.31977680512617296,
+          "progress_mae": 19.673203405322802,
+          "coverage90": 0.9428571428571428,
+          "nll": -1.0138936499260647
+        },
+        "m18_g02": {
+          "mae": 0.29957227344784687,
+          "brier": 0.09910717538195629,
+          "logloss": 0.2779367184506498,
+          "progress_mae": 26.49067720634915,
+          "coverage90": 1.0,
+          "nll": -0.9808861478014013
+        },
+        "m18_g03": {
+          "mae": 0.21477253588049347,
+          "brier": 0.06758563278738361,
+          "logloss": 0.213733355227684,
+          "progress_mae": 22.53759999446142,
+          "coverage90": 1.0,
+          "nll": -1.0977888163729126
+        },
+        "m18_g04": {
+          "mae": 0.16300545158203522,
+          "brier": 0.048812476271235056,
+          "logloss": 0.16158550565081348,
+          "progress_mae": 30.95637113801473,
+          "coverage90": 1.0,
+          "nll": -1.4219635691103771
+        },
+        "m18_g05": {
+          "mae": 0.17747449546494323,
+          "brier": 0.05627527125880908,
+          "logloss": 0.18324340832860292,
+          "progress_mae": 26.373517362253384,
+          "coverage90": 1.0,
+          "nll": -1.2214813079389768
+        },
+        "m18_g06": {
+          "mae": 0.2089451269957332,
+          "brier": 0.08695572277233785,
+          "logloss": 0.26959757796194184,
+          "progress_mae": 20.611101397009207,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.1079050639691976
+        },
+        "m18_g07": {
+          "mae": 0.2085633048723176,
+          "brier": 0.06338133224905272,
+          "logloss": 0.1946490715316194,
+          "progress_mae": 25.99508318518161,
+          "coverage90": 1.0,
+          "nll": -1.291347167392419
+        }
+      },
+      "mae": 0.2262943237960897,
+      "brier": 0.0795321974762838,
+      "logloss": 0.23954821924840836,
+      "progress_mae": 25.33825891942115,
+      "coverage90": 0.9893849206349207,
+      "nll": -1.1317605666223924,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 8,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.19810210089307342,
+          "brier": 0.10925536047492514,
+          "logloss": 0.3205238328878864,
+          "progress_mae": 20.70586538973067,
+          "coverage90": 0.9333333333333333,
+          "nll": -1.2484020454950486
+        },
+        "m18_g09": {
+          "mae": 0.17193118555437642,
+          "brier": 0.06070493353075109,
+          "logloss": 0.19236313389882598,
+          "progress_mae": 25.87423414933021,
+          "coverage90": 1.0,
+          "nll": -1.3154932365534484
+        }
+      },
+      "mae": 0.1850166432237249,
+      "brier": 0.08498014700283811,
+      "logloss": 0.2564434833933562,
+      "progress_mae": 23.29004976953044,
+      "coverage90": 0.9666666666666667,
+      "nll": -1.2819476410242485,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "full_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 3,
+      "missed_supports": 44,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.263825288410845,
+          "brier": 0.11774102852183267,
+          "logloss": 0.32095997858541647,
+          "progress_mae": 30.711361983742773,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.1960170234637881
+        },
+        "m18_g01": {
+          "mae": 0.2533776090905489,
+          "brier": 0.10236332068876158,
+          "logloss": 0.3125664560566809,
+          "progress_mae": 17.97195917675915,
+          "coverage90": 0.9142857142857143,
+          "nll": -1.0543674970388375
+        },
+        "m18_g02": {
+          "mae": 0.2724168282108108,
+          "brier": 0.11794489581586588,
+          "logloss": 0.32131387300629544,
+          "progress_mae": 25.848939438469944,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.9655112752588517
+        },
+        "m18_g03": {
+          "mae": 0.22827893117976567,
+          "brier": 0.08257085565284072,
+          "logloss": 0.2493220244479464,
+          "progress_mae": 20.12384877941235,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.279365034687165
+        },
+        "m18_g04": {
+          "mae": 0.17657140526291687,
+          "brier": 0.05221624738205314,
+          "logloss": 0.17487294079924223,
+          "progress_mae": 31.297965882167613,
+          "coverage90": 0.96875,
+          "nll": -1.4273954055417706
+        },
+        "m18_g05": {
+          "mae": 0.18288279147897485,
+          "brier": 0.05916913307359046,
+          "logloss": 0.19590433575541222,
+          "progress_mae": 25.327162891687394,
+          "coverage90": 1.0,
+          "nll": -1.452664659199005
+        },
+        "m18_g06": {
+          "mae": 0.24161458544024805,
+          "brier": 0.0897061094594611,
+          "logloss": 0.27662271232653945,
+          "progress_mae": 18.6668435765935,
+          "coverage90": 0.8055555555555556,
+          "nll": -0.8174309534541695
+        },
+        "m18_g07": {
+          "mae": 0.2085000445641894,
+          "brier": 0.07630163202610102,
+          "logloss": 0.22725709199792465,
+          "progress_mae": 23.572897026540105,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.2974902741208008
+        }
+      },
+      "mae": 0.22843343545478745,
+      "brier": 0.08725165282756332,
+      "logloss": 0.2598524266219322,
+      "progress_mae": 24.190122344421603,
+      "coverage90": 0.9257203733766234,
+      "nll": -1.1862802653455486,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 2,
+      "missed_supports": 2,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.20594537714992403,
+          "brier": 0.08969361859839112,
+          "logloss": 0.2742999295960448,
+          "progress_mae": 18.562960452817105,
+          "coverage90": 0.8666666666666667,
+          "nll": -1.3703850577459684
+        },
+        "m18_g09": {
+          "mae": 0.18607556209270054,
+          "brier": 0.05885443977437276,
+          "logloss": 0.1951819289650208,
+          "progress_mae": 24.173416909040164,
+          "coverage90": 0.9705882352941176,
+          "nll": -1.314693937059554
+        }
+      },
+      "mae": 0.1960104696213123,
+      "brier": 0.07427402918638194,
+      "logloss": 0.2347409292805328,
+      "progress_mae": 21.368188680928633,
+      "coverage90": 0.9186274509803922,
+      "nll": -1.3425394974027611,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "full_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 22,
+      "missed_supports": 9,
+      "sign_false_admissions": 3,
+      "sign_missed_supports": 44,
+      "exact_sets": 39,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 96,
+      "admission_false": 0,
+      "admission_missed": 73,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.2632478709595517,
+          "brier": 0.0836959367593528,
+          "logloss": 0.24817797615931625,
+          "progress_mae": 29.418757501408397,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.6741714119638712
+        },
+        "m18_g01": {
+          "mae": 0.27355436715413195,
+          "brier": 0.1254519229894744,
+          "logloss": 0.36900160597782544,
+          "progress_mae": 20.27674245852523,
+          "coverage90": 0.8857142857142857,
+          "nll": -0.8394989902566512
+        },
+        "m18_g02": {
+          "mae": 0.2570821257111969,
+          "brier": 0.07613581390778465,
+          "logloss": 0.232062607361125,
+          "progress_mae": 27.346368541825637,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.8520213620331925
+        },
+        "m18_g03": {
+          "mae": 0.22483353420707486,
+          "brier": 0.07443310022060207,
+          "logloss": 0.22951917359194743,
+          "progress_mae": 23.175129602397323,
+          "coverage90": 0.8333333333333334,
+          "nll": -0.7086838463082877
+        },
+        "m18_g04": {
+          "mae": 0.1833981471030563,
+          "brier": 0.057120240046508425,
+          "logloss": 0.18041611075266606,
+          "progress_mae": 32.52236666512529,
+          "coverage90": 0.9375,
+          "nll": -1.1785308183755676
+        },
+        "m18_g05": {
+          "mae": 0.19052566394788564,
+          "brier": 0.0666208004429901,
+          "logloss": 0.2071239179960841,
+          "progress_mae": 28.461431764901892,
+          "coverage90": 0.8823529411764706,
+          "nll": -0.871472609406559
+        },
+        "m18_g06": {
+          "mae": 0.23210717932603553,
+          "brier": 0.101342808333395,
+          "logloss": 0.30153036788821336,
+          "progress_mae": 21.88967989809545,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.0791099480302992
+        },
+        "m18_g07": {
+          "mae": 0.1959346711867243,
+          "brier": 0.06069352696230428,
+          "logloss": 0.19114045827225382,
+          "progress_mae": 26.822772360649008,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.151005666304408
+        }
+      },
+      "mae": 0.22758544494945715,
+      "brier": 0.08068676870780146,
+      "logloss": 0.24487152724992894,
+      "progress_mae": 26.23915609911603,
+      "coverage90": 0.8965923680078092,
+      "nll": -0.9193118315848545,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 12,
+      "missed_supports": 0,
+      "sign_false_admissions": 2,
+      "sign_missed_supports": 2,
+      "exact_sets": 12,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 24,
+      "admission_false": 0,
+      "admission_missed": 8,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.21754390843484284,
+          "brier": 0.11588552676892201,
+          "logloss": 0.3376286321798196,
+          "progress_mae": 21.285797658061817,
+          "coverage90": 0.8666666666666667,
+          "nll": -1.1136256130249618
+        },
+        "m18_g09": {
+          "mae": 0.18476888419911716,
+          "brier": 0.07169851606332657,
+          "logloss": 0.21731799329079673,
+          "progress_mae": 27.717374470294665,
+          "coverage90": 0.8823529411764706,
+          "nll": -1.0271793848255195
+        }
+      },
+      "mae": 0.20115639631698,
+      "brier": 0.09379202141612429,
+      "logloss": 0.2774733127353082,
+      "progress_mae": 24.50158606417824,
+      "coverage90": 0.8745098039215686,
+      "nll": -1.0704024989252408,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "scalar_17": {
+    "train": {
+      "qualified": 94,
+      "assigned": 96,
+      "false_admissions": 5,
+      "missed_supports": 5,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 18,
+      "refuted": 76,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g00": {
+          "mae": null,
+          "brier": 2.349049807538258e-06,
+          "logloss": 0.0008926447741875823,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g01": {
+          "mae": null,
+          "brier": 0.07383116609189612,
+          "logloss": 0.20040173306136067,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g02": {
+          "mae": null,
+          "brier": 0.0002954675808638484,
+          "logloss": 0.010009039612734754,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g03": {
+          "mae": null,
+          "brier": 0.13007549785830774,
+          "logloss": 0.3699353016199783,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g04": {
+          "mae": null,
+          "brier": 0.08678198106108083,
+          "logloss": 0.2380952468183856,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g05": {
+          "mae": null,
+          "brier": 0.09528239964560435,
+          "logloss": 0.25689516676762025,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g06": {
+          "mae": null,
+          "brier": 0.06290821830804871,
+          "logloss": 0.18849560914433924,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g07": {
+          "mae": null,
+          "brier": 0.06127744955150094,
+          "logloss": 0.17506236704732261,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.06380681614338876,
+      "logloss": 0.17997338860574114,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 22,
+      "assigned": 24,
+      "false_admissions": 2,
+      "missed_supports": 2,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 2,
+      "refuted": 20,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g08": {
+          "mae": null,
+          "brier": 0.12425905246188954,
+          "logloss": 0.3109460685094955,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g09": {
+          "mae": null,
+          "brier": 0.08407090841806734,
+          "logloss": 0.23253267220098003,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.10416498043997843,
+      "logloss": 0.27173937035523776,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "scalar_29": {
+    "train": {
+      "qualified": 94,
+      "assigned": 96,
+      "false_admissions": 7,
+      "missed_supports": 2,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 18,
+      "refuted": 76,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g00": {
+          "mae": null,
+          "brier": 3.0532963188756266e-07,
+          "logloss": 0.0004277558643221162,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g01": {
+          "mae": null,
+          "brier": 0.06644785586791166,
+          "logloss": 0.18559696950775884,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g02": {
+          "mae": null,
+          "brier": 0.00034013634663522074,
+          "logloss": 0.010588307388544183,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g03": {
+          "mae": null,
+          "brier": 0.09931997632815885,
+          "logloss": 0.26680594879694974,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g04": {
+          "mae": null,
+          "brier": 0.08656913423933997,
+          "logloss": 0.2376637654642013,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g05": {
+          "mae": null,
+          "brier": 0.08670219769933536,
+          "logloss": 0.23794033130337933,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g06": {
+          "mae": null,
+          "brier": 0.077442669138564,
+          "logloss": 0.21926253418207123,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g07": {
+          "mae": null,
+          "brier": 0.06291910840909165,
+          "logloss": 0.17846894647785388,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.05996767291983358,
+      "logloss": 0.16709431987313508,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 22,
+      "assigned": 24,
+      "false_admissions": 4,
+      "missed_supports": 0,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 2,
+      "refuted": 20,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g08": {
+          "mae": null,
+          "brier": 0.14938491604888976,
+          "logloss": 0.4013038033727903,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g09": {
+          "mae": null,
+          "brier": 0.08633553946075517,
+          "logloss": 0.23718098391711942,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.11786022775482247,
+      "logloss": 0.3192423936449549,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "scalar_43": {
+    "train": {
+      "qualified": 94,
+      "assigned": 96,
+      "false_admissions": 7,
+      "missed_supports": 3,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 18,
+      "refuted": 76,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g00": {
+          "mae": null,
+          "brier": 5.587437599903681e-06,
+          "logloss": 0.0014711658473687845,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g01": {
+          "mae": null,
+          "brier": 0.06887682263790224,
+          "logloss": 0.1904695912734522,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g02": {
+          "mae": null,
+          "brier": 0.004639808702921526,
+          "logloss": 0.04003601097910075,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g03": {
+          "mae": null,
+          "brier": 0.08779491664297213,
+          "logloss": 0.24026033832561963,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g04": {
+          "mae": null,
+          "brier": 0.0834213971220935,
+          "logloss": 0.23124409666703483,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g05": {
+          "mae": null,
+          "brier": 0.083463438672734,
+          "logloss": 0.2313273930252043,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g06": {
+          "mae": null,
+          "brier": 0.06159983818231677,
+          "logloss": 0.18613544726040188,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g07": {
+          "mae": null,
+          "brier": 0.062485323990481165,
+          "logloss": 0.17758687833428377,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.05653589167362766,
+      "logloss": 0.16231636521405826,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 22,
+      "assigned": 24,
+      "false_admissions": 4,
+      "missed_supports": 0,
+      "sign_false_admissions": 0,
+      "sign_missed_supports": 0,
+      "exact_sets": 0,
+      "complete_profiles": 0,
+      "supported": 2,
+      "refuted": 20,
+      "admitted": 0,
+      "admission_false": 0,
+      "admission_missed": 0,
+      "group_means": {
+        "m18_g08": {
+          "mae": null,
+          "brier": 0.07669313395289726,
+          "logloss": 0.19324480599309513,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        },
+        "m18_g09": {
+          "mae": null,
+          "brier": 0.08406670501375128,
+          "logloss": 0.23254292608160307,
+          "progress_mae": null,
+          "coverage90": null,
+          "nll": null
+        }
+      },
+      "mae": null,
+      "brier": 0.08037991948332426,
+      "logloss": 0.2128938660373491,
+      "progress_mae": null,
+      "coverage90": null,
+      "nll": null,
+      "classification_threshold": 0.5,
+      "admission_rule": null,
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "no_terminal_17": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 26,
+      "missed_supports": 4,
+      "sign_false_admissions": 11,
+      "sign_missed_supports": 26,
+      "exact_sets": 49,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 134,
+      "admission_false": 5,
+      "admission_missed": 40,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.1441689566507291,
+          "brier": 0.044076372091053556,
+          "logloss": 0.14635095385885982,
+          "progress_mae": 30.175015318200728,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.5608030150604228
+        },
+        "m18_g01": {
+          "mae": 0.37907671403549137,
+          "brier": 0.21073288469502244,
+          "logloss": 0.7427748391553082,
+          "progress_mae": 21.848874344682542,
+          "coverage90": 0.6857142857142857,
+          "nll": 24.878383800387063
+        },
+        "m18_g02": {
+          "mae": 0.16789153078003158,
+          "brier": 0.09228250486367486,
+          "logloss": 0.25550426104051355,
+          "progress_mae": 27.614640061756973,
+          "coverage90": 1.0,
+          "nll": -1.4718240394722628
+        },
+        "m18_g03": {
+          "mae": 0.16262973523488983,
+          "brier": 0.032629294471729436,
+          "logloss": 0.11665442677049989,
+          "progress_mae": 23.142180936083903,
+          "coverage90": 1.0,
+          "nll": -1.5892270444258838
+        },
+        "m18_g04": {
+          "mae": 0.1731892178482594,
+          "brier": 0.0333468659406065,
+          "logloss": 0.10974890882539838,
+          "progress_mae": 31.862176336634263,
+          "coverage90": 0.96875,
+          "nll": -1.5485502242247748
+        },
+        "m18_g05": {
+          "mae": 0.1623152252114111,
+          "brier": 0.05269372226302645,
+          "logloss": 0.1564196569324898,
+          "progress_mae": 25.960562708924627,
+          "coverage90": 1.0,
+          "nll": -1.5375274742017524
+        },
+        "m18_g06": {
+          "mae": 0.2612770557184654,
+          "brier": 0.11451067536474088,
+          "logloss": 0.4131879661969356,
+          "progress_mae": 21.916937020872,
+          "coverage90": 0.9166666666666666,
+          "nll": 11.617391665603595
+        },
+        "m18_g07": {
+          "mae": 0.12902207382660844,
+          "brier": 0.02483473987316987,
+          "logloss": 0.09297505190976926,
+          "progress_mae": 25.321767940248115,
+          "coverage90": 0.9696969696969697,
+          "nll": -1.7061342420887196
+        }
+      },
+      "mae": 0.19744631366323578,
+      "brier": 0.075638382445378,
+      "logloss": 0.25420200808622184,
+      "progress_mae": 25.980269333425394,
+      "coverage90": 0.939131268037518,
+      "nll": 3.3852136783146056,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 12,
+      "missed_supports": 0,
+      "sign_false_admissions": 8,
+      "sign_missed_supports": 2,
+      "exact_sets": 6,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 34,
+      "admission_false": 4,
+      "admission_missed": 2,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.2967884176557362,
+          "brier": 0.20595805181308718,
+          "logloss": 0.7630796167857749,
+          "progress_mae": 23.051066401610765,
+          "coverage90": 0.7666666666666667,
+          "nll": 30.356480052601235
+        },
+        "m18_g09": {
+          "mae": 0.17159312460898013,
+          "brier": 0.06568365985833377,
+          "logloss": 0.18827645799862583,
+          "progress_mae": 25.091493139765195,
+          "coverage90": 0.9705882352941176,
+          "nll": -1.4650837384492101
+        }
+      },
+      "mae": 0.23419077113235817,
+      "brier": 0.13582085583571046,
+      "logloss": 0.4756780373922003,
+      "progress_mae": 24.07127977068798,
+      "coverage90": 0.8686274509803922,
+      "nll": 14.445698157076013,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "no_terminal_29": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 27,
+      "missed_supports": 4,
+      "sign_false_admissions": 15,
+      "sign_missed_supports": 22,
+      "exact_sets": 49,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 130,
+      "admission_false": 3,
+      "admission_missed": 42,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.10568342111706391,
+          "brier": 0.0242302048196742,
+          "logloss": 0.10746873871220525,
+          "progress_mae": 29.27600480261221,
+          "coverage90": 0.9444444444444444,
+          "nll": -1.6871280761226168
+        },
+        "m18_g01": {
+          "mae": 0.4006784994946579,
+          "brier": 0.2479813265327444,
+          "logloss": 0.8271797873890036,
+          "progress_mae": 22.009371721200736,
+          "coverage90": 0.5428571428571428,
+          "nll": 19.935969188520613
+        },
+        "m18_g02": {
+          "mae": 0.14162689877175166,
+          "brier": 0.06381607166654413,
+          "logloss": 0.19149140062434108,
+          "progress_mae": 26.621071140887253,
+          "coverage90": 0.8055555555555556,
+          "nll": -1.3284393845920677
+        },
+        "m18_g03": {
+          "mae": 0.17363868964612114,
+          "brier": 0.035149595058764554,
+          "logloss": 0.12912925161094374,
+          "progress_mae": 22.991791868723435,
+          "coverage90": 0.9722222222222222,
+          "nll": -1.5702732890634976
+        },
+        "m18_g04": {
+          "mae": 0.18414887373639166,
+          "brier": 0.03548532105057239,
+          "logloss": 0.12203486581403575,
+          "progress_mae": 32.72168593269364,
+          "coverage90": 0.96875,
+          "nll": -1.5002442524211197
+        },
+        "m18_g05": {
+          "mae": 0.1741919958819542,
+          "brier": 0.0713468990716815,
+          "logloss": 0.20860571448395987,
+          "progress_mae": 25.739261206519632,
+          "coverage90": 0.9705882352941176,
+          "nll": -1.6194022158341976
+        },
+        "m18_g06": {
+          "mae": 0.28425215992991626,
+          "brier": 0.12528524067456048,
+          "logloss": 0.43783568593295974,
+          "progress_mae": 21.84913326649341,
+          "coverage90": 0.5833333333333334,
+          "nll": 9.599496766609198
+        },
+        "m18_g07": {
+          "mae": 0.1292697223284651,
+          "brier": 0.02497983745509351,
+          "logloss": 0.09713379578191049,
+          "progress_mae": 25.122673454683188,
+          "coverage90": 0.9393939393939394,
+          "nll": -1.6619613368242014
+        }
+      },
+      "mae": 0.19918628261329024,
+      "brier": 0.0785343120412044,
+      "logloss": 0.26510990504366994,
+      "progress_mae": 25.79137417422669,
+      "coverage90": 0.8408931091375944,
+      "nll": 2.521002175034014,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 12,
+      "missed_supports": 0,
+      "sign_false_admissions": 8,
+      "sign_missed_supports": 2,
+      "exact_sets": 6,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 32,
+      "admission_false": 2,
+      "admission_missed": 2,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.3030614357234456,
+          "brier": 0.20662515557681743,
+          "logloss": 0.7545754578858221,
+          "progress_mae": 23.610344024851702,
+          "coverage90": 0.6,
+          "nll": 22.64384713094028
+        },
+        "m18_g09": {
+          "mae": 0.18226056834927712,
+          "brier": 0.0776249213554106,
+          "logloss": 0.23523148841773348,
+          "progress_mae": 24.933045804566472,
+          "coverage90": 0.9117647058823529,
+          "nll": -1.4037420842063795
+        }
+      },
+      "mae": 0.24266100203636137,
+      "brier": 0.14212503846611402,
+      "logloss": 0.4949034731517778,
+      "progress_mae": 24.271694914709087,
+      "coverage90": 0.7558823529411764,
+      "nll": 10.620052523366951,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  },
+  "no_terminal_43": {
+    "train": {
+      "qualified": 278,
+      "assigned": 288,
+      "false_admissions": 23,
+      "missed_supports": 7,
+      "sign_false_admissions": 33,
+      "sign_missed_supports": 18,
+      "exact_sets": 35,
+      "complete_profiles": 86,
+      "supported": 169,
+      "refuted": 109,
+      "admitted": 131,
+      "admission_false": 4,
+      "admission_missed": 42,
+      "group_means": {
+        "m18_g00": {
+          "mae": 0.16080401256156385,
+          "brier": 0.036228414100456297,
+          "logloss": 0.13543672490113334,
+          "progress_mae": 32.98481052038331,
+          "coverage90": 0.6944444444444444,
+          "nll": -0.858329773075124
+        },
+        "m18_g01": {
+          "mae": 0.3979423185420641,
+          "brier": 0.21619312151126724,
+          "logloss": 0.7886521770631488,
+          "progress_mae": 22.90041187864082,
+          "coverage90": 0.6,
+          "nll": 13.140754050466377
+        },
+        "m18_g02": {
+          "mae": 0.16058771097755828,
+          "brier": 0.07207156124986575,
+          "logloss": 0.20880157474034058,
+          "progress_mae": 28.875475889955894,
+          "coverage90": 0.8611111111111112,
+          "nll": -1.0661843616553655
+        },
+        "m18_g03": {
+          "mae": 0.2140026681340252,
+          "brier": 0.03867198317974939,
+          "logloss": 0.13921430499612508,
+          "progress_mae": 24.730547318585252,
+          "coverage90": 0.8888888888888888,
+          "nll": -0.9891480916603075
+        },
+        "m18_g04": {
+          "mae": 0.2317904566031304,
+          "brier": 0.03849302274081787,
+          "logloss": 0.1300119545964685,
+          "progress_mae": 33.55375901775231,
+          "coverage90": 0.84375,
+          "nll": -1.2452852520239863
+        },
+        "m18_g05": {
+          "mae": 0.23200876740656645,
+          "brier": 0.06048386318746381,
+          "logloss": 0.18125125958485414,
+          "progress_mae": 24.374879232716218,
+          "coverage90": 0.8529411764705882,
+          "nll": -1.0581966788444779
+        },
+        "m18_g06": {
+          "mae": 0.28286864933658196,
+          "brier": 0.12101131044519994,
+          "logloss": 0.443480828905747,
+          "progress_mae": 23.604817115025842,
+          "coverage90": 0.8055555555555556,
+          "nll": 6.351344257225952
+        },
+        "m18_g07": {
+          "mae": 0.1611940357873863,
+          "brier": 0.02887064870524469,
+          "logloss": 0.10921466352594168,
+          "progress_mae": 25.687174569646896,
+          "coverage90": 0.9696969696969697,
+          "nll": -1.4179509229024028
+        }
+      },
+      "mae": 0.23014982741860956,
+      "brier": 0.07650299064000812,
+      "logloss": 0.2670079360392199,
+      "progress_mae": 27.088984442838317,
+      "coverage90": 0.8145485182709448,
+      "nll": 1.6071254034413331,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    },
+    "validation": {
+      "qualified": 64,
+      "assigned": 72,
+      "false_admissions": 9,
+      "missed_supports": 0,
+      "sign_false_admissions": 12,
+      "sign_missed_supports": 2,
+      "exact_sets": 2,
+      "complete_profiles": 16,
+      "supported": 32,
+      "refuted": 32,
+      "admitted": 33,
+      "admission_false": 3,
+      "admission_missed": 2,
+      "group_means": {
+        "m18_g08": {
+          "mae": 0.2796150950473522,
+          "brier": 0.20290073258459748,
+          "logloss": 0.7803924507222706,
+          "progress_mae": 24.16584976508776,
+          "coverage90": 0.6666666666666666,
+          "nll": 15.025552670874752
+        },
+        "m18_g09": {
+          "mae": 0.23286446543710268,
+          "brier": 0.07329255866947891,
+          "logloss": 0.2159012131754492,
+          "progress_mae": 24.39394321314884,
+          "coverage90": 0.8529411764705882,
+          "nll": -1.1075738475977817
+        }
+      },
+      "mae": 0.25623978024222743,
+      "brier": 0.1380966456270382,
+      "logloss": 0.4981468319488599,
+      "progress_mae": 24.2798964891183,
+      "coverage90": 0.7598039215686274,
+      "nll": 6.958989411638486,
+      "classification_threshold": 0.5,
+      "admission_rule": "probability >= 0.95 and q05 >= 0",
+      "naming_note": "false_admissions/missed_supports use probability 0.5; admission_false/admission_missed use the registered conservative admission rule"
+    }
+  }
+}

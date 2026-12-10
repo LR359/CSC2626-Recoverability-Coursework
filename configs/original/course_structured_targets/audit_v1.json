@@ -1,0 +1,19 @@
+{
+  "mission": 20,
+  "version": 1,
+  "stage": "OFFLINE_TARGET_INFORMATION_AUDIT",
+  "source": "Complete Mission 19 development bank, not fresh confirmation",
+  "split_order": ["train", "validation"],
+  "reconstruction_tolerance": 1e-9,
+  "tie_tolerance": 1e-9,
+  "meaningful_component_separation": 0.001,
+  "minimum_separated_originally_tied_supported_pair_fraction": 0.5,
+  "minimum_qualified_fraction": 0.98,
+  "require_each_split": true,
+  "vector_components": ["envelope", "clearance", "road", "stability", "contact", "terminal_spacing", "terminal_stability"],
+  "discrimination_excludes": ["progress", "policy_id", "scene_id", "outcome_status", "committed_interval"],
+  "gate": "All original components/margins/statuses must reconstruct within tolerance, exact shared committed physical intervals must be verified, and both TRAIN and development-validation must separate at least half of originally tied supported pairs using continuation plus terminal constraint components alone. Qualification >=98%. This practical information gate is not proof of learnability or decision improvement.",
+  "boundary": "Each row describes its preceding-to-current swept transition. Rows with pre_time_s before first physically applied unheld continuation belong to committed interval; the first unheld row and its whole swept transition belong to continuation. FD acceleration and control-rate calculations keep the preceding state/control. Native road override and terminal predicates remain explicit global constraints; no invented interval attribution.",
+  "unknowns": "Preserve original quality failures and masks; future-only positivity cannot erase any committed or global violation.",
+  "next": "Only if this audit passes, freeze one fresh development headroom panel before collection. Conditional learning requires the separate headroom gate. No automatic resampling or threshold relaxation."
+}

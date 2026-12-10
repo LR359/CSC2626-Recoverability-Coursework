@@ -1,0 +1,39 @@
+wmdata smoke (wm_dataset_v3): SYNTHETIC fixture (wmdata/fixtures.py): invented values in the delivery's run format; not CARLA output, not experimental evidence
+
+runs: 13 (superseded 1, in default set 11, with a sequence 10)
+  FAIL/invalid         1
+  FAIL/valid           3
+  INVALID/invalid      1
+  PASS/valid           8
+
+histories (profiles): 6
+  teammate_rcx:RC01:h01                      worlds default          misaligned supported 2 refuted 1 unresolved 0 recoverable_in_library True split train
+  teammate_rcx:RC01:h02                      worlds default          unverified supported 0 refuted 0 unresolved 1 recoverable_in_library None split train
+  teammate_rcx:RC01:h03                      worlds default          unverified supported 1 refuted 0 unresolved 0 recoverable_in_library True split test
+  teammate_rcx:RC10:A_p_benign:rear=0        worlds default,hidden1  aligned    supported 0 refuted 1 unresolved 0 recoverable_in_library False split train
+  teammate_rcx:RC10:A_p_benign:rear=1        worlds default          unverified supported 1 refuted 0 unresolved 0 recoverable_in_library True split train
+  teammate_rcx:RC10:B_benign                 worlds default          unverified supported 1 refuted 0 unresolved 0 recoverable_in_library True split test
+
+profile entries by status: refuted 2, supported 5, unresolved 1
+
+sequence array shapes ([T, ...] per case):
+  RC01: action (6, 4); actor_free_new (6, 16); actor_free_visible (6, 16); actors_free (6, 16, 7); ego (6, 5); policy_obs (6, 2); policy_obs_valid (6, 2); t (6,); valid (6,)
+  RC10: action (8, 4); actor_free_new (8, 16); actor_free_visible (8, 16); actors_free (8, 16, 7); ego (8, 5); policy_obs (8, 4); policy_obs_valid (8, 4); t (8,); valid (8,)
+
+missing evidence is kept, not turned into a negative label:
+  run teammate_rcx:RC01:rerun_invalid:000_g15_brake_best: label INVALID, validity invalid, checks [], margin_signed None, in_default_set False, in a profile entry True
+  run teammate_rcx:RC10:vsearch:003_B_benign_brake_best: label FAIL, validity invalid, checks ['ended_before_decision'], margin_signed -1.0, in_default_set True, in a profile entry False
+  entry teammate_rcx:RC01:h02 / profile_policy:brake:best: status unresolved, margin_robust None, margin_robust_complete False, worlds_missing ['default'], recoverable_in_library None
+
+smoke checks:
+  ok   validator_reports_no_problems
+  ok   run_ids_unique
+  ok   labels_as_delivered
+  ok   profile_entry_run_ids_resolve
+  ok   sequence_arrays_and_dimensions
+  ok   invalid_label_runs_have_no_margin_and_are_outside_the_default_set
+  ok   entries_without_valid_evidence_are_unresolved_not_refuted
+  ok   unresolved_entries_mask_margin_robust
+  ok   demo_has_an_invalid_run_and_an_unresolved_entry
+
+RESULT: PASS (validator problems 0, smoke checks failed 0)

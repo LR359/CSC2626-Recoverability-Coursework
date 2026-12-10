@@ -1,0 +1,9 @@
+{
+  "status": "LAUNCHED_WAITING_FOR_REPAIRED_DIRECT_EVALUATION",
+  "pid": 258932,
+  "start_ticks": "28687644",
+  "registration_sha256": "fca9c039b92eb131335401438a69722a3f9d57d348e6b1188a0cb8d0ce84e34e",
+  "qualification_sha256": "618876c1eb6f78ec9058ec0f0fc86c8f97625951cd618866e7eb7a962681992b",
+  "log": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_direct_audit_queue_v1.stdout.log",
+  "scientific_fit_credit": 0
+}

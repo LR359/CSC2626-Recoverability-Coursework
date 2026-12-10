@@ -1,0 +1,12 @@
+{
+  "pass_": true,
+  "batch_size": 24,
+  "arm": "full_profile_causal",
+  "optimizer_updates": 0,
+  "scope": "Capacity and finite-gradient check only; random initialization, no fitted checkpoint.",
+  "loss": 1.359025001525879,
+  "seconds": 0.7492740154266357,
+  "peak_reserved_mib": 58.0,
+  "peak_allocated_mib": 43.130859375,
+  "train_data_sha256": "6e43f3848c7e92da4c7345d6dd9bd4e79a17bf054246fc646ebd8e538ed1e17b"
+}

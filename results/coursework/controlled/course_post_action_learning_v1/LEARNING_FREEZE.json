@@ -1,0 +1,43 @@
+{
+  "protocol_sha256": "344f05cea43e5f88b1ce4824546e739fab7fd243f8c21f5ddd57c4bc29e20818",
+  "sources": {
+    "course_post_action_learning/__init__.py": "d913f600e04f9db4eaff3adc95718cb3df8617437af9268cd4c2ef662db2e833",
+    "course_post_action_learning/analysis.py": "5f714aae7ddba8085c6102ac09870200b62ea8f6e1a4ba0949b83000049bad76",
+    "course_post_action_learning/audit.py": "f8ec1d78b924a30a205b8fe79cee5f25a08d741266d5734a0334926ec8631a99",
+    "course_post_action_learning/campaign.py": "b14525fc68b7701677c109f7b4d7688514130f7565d1f10f34be16f292e66e91",
+    "course_post_action_learning/common.py": "869fe059e6f74b573b8db84eaffca5938b526e7177acb856b928261002b0287e",
+    "course_post_action_learning/complete.py": "8882856f9507bc8c130f42ff5cd4ae49df9ea7d2692b6da7aaf6048f5adda059",
+    "course_post_action_learning/data.py": "3694673166d58b001100afe772ad832ecdb21d88a3164b791c70241327e2b998",
+    "course_post_action_learning/demos.py": "68a39e2633c206a9c812a2649cdccc133bc55e787543be36dfa1ed0fecbdd5c1",
+    "course_post_action_learning/hooks.py": "e43f5b5a3e87a43c98cde5245425564d1e3dc509e9775153e5e7286cc85c69b5",
+    "course_post_action_learning/inference.py": "3be151e46e68b6e5f7852f9c25b3b635f9fde3d9df61bf8e94a3b396b85e594c",
+    "course_post_action_learning/interface_check.py": "7adfbe876179f9f20a1a7cb8522d8dbef65028f076db4130065c69e8cacbf256",
+    "course_post_action_learning/learning.py": "70ec5e04cc0acf0fb180ccb87dac4b156149558719242fbd87f57be736a51fb0",
+    "course_post_action_learning/live_check.py": "ffe7b36a04b8f8a6b8013ef5ba1f59b124685f9974dd7a02d63a9aebf2cf80a9",
+    "course_post_action_learning/model.py": "cf0d962ba8df0f810a927eae3f9e6583d29cdb96b4d5eb73290f2935672243cc",
+    "course_post_action_learning/physical.py": "fbfddf6084b304d2ae16360c9f7d80349533084bc6b13d1f40178f02a45c19f7",
+    "course_post_action_learning/protocol.py": "628314a3fa68a2396970c9ff61f6a5a3131bfd61fbfae1b55ae4e43a924d186e",
+    "course_post_action_learning/release.py": "22d1c482a44691799b6d66f004ee6dea88e89e5509d1b072e67c871f852a7fc0",
+    "course_post_action_learning/runtime.py": "f98c7e3131842d39695bd4ed84446dc7883724ad1870e582a80a7c33fdf8e244",
+    "course_post_action_learning/selection.py": "e67f3f36400f86284754de96b7b05d874a9dba730c1fcf8a47774246d005157d",
+    "course_post_action_learning/status.py": "2ed2acd8b69d2b3e2d617965b04ca9bcc91e3d6f8b05afbfdedce9dad949bf8a",
+    "course_post_action_learning/students.py": "93f1b6e7627518eace3f7978403981c801e466efa65954e80224c2671be42a8b"
+  },
+  "data": {
+    "train": {
+      "data.json": "6e43f3848c7e92da4c7345d6dd9bd4e79a17bf054246fc646ebd8e538ed1e17b",
+      "data.npz": "c2ba3b449a44a0eff5b54419a705905e10390f757fd45c6e5c2adb7e0b31f052",
+      "controllers.pkl": "ac716998b06eccec33f011897cc38779a311048ac0464662387af93e281e3430",
+      "students.npz": "a7c8dc7595844166705f875e89c83c0c8cdb1dfe4389c656b45968845f8c0fb5"
+    },
+    "validation": {
+      "data.json": "a184f49c5c4f15cf98d891fe5cfc309d773752abc6817b74690ab18e621adaae",
+      "data.npz": "0070d653030c86762f684f8457598e1ba3b6081da0b9db41174abf531d192f12",
+      "controllers.pkl": "072302ac91e15843277b741d502bd7fcbb12b98df68268826808df383f87cf78",
+      "students.npz": "57bc8eba41e6e9a96ea1bb6823f9cfcff00914a47b8f51aad70c07adebe84fd5"
+    }
+  },
+  "source_commit": "c8b597b6c5e7a3f63e433455e7dad5d065e3fb11",
+  "checkpoint": "600 fixed updates; no confirmation collected",
+  "gpu": "RTX 5090 CUDA"
+}

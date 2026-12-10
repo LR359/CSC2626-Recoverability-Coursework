@@ -1,0 +1,1015 @@
+{
+  "id": "m19_va01_open_p0",
+  "group": "m19_va01",
+  "split": "validation",
+  "outcomes": [
+    {
+      "action": "B",
+      "tag": "pilot_m19_va01_open_p0_B",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0989292479533808,
+        "road": 4.11537607094263,
+        "stability": 0.9977045442251128,
+        "terminal_spacing": 30.77166120961873,
+        "terminal_stability": 0.9981070695191854,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.17691434137704973,
+        "clearance": 1.0989292479533808,
+        "road": 4.11537607094263,
+        "stability": 0.9977045442251128,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 30.77166120961873,
+        "terminal_stability": 0.9981070695191854,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.17691434137704973,
+        "clearance": 1.0989292479533808,
+        "road": 4.11537607094263,
+        "stability": 0.9977045442251128,
+        "contact": 1.0,
+        "terminal_spacing": 30.77166120961873,
+        "terminal_stability": 0.9981070695191854
+      },
+      "future_margin": 0.17691434137704973,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0989292479533808,
+        "road": 4.11537607094263,
+        "stability": 0.9977045442251128,
+        "contact": 1.0,
+        "terminal_spacing": 30.77166120961873,
+        "terminal_stability": 0.9981070695191854
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 217.24397054300994,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 0.20883856960296004,
+          "brake": 4.000000000000086,
+          "steer": 0.0015196958409059054
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "90a9e78b3eee7dc39f0a46fc5bd4bfe4b0f4f9682600d98a0d869685f8da0970",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "e0a5993e33dc3ea7969e0bd26b8361fddacdb1759dda994825bc47a7f8ff41ac",
+        "trace.jsonl.gz": "732d76a31b5661f98eba726524dd6d06775f1fc1970fb4734435d9fa50441c84",
+        "job.json": "697e3c9e057c7c46ffdeca5db302252aa42f4b49bf90ed6cc7dc6ab337337694"
+      }
+    },
+    {
+      "action": "B_g06",
+      "tag": "pilot_m19_va01_open_p0_B_g06",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0990702521363642,
+        "road": 4.1154357243118005,
+        "stability": 0.99818349216336,
+        "terminal_spacing": 29.070707865047165,
+        "terminal_stability": 0.9990873502108336,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0990702521363642,
+        "road": 4.1154357243118005,
+        "stability": 0.99818349216336,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 29.070707865047165,
+        "terminal_stability": 0.9990873502108357,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0990702521363642,
+        "road": 4.1154357243118005,
+        "stability": 0.99818349216336,
+        "contact": 1.0,
+        "terminal_spacing": 29.070707865047165,
+        "terminal_stability": 0.9990873502108357
+      },
+      "future_margin": 0.19617075304885262,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0990702521363642,
+        "road": 4.1154357243118005,
+        "stability": 0.99818349216336,
+        "contact": 1.0,
+        "terminal_spacing": 29.070707865047165,
+        "terminal_stability": 0.9990873502108357
+      },
+      "reconstruction_max_error": 2.1094237467877974e-15,
+      "progress_m": 225.74873805380872,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000426,
+          "brake": 4.000000000000086,
+          "steer": 0.0013549455664737182
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "a8f9e7a05771950165620994ef1e54ab4508faf69b2101cc0c1370dbde89cc02",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "5c9e2945d997abe620f128b517871cd5aece8dc0df1fc090bde9fea1d85297c0",
+        "trace.jsonl.gz": "a07aae5cd95ec2d3dfe0bdc45912c879e4607bedc7a0b7abd81c6e04c3e4d5b5",
+        "job.json": "2e0d7b01108f8ae8675a4b4841be7ba1117619329c267a8b21d7f650a17388f8"
+      }
+    },
+    {
+      "action": "R_d16",
+      "tag": "pilot_m19_va01_open_p0_R_d16",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0922697881872632,
+        "road": 0.45762982417831005,
+        "stability": 0.8111293679942331,
+        "terminal_spacing": 1.1726466176462353,
+        "terminal_stability": 0.9952733659995437,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.15041883408447335,
+        "clearance": 1.0922697881872632,
+        "road": 0.45762982417831005,
+        "stability": 0.8111293679942331,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.1726466176462353,
+        "terminal_stability": 0.9952733659995437,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.15041883408447335,
+        "clearance": 1.0922697881872632,
+        "road": 0.45762982417831005,
+        "stability": 0.8111293679942331,
+        "contact": 1.0,
+        "terminal_spacing": 1.1726466176462353,
+        "terminal_stability": 0.9952733659995437
+      },
+      "future_margin": 0.15041883408447335,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0922697881872632,
+        "road": 0.45762982417831005,
+        "stability": 0.8111293679942331,
+        "contact": 1.0,
+        "terminal_spacing": 1.1726466176462353,
+        "terminal_stability": 0.9952733659995437
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 486.9124822831905,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.42106706473558453
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "c5cd2ee186c97fabd990736b8e9f7c964be7a47dd23b0cebab01ada65b44eb4b",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "6aa3a89584e8432a907485376081e4ba33f57d1fd22f04418365d201773c7f5b",
+        "trace.jsonl.gz": "4c53c3e769b7ec7e5e2d097674f1e054a38c92d4c5e1987bac87e7a36b8cb0b9",
+        "job.json": "814fd200870fd26b596d529af948bb47d0a9c9b6aeb1f68b14bf1021d3dc9181"
+      }
+    },
+    {
+      "action": "R",
+      "tag": "pilot_m19_va01_open_p0_R",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0935926138270822,
+        "road": 0.46926417394710646,
+        "stability": 0.8120340147341732,
+        "terminal_spacing": 1.2285637279417945,
+        "terminal_stability": 0.9952556193275603,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.12969483217281436,
+        "clearance": 1.0935926138270822,
+        "road": 0.46926417394710646,
+        "stability": 0.8120340147341732,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.2285637279417945,
+        "terminal_stability": 0.9952556193275603,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.12969483217281436,
+        "clearance": 1.0935926138270822,
+        "road": 0.46926417394710646,
+        "stability": 0.8120340147341732,
+        "contact": 1.0,
+        "terminal_spacing": 1.2285637279417945,
+        "terminal_stability": 0.9952556193275603
+      },
+      "future_margin": 0.12969483217281436,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0935926138270822,
+        "road": 0.46926417394710646,
+        "stability": 0.8120340147341732,
+        "contact": 1.0,
+        "terminal_spacing": 1.2285637279417945,
+        "terminal_stability": 0.9952556193275603
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.25298482799354,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.36583605018710597
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "e4ccf3f90113aff2d073071e7932e5681bb7dafd23d2097eaf35e6d2b325ed06",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "6cc5316a09ffde3b0e66dfd0e79ed1c314e4d4c64f3c1627612651307316682c",
+        "trace.jsonl.gz": "5a0d3e27ac9de695f65a9c8b3c40e75b481b4cdd5c80dc4d88d66d0fc05fc060",
+        "job.json": "880a1dcdd3c21236e68985775deca5916c91fed62de98ae933fa205168a82ed8"
+      }
+    },
+    {
+      "action": "BR_s02_d18",
+      "tag": "pilot_m19_va01_open_p0_BR_s02_d18",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.093071835351623,
+        "road": 0.4627372069780102,
+        "stability": 0.8082012027532723,
+        "terminal_spacing": 1.2290243311973428,
+        "terminal_stability": 0.9942586750411027,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.1284597051174402,
+        "clearance": 1.093071835351623,
+        "road": 0.4627372069780102,
+        "stability": 0.8082012027532723,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.2290243311973428,
+        "terminal_stability": 0.9942586750411027,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.1284597051174402,
+        "clearance": 1.093071835351623,
+        "road": 0.4627372069780102,
+        "stability": 0.8082012027532723,
+        "contact": 1.0,
+        "terminal_spacing": 1.2290243311973428,
+        "terminal_stability": 0.9942586750411027
+      },
+      "future_margin": 0.1284597051174402,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.093071835351623,
+        "road": 0.4627372069780102,
+        "stability": 0.8082012027532723,
+        "contact": 1.0,
+        "terminal_spacing": 1.2290243311973428,
+        "terminal_stability": 0.9942586750411027
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.20309672350317,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.28629574449445894
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "19491a1ea079443c963fb868baa3929b55f7f0f69e30714cd892464f53258be8",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "a0faee2b1eeeb2dc92a0da16a5975f2512271f8ddec581a6f8bea449fb46fbfd",
+        "trace.jsonl.gz": "88839784f938dc571ac35db7caa2362155e33483ac17137de8a263ae9eb885f9",
+        "job.json": "bf471cf75e839ae079f879fc01a64be3fc32a5f65891a877517b155892ddd214"
+      }
+    },
+    {
+      "action": "BR",
+      "tag": "pilot_m19_va01_open_p0_BR",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0920693944310247,
+        "road": 0.4568413733072317,
+        "stability": 0.780403567144698,
+        "terminal_spacing": 1.2310213035845823,
+        "terminal_stability": 0.9942216802731362,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.1266022093059009,
+        "clearance": 1.0920693944310247,
+        "road": 0.4568413733072317,
+        "stability": 0.780403567144698,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.2310213035845823,
+        "terminal_stability": 0.9942216802731362,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.1266022093059009,
+        "clearance": 1.0920693944310247,
+        "road": 0.4568413733072317,
+        "stability": 0.780403567144698,
+        "contact": 1.0,
+        "terminal_spacing": 1.2310213035845823,
+        "terminal_stability": 0.9942216802731362
+      },
+      "future_margin": 0.1266022093059009,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0920693944310247,
+        "road": 0.4568413733072317,
+        "stability": 0.780403567144698,
+        "contact": 1.0,
+        "terminal_spacing": 1.2310213035845823,
+        "terminal_stability": 0.9942216802731362
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.13498700496183,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.2275958840618295
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "6830144d3554ebc3b531c46b6f8a8240dc514caf3a12fdc4c5233d22f81177a6",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "f6d1d9343d1c99505845386d3d0f1d9e4178ac2cb45c3d7d064ee6e88f95bf09",
+        "trace.jsonl.gz": "1449fb2d182b294522c61681418435cd590922ab5cba0cbbd9039e6858f75222",
+        "job.json": "fda8b46eb740c2082e003ef46f415eab7a0d22e448c0c4646edfb1082549239e"
+      }
+    },
+    {
+      "action": "B_g035",
+      "tag": "pilot_m19_va01_open_p0_B_g035",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0991539713398308,
+        "road": 4.115332608514559,
+        "stability": 0.9981712033039909,
+        "terminal_spacing": 24.79750477147914,
+        "terminal_stability": 0.999246389997996,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0991539713398308,
+        "road": 4.115332608514559,
+        "stability": 0.9981712033039909,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 24.79750477147914,
+        "terminal_stability": 0.9992463899979978,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0991539713398308,
+        "road": 4.115332608514559,
+        "stability": 0.9981712033039909,
+        "contact": 1.0,
+        "terminal_spacing": 24.79750477147914,
+        "terminal_stability": 0.9992463899979978
+      },
+      "future_margin": 0.19617075304885262,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0991539713398308,
+        "road": 4.115332608514559,
+        "stability": 0.9981712033039909,
+        "contact": 1.0,
+        "terminal_spacing": 24.79750477147914,
+        "terminal_stability": 0.9992463899979978
+      },
+      "reconstruction_max_error": 1.7763568394002505e-15,
+      "progress_m": 247.11475446472048,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.000000000000043,
+          "brake": 3.40022333055011,
+          "steer": 0.003416499050052828
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "314ea0911ce9cb1143ae05f91673fc66d33397b5f6f85dae7f45235b3df4921f",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "8a3a5df7bcf0313eb53f231fc4eae8c96bd9cc642e908b26b278590c5050f7d3",
+        "trace.jsonl.gz": "5a50473e700e13ac98c8a574ef1252a2c68f894b1141b81b4d8b6b4fc4df1a88",
+        "job.json": "6f0ce1ef0742a8d72492ef456bc06a443e246bd9107115007b071fc481be53da"
+      }
+    },
+    {
+      "action": "B_g045",
+      "tag": "pilot_m19_va01_open_p0_B_g045",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0992155591425705,
+        "road": 4.115453763708267,
+        "stability": 0.9981740064010681,
+        "terminal_spacing": 27.085874968160688,
+        "terminal_stability": 0.9989254230351209,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0992155591425705,
+        "road": 4.115453763708267,
+        "stability": 0.9981740064010681,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 27.085874968160688,
+        "terminal_stability": 0.9989254230351209,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.19617075304885262,
+        "clearance": 1.0992155591425705,
+        "road": 4.115453763708267,
+        "stability": 0.9981740064010681,
+        "contact": 1.0,
+        "terminal_spacing": 27.085874968160688,
+        "terminal_stability": 0.9989254230351209
+      },
+      "future_margin": 0.19617075304885262,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0992155591425705,
+        "road": 4.115453763708267,
+        "stability": 0.9981740064010681,
+        "contact": 1.0,
+        "terminal_spacing": 27.085874968160688,
+        "terminal_stability": 0.9989254230351209
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 235.6729026509533,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.000000000000043,
+          "brake": 4.000000000000085,
+          "steer": 0.0012114422942178277
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "58e89c9bf1ab1c7b9c834b622b8396a96714027d784890917ab84c2c9012c836",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "736f24f7d667c06946a0580f5ef18b4b5032f3fe6358672ed6bd926b2d6f169c",
+        "trace.jsonl.gz": "1442dc2915829b825f4b8da08ca1615a0f46b294db2a344314adddc0f6f0b45e",
+        "job.json": "5f54dd466505d860a1b27bbe710bc45be0bac0420c5c60deec96f6bb079978ff"
+      }
+    },
+    {
+      "action": "R_d22",
+      "tag": "pilot_m19_va01_open_p0_R_d22",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0952181154455267,
+        "road": 0.4722122596936999,
+        "stability": 0.832128175162468,
+        "terminal_spacing": 1.2300245128587601,
+        "terminal_stability": 0.9946577063247118,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.12656375588522842,
+        "clearance": 1.0952181154455267,
+        "road": 0.4722122596936999,
+        "stability": 0.832128175162468,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.2300245128587601,
+        "terminal_stability": 0.9946577063247118,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.12656375588522842,
+        "clearance": 1.0952181154455267,
+        "road": 0.4722122596936999,
+        "stability": 0.832128175162468,
+        "contact": 1.0,
+        "terminal_spacing": 1.2300245128587601,
+        "terminal_stability": 0.9946577063247118
+      },
+      "future_margin": 0.12656375588522842,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0952181154455267,
+        "road": 0.4722122596936999,
+        "stability": 0.832128175162468,
+        "contact": 1.0,
+        "terminal_spacing": 1.2300245128587601,
+        "terminal_stability": 0.9946577063247118
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.4640751166225,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.20508459670357618
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "9654265eb1519f19730fb69ae5e041f8801ec043d93adb14a6467d03aea462fb",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "392980486183e0dc94661ebe85645f745570f59724e7838ab71f97a36335469d",
+        "trace.jsonl.gz": "23a47674dac84c97b679a925d0190555cf8dd89aa686fc2521924fe0065f2ea5",
+        "job.json": "c4c24b6ab4f31b3cb418da46c0680167557bc9db7cf9bf5616d8deae99ce6210"
+      }
+    },
+    {
+      "action": "BR_s02_d22",
+      "tag": "pilot_m19_va01_open_p0_BR_s02_d22",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0946670856821035,
+        "road": 0.46369474517492976,
+        "stability": 0.8175473020338855,
+        "terminal_spacing": 1.2316052761553375,
+        "terminal_stability": 0.9947179916247578,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.1270208695503146,
+        "clearance": 1.0946670856821035,
+        "road": 0.46369474517492976,
+        "stability": 0.8175473020338855,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.2316052761553375,
+        "terminal_stability": 0.9947179916247578,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.1270208695503146,
+        "clearance": 1.0946670856821035,
+        "road": 0.46369474517492976,
+        "stability": 0.8175473020338855,
+        "contact": 1.0,
+        "terminal_spacing": 1.2316052761553375,
+        "terminal_stability": 0.9947179916247578
+      },
+      "future_margin": 0.1270208695503146,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0946670856821035,
+        "road": 0.46369474517492976,
+        "stability": 0.8175473020338855,
+        "contact": 1.0,
+        "terminal_spacing": 1.2316052761553375,
+        "terminal_stability": 0.9947179916247578
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.4317064985932,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.15146813063702638
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "78b2a5b96af2c326289277104af4752821eff393cb2b967a75d47fddb3d21ac4",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "0f3f9802c0aa9bd2cb9e0f7d253caa723195043fd04bb44ece0502285cd2807e",
+        "trace.jsonl.gz": "8ec7de75c596e084c602ef32869e9419640caa73fb86bd10e5b30d327f10d088",
+        "job.json": "9951ba7c2eabd22429925c7d78f72684a9a9ee2515cc092dd3c396b6aaa2bf49"
+      }
+    },
+    {
+      "action": "BR_s07_d16",
+      "tag": "pilot_m19_va01_open_p0_BR_s07_d16",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0946896683923488,
+        "road": 0.4406727176663851,
+        "stability": 0.7170655812756904,
+        "terminal_spacing": 1.17230175594351,
+        "terminal_stability": 0.9947836116532329,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.14585966527558272,
+        "clearance": 1.0946896683923488,
+        "road": 0.4406727176663851,
+        "stability": 0.7170655812756904,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.17230175594351,
+        "terminal_stability": 0.9947836116532329,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.14585966527558272,
+        "clearance": 1.0946896683923488,
+        "road": 0.4406727176663851,
+        "stability": 0.7170655812756904,
+        "contact": 1.0,
+        "terminal_spacing": 1.17230175594351,
+        "terminal_stability": 0.9947836116532329
+      },
+      "future_margin": 0.14585966527558272,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0946896683923488,
+        "road": 0.4406727176663851,
+        "stability": 0.7170655812756904,
+        "contact": 1.0,
+        "terminal_spacing": 1.17230175594351,
+        "terminal_stability": 0.9947836116532329
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 486.666291669847,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.2703667855116903
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "78d0c4d7680a6acc7dfc94eb647ec5d6f64aef19bfecbb421f1c7919f657bfde",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "b4da91ee720e88be6fd535bd664555c10627e1cea64a99cac0f2647ebae86e4b",
+        "trace.jsonl.gz": "7a7d78f0f5173d0dfbb35ec0036fe9cc0ab9d47896d7073a2bba790bb0961e39",
+        "job.json": "c7f3c0f4b3365d12797bd237aa1ef06430a593951667981f352fed0c135beec6"
+      }
+    },
+    {
+      "action": "BR_g06_s04_d22",
+      "tag": "pilot_m19_va01_open_p0_BR_g06_s04_d22",
+      "qualified": true,
+      "status": "SUPPORTED",
+      "original_margin": 0.05894985270401204,
+      "original_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0965389778628742,
+        "road": 0.4680141402408859,
+        "stability": 0.844705974846915,
+        "terminal_spacing": 1.200943930809958,
+        "terminal_stability": 0.9943967524146274,
+        "contact": 1.0
+      },
+      "committed": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.1018205357771529,
+        "road": 4.118065325477682,
+        "stability": 0.9999478171073178,
+        "contact": 1.0
+      },
+      "continuation": {
+        "envelope": 0.06725049132809995,
+        "clearance": 1.0965389778628742,
+        "road": 0.4680141402408859,
+        "stability": 0.844705974846915,
+        "contact": 1.0
+      },
+      "global_constraints": {
+        "native_road_override": 1000000000.0,
+        "terminal_spacing": 1.200943930809958,
+        "terminal_stability": 0.9943967524146274,
+        "terminal_pass": true,
+        "native_scope": "Preserved full-horizon native-road override; historical receipt does not localize all failures. Not an offline native-map recheck."
+      },
+      "future_constraints": {
+        "envelope": 0.06725049132809995,
+        "clearance": 1.0965389778628742,
+        "road": 0.4680141402408859,
+        "stability": 0.844705974846915,
+        "contact": 1.0,
+        "terminal_spacing": 1.200943930809958,
+        "terminal_stability": 0.9943967524146274
+      },
+      "future_margin": 0.06725049132809995,
+      "reconstructed_components": {
+        "envelope": 0.05894985270401204,
+        "clearance": 1.0965389778628742,
+        "road": 0.4680141402408859,
+        "stability": 0.844705974846915,
+        "contact": 1.0,
+        "terminal_spacing": 1.200943930809958,
+        "terminal_stability": 0.9943967524146274
+      },
+      "reconstruction_max_error": 0.0,
+      "progress_m": 485.6919832198591,
+      "quality_failures": [],
+      "first_application_s": 6.8,
+      "first_application_index": 340,
+      "boundary_swept_transition": [
+        6.8,
+        6.82
+      ],
+      "control_rate_by_interval": [
+        {
+          "throttle": 35.445632857848764,
+          "brake": 1.3009623681755584,
+          "steer": 0.0001604704484650198
+        },
+        {
+          "throttle": 2.0000000000000444,
+          "brake": 4.000000000000086,
+          "steer": 0.1945739678320648
+        }
+      ],
+      "source_hashes": {
+        "initial.json": "d580a6baae99e89a699c626ce2abe7b1f03b61b74035b2fd1f7be309019d3537",
+        "contacts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "reference.json": "56cea9d4afdb463ceefd90f3ffaaea271bbc343ef32889851dfdc6b0120e9d89",
+        "trace.jsonl.gz": "adc0760a0cf9c56fea1deee2ecb106207a4005885a999d3436144021d6e6309c",
+        "job.json": "2762c5d763b2b1cdde3eb7ee587d03a792fd31b113edd1ac801a4a36c0b98c36"
+      }
+    }
+  ]
+}

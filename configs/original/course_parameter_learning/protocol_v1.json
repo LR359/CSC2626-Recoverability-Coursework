@@ -1,0 +1,992 @@
+{
+  "version": 1,
+  "stage": "initial_query_parameter_learning",
+  "created_utc": "2026-11-14T00:35:42.933626+00:00",
+  "source_commit": "71b3339a48da95d2a542298d1f403d18b26d2cb2",
+  "policies": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B_g08",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.8,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d24",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 2.4,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s06_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.6,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d24",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 2.4,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B_g09",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.9,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "interpolation"
+    },
+    {
+      "id": "R_d20",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 2.0,
+        "secondary_response": true
+      },
+      "exposure": "interpolation"
+    },
+    {
+      "id": "BR_s03_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.3,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "interpolation"
+    },
+    {
+      "id": "BR_s06_d24",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.6,
+        "duration": 2.4,
+        "secondary_response": true
+      },
+      "exposure": "combination"
+    },
+    {
+      "id": "B_g05",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.5,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "extrapolation"
+    },
+    {
+      "id": "R_d26",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 2.6,
+        "secondary_response": true
+      },
+      "exposure": "extrapolation"
+    },
+    {
+      "id": "BR_s09_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.9,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "extrapolation"
+    }
+  ],
+  "groups": [
+    {
+      "id": "pd00_occupied",
+      "base_group": "pd00",
+      "split": "pilot",
+      "ego_speed_kmh": 99.0,
+      "right_brake_phase_s": -0.1,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pd00_intermediate",
+      "base_group": "pd00",
+      "split": "pilot",
+      "ego_speed_kmh": 99.0,
+      "right_brake_phase_s": -0.1,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pd00_open",
+      "base_group": "pd00",
+      "split": "pilot",
+      "ego_speed_kmh": 99.0,
+      "right_brake_phase_s": -0.1,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pd01_occupied",
+      "base_group": "pd01",
+      "split": "pilot",
+      "ego_speed_kmh": 100.0,
+      "right_brake_phase_s": 0.1,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pd01_intermediate",
+      "base_group": "pd01",
+      "split": "pilot",
+      "ego_speed_kmh": 100.0,
+      "right_brake_phase_s": 0.1,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pd01_open",
+      "base_group": "pd01",
+      "split": "pilot",
+      "ego_speed_kmh": 100.0,
+      "right_brake_phase_s": 0.1,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt00_occupied",
+      "base_group": "pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt00_intermediate",
+      "base_group": "pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt00_open",
+      "base_group": "pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt01_occupied",
+      "base_group": "pt01",
+      "split": "train",
+      "ego_speed_kmh": 99.42,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt01_intermediate",
+      "base_group": "pt01",
+      "split": "train",
+      "ego_speed_kmh": 99.42,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt01_open",
+      "base_group": "pt01",
+      "split": "train",
+      "ego_speed_kmh": 99.42,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt02_occupied",
+      "base_group": "pt02",
+      "split": "train",
+      "ego_speed_kmh": 99.72,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt02_intermediate",
+      "base_group": "pt02",
+      "split": "train",
+      "ego_speed_kmh": 99.72,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt02_open",
+      "base_group": "pt02",
+      "split": "train",
+      "ego_speed_kmh": 99.72,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt03_occupied",
+      "base_group": "pt03",
+      "split": "train",
+      "ego_speed_kmh": 100.12,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt03_intermediate",
+      "base_group": "pt03",
+      "split": "train",
+      "ego_speed_kmh": 100.12,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt03_open",
+      "base_group": "pt03",
+      "split": "train",
+      "ego_speed_kmh": 100.12,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt04_occupied",
+      "base_group": "pt04",
+      "split": "train",
+      "ego_speed_kmh": 100.42,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt04_intermediate",
+      "base_group": "pt04",
+      "split": "train",
+      "ego_speed_kmh": 100.42,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt04_open",
+      "base_group": "pt04",
+      "split": "train",
+      "ego_speed_kmh": 100.42,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pt05_occupied",
+      "base_group": "pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pt05_intermediate",
+      "base_group": "pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pt05_open",
+      "base_group": "pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pv00_occupied",
+      "base_group": "pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pv00_intermediate",
+      "base_group": "pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pv00_open",
+      "base_group": "pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pv01_occupied",
+      "base_group": "pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pv01_intermediate",
+      "base_group": "pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pv01_open",
+      "base_group": "pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf00_occupied",
+      "base_group": "pf00",
+      "split": "test",
+      "ego_speed_kmh": 99.22,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf00_intermediate",
+      "base_group": "pf00",
+      "split": "test",
+      "ego_speed_kmh": 99.22,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf00_open",
+      "base_group": "pf00",
+      "split": "test",
+      "ego_speed_kmh": 99.22,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf01_occupied",
+      "base_group": "pf01",
+      "split": "test",
+      "ego_speed_kmh": 99.52,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf01_intermediate",
+      "base_group": "pf01",
+      "split": "test",
+      "ego_speed_kmh": 99.52,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf01_open",
+      "base_group": "pf01",
+      "split": "test",
+      "ego_speed_kmh": 99.52,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf02_occupied",
+      "base_group": "pf02",
+      "split": "test",
+      "ego_speed_kmh": 99.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf02_intermediate",
+      "base_group": "pf02",
+      "split": "test",
+      "ego_speed_kmh": 99.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf02_open",
+      "base_group": "pf02",
+      "split": "test",
+      "ego_speed_kmh": 99.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf03_occupied",
+      "base_group": "pf03",
+      "split": "test",
+      "ego_speed_kmh": 100.22,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf03_intermediate",
+      "base_group": "pf03",
+      "split": "test",
+      "ego_speed_kmh": 100.22,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf03_open",
+      "base_group": "pf03",
+      "split": "test",
+      "ego_speed_kmh": 100.22,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf04_occupied",
+      "base_group": "pf04",
+      "split": "test",
+      "ego_speed_kmh": 100.62,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf04_intermediate",
+      "base_group": "pf04",
+      "split": "test",
+      "ego_speed_kmh": 100.62,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf04_open",
+      "base_group": "pf04",
+      "split": "test",
+      "ego_speed_kmh": 100.62,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "pf05_occupied",
+      "base_group": "pf05",
+      "split": "test",
+      "ego_speed_kmh": 100.92,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "pf05_intermediate",
+      "base_group": "pf05",
+      "split": "test",
+      "ego_speed_kmh": 100.92,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "pf05_open",
+      "base_group": "pf05",
+      "split": "test",
+      "ego_speed_kmh": 100.92,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "base_spec": {
+    "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+    "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+    "source_primary_interval_s": [
+      0,
+      7.5
+    ],
+    "duration_s": 20.0,
+    "dt_s": 0.02,
+    "capture_fps": 25,
+    "ego_start_s": 100,
+    "ego_blueprint": "vehicle.tesla.model3",
+    "ego_speed_kmh": [
+      [
+        0.0,
+        112
+      ],
+      [
+        0.5,
+        112
+      ],
+      [
+        1.0,
+        112
+      ],
+      [
+        1.5,
+        111
+      ],
+      [
+        2.0,
+        109
+      ],
+      [
+        2.5,
+        104
+      ],
+      [
+        3.0,
+        99
+      ],
+      [
+        3.5,
+        95
+      ],
+      [
+        4.0,
+        75
+      ],
+      [
+        4.5,
+        63
+      ],
+      [
+        5.0,
+        51
+      ],
+      [
+        5.5,
+        51
+      ],
+      [
+        6.0,
+        57
+      ],
+      [
+        6.5,
+        61
+      ],
+      [
+        7.0,
+        66
+      ],
+      [
+        7.5,
+        70
+      ],
+      [
+        10,
+        76
+      ]
+    ],
+    "lane_change": {
+      "start_s": 1.8,
+      "duration_s": 2.1,
+      "offset_m": 3.5
+    },
+    "actors": [
+      {
+        "role": "cutout_lead",
+        "blueprint": "vehicle.bmw.grandtourer",
+        "color": "235,237,234",
+        "s_offset_m": 58,
+        "d_m": 0,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ],
+        "lane_change": {
+          "start_s": 0.4,
+          "duration_s": 1.4,
+          "offset_m": -3.5
+        },
+        "lane_return": {
+          "start_s": 2.3,
+          "duration_s": 1.5,
+          "offset_m": 2.1
+        }
+      },
+      {
+        "role": "revealed_slow_sedan",
+        "blueprint": "vehicle.lincoln.mkz_2020",
+        "color": "148,152,158",
+        "s_offset_m": 86,
+        "d_m": 0,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "left_blocking_suv",
+        "blueprint": "vehicle.audi.etron",
+        "color": "238,238,233",
+        "s_offset_m": 10,
+        "d_m": -3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "right_lead_suv",
+        "blueprint": "vehicle.nissan.patrol_2021",
+        "color": "57,64,76",
+        "s_offset_m": 41.4,
+        "d_m": 3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ],
+        "brake_floor": {
+          "start_s": 0.7,
+          "end_s": 4.76,
+          "value": 0.08
+        }
+      },
+      {
+        "role": "right_rear_sedan",
+        "blueprint": "vehicle.audi.tt",
+        "color": "100,108,118",
+        "s_offset_m": 8,
+        "d_m": 3.5,
+        "speed_kmh": [
+          [
+            0,
+            85
+          ]
+        ]
+      },
+      {
+        "role": "left_distant_van",
+        "blueprint": "vehicle.mercedes.sprinter",
+        "color": "230,232,230",
+        "s_offset_m": 116,
+        "d_m": -3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "center_distant_sedan",
+        "blueprint": "vehicle.tesla.model3",
+        "color": "205,207,212",
+        "s_offset_m": 116,
+        "d_m": 0,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "right_distant_sedan",
+        "blueprint": "vehicle.audi.a2",
+        "color": "210,211,209",
+        "s_offset_m": 140,
+        "d_m": 3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "left_mid_suv",
+        "blueprint": "vehicle.nissan.patrol_2021",
+        "color": "230,232,228",
+        "s_offset_m": 35.0,
+        "d_m": -3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "left_far_hatchback",
+        "blueprint": "vehicle.audi.a2",
+        "color": "217,221,218",
+        "s_offset_m": 155,
+        "d_m": -3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      },
+      {
+        "role": "left_queue_sedan",
+        "blueprint": "vehicle.audi.a2",
+        "color": "185,187,183",
+        "s_offset_m": 90,
+        "d_m": -3.5,
+        "speed_kmh": [
+          [
+            0,
+            100
+          ]
+        ]
+      }
+    ],
+    "weather": {
+      "cloudiness": 30,
+      "precipitation": 0,
+      "wetness": 0,
+      "sun_altitude_angle": 45,
+      "sun_azimuth_angle": -1,
+      "fog_density": 12,
+      "fog_distance": 20,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.03,
+      "rayleigh_scattering_scale": 0.0331,
+      "fog_falloff": 0.1
+    },
+    "dashcam": {
+      "width": 3840,
+      "height": 2160,
+      "fov": 94,
+      "x": 1.35,
+      "z": 1.65,
+      "pitch": 13,
+      "y": -0.4
+    },
+    "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+    "warmup_s": 3,
+    "recovery": {
+      "reveal_fraction": 0.55,
+      "aes_ttc_s": 3.5,
+      "aes_duration_s": 1.0,
+      "aeb_ttc_s": 1.35,
+      "aeb_min_d_m": 2.2,
+      "aeb_gap_buffer_m": 1.5,
+      "follow_standstill_gap_m": 4.5,
+      "follow_headway_s": 0.08,
+      "countersteer_start_d_m": 1.5,
+      "countersteer_gain_s": 0.45,
+      "countersteer_max_m": 1.2
+    },
+    "calibrated_initial_pose": true,
+    "overhead": {
+      "width": 2560,
+      "height": 1440
+    },
+    "encoding": {
+      "crf": 16,
+      "preset": "fast",
+      "threads": 4
+    },
+    "camera_attributes": {
+      "enable_postprocess_effects": "true",
+      "exposure_compensation": "-1.0",
+      "motion_blur_intensity": "0.0"
+    },
+    "lead_tracking_preview_s": 0.8
+  },
+  "profile_match_tolerance": {
+    "max_position_m": 0.3,
+    "max_speed_mps": 0.2,
+    "max_query_time_s": 0.04,
+    "max_normalized_observation_difference": 0.05
+  },
+  "train_seeds": [
+    17,
+    29,
+    43
+  ],
+  "train_steps": 600,
+  "model_hidden": 64,
+  "learning_rate": 0.002,
+  "clip": [
+    -2.0,
+    2.0
+  ],
+  "acceptance_threshold": 0.0,
+  "full_horizon_s": 28.0,
+  "loss_weights": {
+    "margin": 1.0,
+    "variance": 0.01,
+    "prediction": 1.0,
+    "rollout": 1.0,
+    "successor": 0.3,
+    "pair": 0.1
+  },
+  "successor_scope": "No new successor labels in Stage 1: successor term inactive. Historical checkpoints retain their original supervision. Stage 2 is separate and not claimed here.",
+  "selection": "Lowest validation resolved-label MAE, every 50 updates and final update; earliest tie. No test fitting.",
+  "regression": {
+    "alpha": 1.0,
+    "train_only": true
+  },
+  "independent_unit": "Base scene group; corridor/policy siblings stay together. Six test groups are a bounded template-level experiment.",
+  "pair_rule": "Compare shared, qualified training descriptors in identical order; use maximum clipped margin difference across shared entries; no test pairs in loss.",
+  "parameter_delta_reference": "Same-context default B/R/BR of the same family; each pair independently history-matched.",
+  "gate": {
+    "min_qualified_fraction": 0.9,
+    "min_history_match_fraction": 0.9,
+    "request_tolerance": 1e-09,
+    "control_tolerance": 1e-09,
+    "interventions": "Every nondefault training configuration must change real requested and applied controls in at least one matched pilot context.",
+    "outcome": "No required support/refutation ratio or positive model result; retain every assigned outcome."
+  },
+  "repeats": {
+    "tags": [
+      "pd00_occupied_cue_R",
+      "pd01_occupied_cue_R",
+      "pd00_occupied_cue_BR",
+      "pd01_occupied_cue_BR"
+    ],
+    "copies": 2,
+    "selection": "Fixed before execution, not selected from observed outcomes",
+    "margin_max_difference": 0.02,
+    "gate": "Same qualification and support/refutation status and clipped margin difference <= .02; otherwise pause for documented diagnosis."
+  },
+  "storage": {
+    "main_floor_gib": 21,
+    "evidence_floor_gib": 21
+  },
+  "exclusions": "No new architecture, loss tuning, low-level student, pedestrian expansion or causal-imagination claim. Pilot is excluded from all fitting/selection."
+}

@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "source_profiles": 36,
+  "source_executions": 432,
+  "registration_sha256": "b78a5123e006d6e842911f5db69f5d6a5ff63e16ddf16f95327469b4c44898fb",
+  "train": {
+    "profiles": 24,
+    "assigned": 288,
+    "qualified": 288,
+    "supported": 163,
+    "supported_pairs": 639,
+    "originally_tied_pairs": 628,
+    "vector_separated_tied_pairs": 628,
+    "scalar_separated_tied_pairs": 540,
+    "vector_separated_fraction": 1.0,
+    "scalar_progress_rank_counts": {
+      "-1": 331,
+      "0": 66,
+      "1": 242
+    },
+    "maximum_reconstruction_error": 2.220446049250313e-15,
+    "future_positive_but_full_refuted": 0,
+    "information_gate": true
+  },
+  "validation": {
+    "profiles": 12,
+    "assigned": 144,
+    "qualified": 144,
+    "supported": 92,
+    "supported_pairs": 391,
+    "originally_tied_pairs": 391,
+    "vector_separated_tied_pairs": 391,
+    "scalar_separated_tied_pairs": 333,
+    "vector_separated_fraction": 1.0,
+    "scalar_progress_rank_counts": {
+      "-1": 230,
+      "0": 42,
+      "1": 119
+    },
+    "maximum_reconstruction_error": 3.552713678800501e-15,
+    "future_positive_but_full_refuted": 0,
+    "information_gate": true
+  },
+  "committed_intervals_exact": true,
+  "decision": "GO_FRESH_HEADROOM_PILOT",
+  "learning_authorized_by_result": false,
+  "scope": "Offline decomposition of previously inspected development data. No new drives or learned improvement."
+}

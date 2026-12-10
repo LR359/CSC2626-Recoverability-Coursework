@@ -1,0 +1,28 @@
+{
+  "pass_all": true,
+  "test_surface": "Extracted portable contents through a loopback HTTP server with byte-range media support",
+  "time_jump_s": 6.94,
+  "camera_switch_retained_time": true,
+  "case_switch_reset_time": true,
+  "cue_only_predictions_verified": true,
+  "query_predictions_verified": true,
+  "three_second_capture_delivery_difference_verified": true,
+  "video_metadata": {
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 28
+  },
+  "browser_errors": [],
+  "local_relative_assets_verified": [
+    "SUMMARY.png",
+    "INTERPRETATION.md",
+    "RESULTS.json",
+    "MEDIA_VERIFICATION.json",
+    "REPRODUCTION.md",
+    "data.js"
+  ],
+  "external_runtime_dependencies": false,
+  "file_protocol_browser_tested": false,
+  "file_protocol_limitation": "The test browser disallows file URLs. No workaround was used to open a file URL; interactive checks used the existing supported HTTP preview. Relative classic scripts and media are packaged for local offline opening.",
+  "recorded_unix": 1795100921.8233316
+}

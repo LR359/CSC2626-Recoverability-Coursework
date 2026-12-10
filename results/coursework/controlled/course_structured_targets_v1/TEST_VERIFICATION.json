@@ -1,0 +1,10 @@
+{
+  "passed": 28,
+  "failed": 0,
+  "command": ".venv-m07/bin/python -m pytest -q tests/test_course_structured_targets.py tests/test_course_decision_value.py tests/test_course_post_action.py",
+  "sources": {
+    "tests/test_course_structured_targets.py": "322e7a5ec20a97e35359fe1539828178a3deaab84f9eee87a706ea6e49664d13",
+    "tests/test_course_decision_value.py": "308752667571b75aefd47787a345045ea114e44995fa0efb7fa21f4df04ca2cf",
+    "tests/test_course_post_action.py": "17b99e83b0c60391fcfa80c0e4eb871eaa560a9653232fcf396f786a4d49e8b8"
+  }
+}

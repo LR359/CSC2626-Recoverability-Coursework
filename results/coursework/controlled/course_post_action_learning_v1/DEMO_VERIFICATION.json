@@ -1,0 +1,366 @@
+{
+  "complete": true,
+  "receipts": [
+    {
+      "tag": "demo_student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw",
+      "source": "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "631cd2edaafb58827fdd378b05cc75f26546db7310e77d4fab8195c22f480453",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "b25881baea7a5ffcc48a50e3a28a599453676bd5696c9eade927fbd91130d2e7",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "1349df6467f803b9e7bb87f5af38d2c7a4ae70a4549027d2219cbb93e1e2efae",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    },
+    {
+      "tag": "demo_student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked",
+      "source": "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "3ee460a1a32544beb31f5a8d6b157a9cfe4e7d7e6468d2bd5f0ed352d3f7ed82",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "a7bbfca72a2d39ba75b4cd5c7bcfb53d20cab4cbe2a0b08e4180b595271c9a46",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "f7365e3783c3f7b255f3df995ff597b3792656077a86b5b15a19259edfc0a47a",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    },
+    {
+      "tag": "demo_baseline_m17_co00_occupied_p0_post_action_always_B",
+      "source": "baseline_m17_co00_occupied_p0_post_action_always_B",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "58152f81714bf755ac3d5748a834a7a094503e956a5f631467494de8baa15c69",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "ba8c9eeb7e440907180fa30b4aceb254c021d785bf83e78f34dff0b33fd1d5b8",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "ad117e7ab0f6e387574618d931a3981ecc9e5e446361582dabab109dbcd34a9f",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    },
+    {
+      "tag": "demo_student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw",
+      "source": "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "46ee6bae061f41abbb9b6996745d1dee68ddf82f7077a1baf08469dc7bf7df7e",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "648a9f867400e93c27dcf10f337840e420d9f6f3b5da22e4486ef06d33d28031",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "843f90d630a292b4d60de4197765ba063b93e35223fcb74db72594bb5fceb2e0",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    },
+    {
+      "tag": "demo_student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked",
+      "source": "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "a88a4442ad4b849d7e9a581fe3f2d66256cfd7baae36dcaed6b03e25a2c50134",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "e2eeb3bdbd34d6a3102191479e3a738bb8bc94c3a66e1eaacaacd846fe157a3f",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "276ae8b18669ea1b97f0dce5517973c4d5fec631c95bfc4c35494d4ad4e02842",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    },
+    {
+      "tag": "demo_baseline_m17_co00_open_p0_post_action_always_B",
+      "source": "baseline_m17_co00_open_p0_post_action_always_B",
+      "position_max_m": 0.0,
+      "speed_max_mps": 0.0,
+      "applied_control_max": 0.0,
+      "same_status": true,
+      "margin_difference": 0.0,
+      "media": {
+        "dashcam": {
+          "sha256": "469171de22cf33a20b6759741dfb44212305dfeee2b91cf41dc5a70ecb62baec",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "overhead": {
+          "sha256": "c81ab16b0bd65460e84202da8d2cffb6bf93c7bac46a0daa0047a3457c9100bd",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        },
+        "conflict": {
+          "sha256": "8573230d9c77a0f4aa447fd0bf85f068159af7defe29858c42eddc3eef4790c7",
+          "metadata": {
+            "programs": [],
+            "streams": [
+              {
+                "width": 1920,
+                "height": 1080,
+                "nb_frames": "700"
+              }
+            ],
+            "format": {
+              "duration": "28.000000"
+            }
+          }
+        }
+      },
+      "repeat_pass": true
+    }
+  ],
+  "all_repeat_pass": true
+}

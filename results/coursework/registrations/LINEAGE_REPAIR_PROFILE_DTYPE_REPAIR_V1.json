@@ -1,0 +1,14 @@
+{
+  "status": "PRESERVED_FAILED_V1_COMPARISON_FIXED_IN_V2",
+  "original_source": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_profiles_v1.py",
+  "original_sha256": "e67210505f9447f00833b109f3ac9ffd711b6320bbb65e3b30546d6b6cbee183",
+  "failed_command": ".venv-m07/bin/python -m course_mission22_full.lineage_repair_profiles_v1",
+  "exit_code": 1,
+  "error": "Compared native float64 scalar margins against original declared float32 cache without conversion; 3137/78456 different by up to 2.84859081e-08",
+  "cache_written_before_failure": false,
+  "repair_source": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_profiles_v2.py",
+  "repair_sha256": "820cc62015835bea2ec1fd14dd2fa5649210394346688fb650fefb2ef94c8f16",
+  "rule": "Compare all targets exactly after original storage dtype conversion. No target or scientific tolerance changed.",
+  "training_release": false,
+  "scientific_fit_credit": 0
+}

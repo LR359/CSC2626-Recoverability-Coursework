@@ -1,0 +1,51 @@
+{
+  "pass_all": true,
+  "checks": {
+    "complete": true,
+    "counterfactual_histories": true,
+    "information_semantics": true,
+    "hidden_and_distinguished": true,
+    "measured_prefix_response": true,
+    "response_contrast": true,
+    "mode_dependent_outcome": true,
+    "checked_vehicle_commands": true,
+    "cuda_smoke": true
+  },
+  "summary": {
+    "assigned": 144,
+    "completed": 144,
+    "profiles": 48,
+    "statuses": {
+      "SUPPORTED": 92,
+      "REFUTED": 50,
+      "UNRESOLVED": 2
+    },
+    "policy_mismatches": 0,
+    "invalid_information": 0,
+    "indistinguishable": 20,
+    "distinguished": 4,
+    "pulse_prefixes_without_measured_braking": 0,
+    "terminal_changed_groups": [
+      "m18_p00"
+    ],
+    "limiting_components": {
+      "clearance": 10,
+      "envelope": 88,
+      "contact": 20,
+      "road": 0,
+      "terminal": 24
+    }
+  },
+  "source_sha256": "9bd9284b298522823b466bd0ed8b7b788c1efb28763cefe39aff71183a641886",
+  "preparation_manifest_sha256": "5d70eb841ea173518b75c816c5910744da974d335768870466da992db3cf345b",
+  "data_sha256": "7b3aab6e54e862fafeb8a5a09edf6d459d37514b57181a9034db4e6138db293d",
+  "resource_estimate": {
+    "measured_compressed_trace_bytes": 227682956,
+    "main_trace_estimate_bytes": 1821463648,
+    "main_trajectory_job_seconds_estimate": 5263.912567138672,
+    "free_ssd_bytes": 929491877888,
+    "free_root_bytes": 24270336000,
+    "caveat": "Trajectory job time excludes independent road review, server reloads, training and media; not campaign elapsed time."
+  },
+  "prior_scope": "Original 144 executions and failed all-command synchronization attempt retained; no main data or fitted result used to repair synchronization."
+}

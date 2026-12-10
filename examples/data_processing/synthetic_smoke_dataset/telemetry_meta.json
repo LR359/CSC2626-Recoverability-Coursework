@@ -1,0 +1,111 @@
+{
+  "channels": {
+    "t": {
+      "dtype": "float32",
+      "unit": "s",
+      "meaning": "time from the first tick"
+    },
+    "t_since_cue": {
+      "dtype": "float32",
+      "unit": "s",
+      "meaning": "time since the cue; NaN before the cue"
+    },
+    "ego_s": {
+      "dtype": "float32",
+      "unit": "m",
+      "meaning": "ego position along the road"
+    },
+    "ego_t": {
+      "dtype": "float32",
+      "unit": "m",
+      "meaning": "ego lateral offset"
+    },
+    "ego_yaw_rel": {
+      "dtype": "float32",
+      "unit": "rad",
+      "meaning": "ego yaw relative to the road"
+    },
+    "speed": {
+      "dtype": "float32",
+      "unit": "m/s",
+      "meaning": "ego speed"
+    },
+    "a_req": {
+      "dtype": "float32",
+      "unit": "m/s^2",
+      "meaning": "requested acceleration"
+    },
+    "throttle": {
+      "dtype": "float32",
+      "unit": "unit range",
+      "meaning": "throttle command"
+    },
+    "brake": {
+      "dtype": "float32",
+      "unit": "unit range",
+      "meaning": "brake command"
+    },
+    "steer": {
+      "dtype": "float32",
+      "unit": "unit range",
+      "meaning": "steer command"
+    },
+    "accel_long": {
+      "dtype": "float32",
+      "unit": "m/s^2",
+      "meaning": "measured longitudinal acceleration"
+    },
+    "accel_lat": {
+      "dtype": "float32",
+      "unit": "m/s^2",
+      "meaning": "measured lateral acceleration"
+    },
+    "contact": {
+      "dtype": "uint8",
+      "unit": "flag",
+      "meaning": "1 when the ego is in contact with another object"
+    },
+    "phase_id": {
+      "dtype": "int8",
+      "unit": "index",
+      "meaning": "index into phase_vocab; -1 when the tick has no phase"
+    },
+    "gap_front": {
+      "dtype": "float32",
+      "unit": "m",
+      "meaning": "gap to the object ahead; NaN when the case has none"
+    },
+    "gap_rear": {
+      "dtype": "float32",
+      "unit": "m",
+      "meaning": "gap to the object behind; NaN when the case has none"
+    }
+  },
+  "extra_channels": "x_<name>: source-specific channels kept verbatim, float32",
+  "phase_vocab": [],
+  "gap_columns": {
+    "teammate_search": {
+      "RC01": {
+        "gap_front": "gap",
+        "gap_rear": null
+      },
+      "RC05": {
+        "gap_front": "lead_gap",
+        "gap_rear": "rl_gap"
+      },
+      "RC09": {
+        "gap_front": "front_gap",
+        "gap_rear": "rear_gap"
+      },
+      "RC13": {
+        "gap_front": "ped_gap_s",
+        "gap_rear": null
+      }
+    }
+  },
+  "source_notes": {
+    "teammate_search": "Every other numeric column of telemetry.csv is kept verbatim as x_<column>.",
+    "fred_scenariorunner": "Per-tick data only where the record holds traces[...]['ticks']. Other actors are x_<name>_dx, x_<name>_dlat (m, relative to the ego) and x_<name>_v (m/s). gap_front / gap_rear are NaN; contact, phase_id, a_req, accel_long, accel_lat and t_since_cue are absent.",
+    "teammate_rcx": "No telemetry file (spec amendment (k): the audit arrays are not written for v3; the raw tables are public in the delivery repository, and provenance.run_dir with manifest.inputs_commit locate them)."
+  }
+}

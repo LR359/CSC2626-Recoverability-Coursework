@@ -1,0 +1,27 @@
+{
+  "status": "PASS_COMPLETE_TUNER_SELECTION_HEADS_BINDINGS_CHOICES_COSTS_AND_METRICS",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_V1.json": "ca27cd29725b5003749d3af6a42ceef127df866a15598d462884e145a1a43a75",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/verify_motorway_tuner_selection_v1.py": "11e76b07fd635b0838c98f3f0f8d2dfcce257f2fac242bb46a0f3a716c181e74",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_REGISTRATION_V1.json": "6362263d8f5dcd86015751d75fab44deebdb48e0935f9aa6660ccbdc8992f6ec"
+  },
+  "artifacts_verified": {
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/motorway_tuner_selection_v1/predictions.json": "f8afd6e48d91ab9c0c961c961be2e01c173cac5d24c8f44f3b630ba2db509eda",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/motorway_tuner_selection_v1/observed_features.npz": "82da425da144482b795a58c26e2a1a7c1bb67be2eb6c5a119301d4c7a1ac188a",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/motorway_tuner_selection_v1/checked_ledgers.json": "a8344c6851f5e0eff468426e816747a943ef0b722cc9c543a9f7003e29178059",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/motorway_tuner_selection_v1/selection_rows.json": "5aa7fb36bf867262e04a1ef0c59d0cd927aea74059c3321d6c9790df8e2ad945"
+  },
+  "selection_cells": 28,
+  "context_choices": 1792,
+  "checked_ledgers": 1216,
+  "charged_cached_world_checks": 3648,
+  "raw_evaluation_only_lookups": 576,
+  "cpu_head_scalars_verified": 5376,
+  "maximum_cpu_head_error": 5.7220458984375e-06,
+  "unresolved_reference_entries": 2,
+  "fresh_physical_executions": 0,
+  "scientific_fit_credit": 0,
+  "training_release": false,
+  "confirmation_accessed": false,
+  "created_unix": 1796617717.8211284
+}

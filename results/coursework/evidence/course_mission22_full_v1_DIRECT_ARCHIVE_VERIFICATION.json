@@ -1,0 +1,20 @@
+{
+  "status": "VERIFIED_COMPLETE_DIRECT_STUDY",
+  "scientific_direct_fits": 20,
+  "full_mission_complete": false,
+  "completed_passes_each": 100,
+  "actual_profile_draws_total": 75555500,
+  "all_seeds_same_draws_across_arms": true,
+  "all_reload_outputs_exact": true,
+  "all_sources_and_models_hash_verified": true,
+  "results_sha256": "04091a882b39f2b7146dc605205bdd7f0369377ba7d575681b770811e0dcd525",
+  "verifier_sha256": "9723f2af35c8bf084061015a51ec468602b16e58bb3a92a40385ade5fdf5c0d1",
+  "artifacts": {
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/archive_comparison.pdf": "989fde7cdc158663597f2e4e86c4a08b29c61e4d49d4620d20f91215f8e45573",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/exposure_ledger.json": "5dabe79a6e7029cb511cb1894924fc15defbb9698b39a17bee27ea1ecfe7f53a",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/learning_curves.png": "4523d8f3a7b764addb425ea77c7733e8221f55d33e0e307c32c759e1a1e1339e",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/index.html": "29aa9944fb8ead1be61ad88ba621498a5eee68888457c45b15a4cf29913e1d3b",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/archive_comparison.png": "f6d2af783cadae5392c75784b98cc59182db4b55a7a15be70b4d50d799563052",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/analysis/learning_curves.pdf": "ed13fbac38f8d27780f35dda892171a475865d2ce8e539d1f48d27bf678d8bc9"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-18T16:23:53.012923+00:00",
+  "parent_protocol_sha256": "bc1b8289c06377d42af1d41ac0e7567e60d24b040236991fb48237a446a0ec51",
+  "scope": "TRAIN-only student diagnosis, independently checked learner-state validation, one justified matched fitting intervention, conditional fresh confirmation. No timing/controller change.",
+  "validation_groups": [
+    {
+      "id": "s2pv00_occupied",
+      "base_group": "s2pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pv00_open",
+      "base_group": "s2pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pv01_occupied",
+      "base_group": "s2pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pv01_open",
+      "base_group": "s2pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "acquisition_models": "All nine frozen pre-aggregation fixed600 students; same four validation contexts, regardless of success.",
+  "checks": "All six continuations per reached validation state for complete student-action auditing. Teaching retains the original three-check shortlist and selection rule. Extra three checks are charged diagnostic coverage, not free teacher information.",
+  "physical_contract": "Unchanged cue+1s authority, .65s holds and pending queue, 28s horizon, .02s step, original full safety constraints; exact prefix/controller alignment required.",
+  "training_data": "Original TRAIN and original learner TRAIN only. Validation acquisition labels never enter fitting. Historical TEST is not used for selection or refitting.",
+  "intervention": "Chosen from TRAIN audit in a separate frozen FIT_PROTOCOL.json before reading learner validation outcomes. One intervention, all nine teacher/seed combinations, matched initialization/updates.",
+  "development_gate": {
+    "train": "All distinct positive learner exceptions and evasions fitted for every seed; original cue and successor agreement must not decrease relative to matched control.",
+    "validation": "All assigned original and learner validation retained. No increase in checked-refuted or unknown selections; learner target agreement improves and no group support fraction worsens. Validation must include at least one positive braking exception with a checked-refuted evasive alternative; otherwise inconclusive, no confirmation.",
+    "parity": "Export maximum probability error <1e-5 and identical decisions.",
+    "decision": "Require the same intervention to pass for all three seeds in each of the three teacher arms. No winning-seed promotion. Failure/inconclusive is a completed negative development result, not permission for an adaptive repair sweep."
+  },
+  "confirmation": "Only if the gate passes, freeze new nonoverlapping parameter groups and both fitted arms before collecting outcomes. Historical TEST stays frozen. All assignments run.",
+  "teacher_baseline": "Fixed three-check shortlist selected solely on parent TRAIN references, then evaluated on parent validation with identical charged budget; oracle-margin ranking is a diagnostic only.",
+  "timing_and_stochastic": "Explicitly deferred to separate experiments; not claimed solved by this fitting study."
+}

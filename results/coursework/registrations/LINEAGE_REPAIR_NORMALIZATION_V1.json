@@ -1,0 +1,66 @@
+{
+  "status": "EIGHT_REPAIRED_TRAIN_NORMALIZERS_FITTED_INDEPENDENT_VERIFICATION_PENDING",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_normalization_v1.py": "a054b3a7b6b4326c04f6fac3753f30793b3a385f9bb4547804fbbe6a7309dd06",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_DATA_VERIFICATION_V1.json": "2c2ea452033be75615b85d24762fcf39e078598800230c4d3eba519d5cfb585f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_DATA_V1.json": "6465af95f655d741e6eb7dbce49854d8521abaa470db43d265a6cb2189599762",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/data_loading.py": "c4dadde61f84a836332fa2dc044f104f9e1156db4f0dacdabd7a5fbb9bc74f7b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/data_scaling_normalization_v1.py": "a9ad203809ec908547b4e8200d128b448d4387abb0ab36936e1e5618e61b3772",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/trajectory_native_units_v1/RECEIPT.json": "8d149a4c47d503b6e14abe0747e9744214ffb6f358e7bfba2bdae8e3ed47c8d1",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/trajectory_native_units_v1/identity_normalizer.json": "c80d436d1f8bb9fdbb8168d3b874d05da8c5b6d9c21d4a5a84fe43456bc34f6d"
+  },
+  "outputs": {
+    "archive": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/archive.json",
+      "sha256": "1942cb9552cb2a19c2d2c848e87eb93585474b8b8653bc0b98562fcc1b348c03",
+      "runs": 11909,
+      "ticks": 2966120
+    },
+    "composition": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/composition.json",
+      "sha256": "f124122f504d205c1a8d743c2e8885bbdeca66600a1889063b807aea5c95b185",
+      "runs": 9396,
+      "ticks": 2281419
+    },
+    "family_lateral_escape": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/family_lateral_escape.json",
+      "sha256": "1bd0fa67ffaecd77de9b54b0ba2bd2f0e235bcd461ec32f768b0ec6d14cc20fd",
+      "runs": 6890,
+      "ticks": 2038043
+    },
+    "family_merge_interaction": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/family_merge_interaction.json",
+      "sha256": "37decfa9e201ff856e171340b6864a9661201c10354046eb47fe3c8bdd65b819",
+      "runs": 8588,
+      "ticks": 1986385
+    },
+    "family_narrow_overtake": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/family_narrow_overtake.json",
+      "sha256": "8d5277063356863b16c8a407547b1fa3735ccb9e4e1aec8adcfe43ff9f295562",
+      "runs": 10504,
+      "ticks": 2435413
+    },
+    "family_occluded_vulnerable": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/family_occluded_vulnerable.json",
+      "sha256": "bbf6d31b9c63367bdcddd899952fefbc6ed2062c33a150a2e8f6c99e657158e0",
+      "runs": 9976,
+      "ticks": 2491722
+    },
+    "family_stopping_squeeze": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/family_stopping_squeeze.json",
+      "sha256": "c38b7d495aaa0a8a5be4fd530a7c529914877beb0199ae7a8f4e8082a7a2e14b",
+      "runs": 11678,
+      "ticks": 2912917
+    },
+    "policy_parameter": {
+      "path": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/normalization_v1/policy_parameter.json",
+      "sha256": "a4b1b7324b5928ecb88d3b92d3dd751e72d00880ac9fd5a947ad893098debe38",
+      "runs": 6777,
+      "ticks": 1691074
+    }
+  },
+  "seconds": 6.4068504350143485,
+  "training_release": false,
+  "scientific_fit_credit": 0,
+  "hold_remains": true
+}

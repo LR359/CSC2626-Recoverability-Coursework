@@ -1,0 +1,8 @@
+{
+  "status": "LAUNCHED",
+  "pid": 64492,
+  "start_ticks": "28489357",
+  "log": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_direct_evaluation_queue_v1.stdout.log",
+  "created_unix": 1796551469.6064472,
+  "registration_sha256": "e5674a3570cfeda9e37744af16817c7545fdbffda44e28593c79f733bfd03eaf"
+}

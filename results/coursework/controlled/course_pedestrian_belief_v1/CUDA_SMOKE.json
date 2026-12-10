@@ -1,0 +1,168 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "fits": [
+    {
+      "arm": "direct",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 4.150606155395508,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        },
+        {
+          "update": 2,
+          "loss": 3.9982829093933105,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        }
+      ],
+      "seconds": 0.4840877056121826,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    {
+      "arm": "finite_mode",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 4.113590240478516,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        },
+        {
+          "update": 2,
+          "loss": 3.928072452545166,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        }
+      ],
+      "seconds": 0.18466496467590332,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    {
+      "arm": "deterministic",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 17.90978240966797,
+          "prediction": 9.588972091674805,
+          "kl": 0.0,
+          "posterior": 4.159023284912109,
+          "profile": 0.0
+        },
+        {
+          "update": 2,
+          "loss": 16.934268951416016,
+          "prediction": 8.719793319702148,
+          "kl": 0.0,
+          "posterior": 4.074438095092773,
+          "profile": 0.0
+        }
+      ],
+      "seconds": 0.22012996673583984,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 84962
+    },
+    {
+      "arm": "stochastic",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 18.26414680480957,
+          "prediction": 9.928053855895996,
+          "kl": 1.7045992612838745,
+          "posterior": 4.180973529815674,
+          "profile": 0.0
+        },
+        {
+          "update": 2,
+          "loss": 16.864383697509766,
+          "prediction": 8.683598518371582,
+          "kl": 1.465247392654419,
+          "posterior": 4.057506561279297,
+          "profile": 0.0
+        }
+      ],
+      "seconds": 0.222916841506958,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    {
+      "arm": "full",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 18.321548461914062,
+          "prediction": 9.928053855895996,
+          "kl": 1.7045992612838745,
+          "posterior": 4.180973529815674,
+          "profile": 0.5740073919296265
+        },
+        {
+          "update": 2,
+          "loss": 16.97445297241211,
+          "prediction": 8.68410587310791,
+          "kl": 1.4754047393798828,
+          "posterior": 4.057014465332031,
+          "profile": 1.1005462408065796
+        }
+      ],
+      "seconds": 0.23178935050964355,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 111538
+    },
+    {
+      "arm": "scalar",
+      "seed": 17,
+      "updates": 2,
+      "curve": [
+        {
+          "update": 1,
+          "loss": 0.6658732891082764,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        },
+        {
+          "update": 2,
+          "loss": 0.5866661667823792,
+          "prediction": 0.0,
+          "kl": 0.0,
+          "posterior": 0.0,
+          "profile": 0.0
+        }
+      ],
+      "seconds": 0.032933950424194336,
+      "train_profiles": 48,
+      "parameters": 115955,
+      "gradient_active_parameters": 38017
+    }
+  ],
+  "scope": "Preparation-only 2-update mechanics smoke; not main fits or results"
+}

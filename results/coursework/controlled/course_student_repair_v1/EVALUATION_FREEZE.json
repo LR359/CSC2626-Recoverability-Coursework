@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-11-18T16:32:43.869340+00:00",
+  "source_sha256": "2181b4f09bd0b167972a8574b7c8f13dc892c96141a33bb37368fc61f3c092fa",
+  "fit_protocol_sha256": "7b58cd4b0538ef89fb7939d92cf5d1a2ffe4fa69779f1957d4d93370d64cf86f",
+  "fits_sha256": "bf6f70a934eafe56feaa398546227c38b2e0480e81039a57fda422168f33b1d7",
+  "note": "Frozen after all fits complete and before validation checks/proposals exist. Conservative original-validation nonregression gate included. No outcome-dependent selection."
+}

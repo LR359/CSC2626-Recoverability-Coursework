@@ -1,0 +1,19 @@
+{
+  "run_id": "teammate_rcx:RC01:boundary_r2:000_bnd_gap_25_brake_best",
+  "source": "teammate_rcx",
+  "case": "RC01",
+  "engine": "victor",
+  "history_id": "teammate_rcx:RC01:h1d0ed1b6aa",
+  "source_history_id": "h1d0ed1b6aa",
+  "upstream_split": "test",
+  "assigned_split": "UNASSIGNED",
+  "start": 10735,
+  "length": 272,
+  "decision_step": 186,
+  "raw_run_dir": "rc01/carla/boundary_r2/runs/000_bnd_gap_25_brake_best",
+  "policy_family": "profile_policy:brake",
+  "sequence_issues": [],
+  "eligible_for_sequence_learning": true,
+  "fixed_clock_anchors": 27,
+  "shard": "teammate_rcx__RC01__000"
+}

@@ -1,0 +1,2217 @@
+{
+  "train": {
+    "assigned_references": 432,
+    "qualified_references": 432,
+    "profiles": 72,
+    "types": {
+      "mixed": 52,
+      "all_supported": 20
+    },
+    "temporal": {
+      "gains": 36,
+      "losses": 15,
+      "unchanged": 165,
+      "unknown": 0,
+      "groups_with_changes": [
+        "m17_tr00",
+        "m17_tr01",
+        "m17_tr02",
+        "m17_tr03",
+        "m17_tr04",
+        "m17_tr05"
+      ]
+    },
+    "post_action_sign_patterns_by_corridor": {
+      "occupied": [
+        [
+          "+",
+          "+",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "intermediate": [
+        [
+          "+",
+          "+",
+          "+",
+          "+",
+          "-",
+          "-"
+        ],
+        [
+          "+",
+          "+",
+          "+",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "+",
+          "+",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "open": [
+        [
+          "+",
+          "+",
+          "+",
+          "+",
+          "+",
+          "+"
+        ]
+      ]
+    },
+    "terminal_ablation_changed_values": 0,
+    "terminal_ablation_changed_signs": 0,
+    "fixed_pilot_shortlist": [
+      {
+        "id": "m17_tr00_occupied_p0_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.13126859239594,
+          "supported": true,
+          "checked_references": {
+            "B": "c36245c4c88881dde4e2ee0aed6342a47648c6d8d26bd734a2fe55d822dac435",
+            "B_g06": "2373d938de5012bd71930fc682a041b8a115b524be8f6dac5504951418cf07f9",
+            "R_d16": "9da1a160ebfed021c981ca1566de0092e6e19a7aba88a172fc5981e381237a2a"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.13126859239594,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "2373d938de5012bd71930fc682a041b8a115b524be8f6dac5504951418cf07f9",
+            "B": "c36245c4c88881dde4e2ee0aed6342a47648c6d8d26bd734a2fe55d822dac435",
+            "R_d16": "9da1a160ebfed021c981ca1566de0092e6e19a7aba88a172fc5981e381237a2a",
+            "R": "63cc793fbea75352fa0d95fd6b8c4d82d8c3655a1d67e053e8ff7d165aa37277",
+            "BR_s02_d18": "cddecc179b1cf625c9f59804a8e2128530cb892b44789bac3c115177d21e5298",
+            "BR": "a7f39320c826fbc2a0cea441a7c31be802f36f07571da4d1cd5826a3adf5bb1c"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr00_occupied_p1_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 240.78179179223554,
+          "supported": true,
+          "checked_references": {
+            "B": "0025fd021b701915df42d7586b500a6671e28dec4f376bc3b3d79a5d6d991a12",
+            "B_g06": "fd3a2902e128bcd9eea756f44a767716eb921f0038504d36d283704fc7401891",
+            "R_d16": "c0fbe07ca55d9c0347c8de9d03f4e5efaf99664f9ecfb36cb6fcb8bf626c9d2f"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 240.78179179223554,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "fd3a2902e128bcd9eea756f44a767716eb921f0038504d36d283704fc7401891",
+            "B": "0025fd021b701915df42d7586b500a6671e28dec4f376bc3b3d79a5d6d991a12",
+            "R_d16": "c0fbe07ca55d9c0347c8de9d03f4e5efaf99664f9ecfb36cb6fcb8bf626c9d2f",
+            "R": "8b9432f80ed2b6ff92d7d2572830c025e9f18ef21c7921c586f0bbff916eeb45",
+            "BR_s02_d18": "1a1e3edcfa3d9635fd5e9e5a39b77766dc2b68d1870e82d0381d027bcd6f803b",
+            "BR": "2e3d72ebfb9b92742a52e80dc11f04b95865f8dac5b77a40b8446209094272f7"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr00_intermediate_p0_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.13126859239594,
+          "supported": true,
+          "checked_references": {
+            "B": "c492d945707a14ea485e9d78c9185ae41a08d91cccfd6ebc444245b0edad8d07",
+            "B_g06": "8be5a15c0f5081ba6a9a10786e4b7edfdab31355a90db586eddd3cc0179edb99",
+            "R_d16": "275e5efd8530d6c4985736a156c5fb3ea85793bb6a547f71cff8b035d478d240"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.13126859239594,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "8be5a15c0f5081ba6a9a10786e4b7edfdab31355a90db586eddd3cc0179edb99",
+            "B": "c492d945707a14ea485e9d78c9185ae41a08d91cccfd6ebc444245b0edad8d07",
+            "R_d16": "275e5efd8530d6c4985736a156c5fb3ea85793bb6a547f71cff8b035d478d240",
+            "R": "7f7fcfd6b9dee5615ff2d911b5d9f05a1c8a8c37f63ccb77be83bb419b743d1f",
+            "BR_s02_d18": "2b29ea484a329869d418f90e201a0b1288c1c117ed56389ef960db2aba3eac92",
+            "BR": "013158a72574c4739ca9d742e7d131c34e6b93c234abde9e5d76dd5f4b0bd79f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr00_intermediate_p1_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 482.6001325259645,
+          "supported": true,
+          "checked_references": {
+            "B": "75600ace1206c7330793473ca80edf0382432fb90e7fa5e4f286ec1839a4dd6f",
+            "B_g06": "6faf13ff6ef36877e54166eeeffa6e7c06370b8b818cd682eaf6ef88fe6e48c7",
+            "R_d16": "5225965a682bb9bd9a2a33e3caa7656e6dd2c364210ccdfe2ea29d3b47a1aa8d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 482.6001325259645,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "6faf13ff6ef36877e54166eeeffa6e7c06370b8b818cd682eaf6ef88fe6e48c7",
+            "B": "75600ace1206c7330793473ca80edf0382432fb90e7fa5e4f286ec1839a4dd6f",
+            "R_d16": "5225965a682bb9bd9a2a33e3caa7656e6dd2c364210ccdfe2ea29d3b47a1aa8d",
+            "R": "6ef3d20b43e2ab6df7e35df8fc808d6ec4bbd9bda372bf279cf8d9c1c2693df5",
+            "BR_s02_d18": "cc8c8c07631e04a9f48f14ce6c15e63a3af2d8e485d8a6bce37f2ba7c81a7d61",
+            "BR": "5dbde6168cc56882f06887e526e347ba92c64798ff28f45f36a7fc7a4878551c"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr00_open_p0_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.4471859380831,
+          "supported": true,
+          "checked_references": {
+            "B": "0277579c9766e972eaed7ff921af7c2473f8729f9adf255814b831c8b55220a4",
+            "B_g06": "680948d0c170b52531d04b2fa9c9175c082d01e34b3204d523b5128e1557bc89",
+            "R_d16": "740cc3dcd18e6356d771802fc1f72ff3963090e57448298154af2676a175f4a4"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.4471859380831,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "680948d0c170b52531d04b2fa9c9175c082d01e34b3204d523b5128e1557bc89",
+            "B": "0277579c9766e972eaed7ff921af7c2473f8729f9adf255814b831c8b55220a4",
+            "R_d16": "740cc3dcd18e6356d771802fc1f72ff3963090e57448298154af2676a175f4a4",
+            "R": "09dd9ef8c8343d7b583dbb43eeacd3532b308d03d3b57531567f4bccbab265b7",
+            "BR_s02_d18": "0f45e51440053c999779c7cc08235d7e9b0b5112e211e2d9a6f2e09c0c270625",
+            "BR": "fd2bb7c06f473089664be1f2c415ad8118a61f963a968238b5c615b0eaf2a37e"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr00_open_p1_post_action",
+        "group": "m17_tr00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.51871397387544,
+          "supported": true,
+          "checked_references": {
+            "B": "99f48c1c1f9a6fa4babdf62ec332ffc5b75fc85ab1351225d77e648c8cd6b75c",
+            "B_g06": "7211d75faf0014855757bdf916b6b03ee316f00d013f4c2843acd1b3b2b0cb76",
+            "R_d16": "c627e961958560e78b4d649ea0163c1a7a7a3c5be1123f195bb41d4ab74e52d9"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.51871397387544,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "7211d75faf0014855757bdf916b6b03ee316f00d013f4c2843acd1b3b2b0cb76",
+            "B": "99f48c1c1f9a6fa4babdf62ec332ffc5b75fc85ab1351225d77e648c8cd6b75c",
+            "R_d16": "c627e961958560e78b4d649ea0163c1a7a7a3c5be1123f195bb41d4ab74e52d9",
+            "R": "ff135379d87ff803422d0b35eb6c5a62988523270e0f92b3727d5406126f37cd",
+            "BR_s02_d18": "a4294ba7613f856418e7c640edc12753af2d477e8a6f98ed265b9195bc3e4748",
+            "BR": "846c169698709aad309b78bb7e5e5727dff05ee9dae3f0c1725e41213a03d60a"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_occupied_p0_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 228.62888250514362,
+          "supported": true,
+          "checked_references": {
+            "B": "e179d807e32dc77464e4c75fb68bdb0e0727f6bf702704652e5c13e013986490",
+            "B_g06": "50acbfca9d471622e44d7b6a1452087ffe4b9fab02d32d400b51e97603fa4444",
+            "R_d16": "b806ad82a11185537fea637481be41ceff2476badb2756250f239b2d2d809f9d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 228.62888250514362,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "50acbfca9d471622e44d7b6a1452087ffe4b9fab02d32d400b51e97603fa4444",
+            "B": "e179d807e32dc77464e4c75fb68bdb0e0727f6bf702704652e5c13e013986490",
+            "R_d16": "b806ad82a11185537fea637481be41ceff2476badb2756250f239b2d2d809f9d",
+            "R": "416418346d3dc068125aa1225787c9feeac3973e95d6cd3bcf68646204fd09dc",
+            "BR_s02_d18": "138890c5829734e8a5029cb0adebdd655478dbb7cb97c7aabcf1f5b1b9627884",
+            "BR": "e4dff41995293deeb7dd92c59e1a3977e3ae3307ec134a42e038c47fb9765fb2"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_occupied_p1_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 243.50832652300602,
+          "supported": true,
+          "checked_references": {
+            "B": "56e37622f18f62d53878458c37a4ce370245812fb8c314f6ebff19c4adefa361",
+            "B_g06": "2563c2bff26c9b1c49d58810fb4a91ea07171d9050438cd102ede42bf6b6bb05",
+            "R_d16": "f17b9c3fc5fe25be7ffb7d3c19f1e36babbc625d98f456eaf5ce457b7d3692c9"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 243.50832652300602,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "2563c2bff26c9b1c49d58810fb4a91ea07171d9050438cd102ede42bf6b6bb05",
+            "B": "56e37622f18f62d53878458c37a4ce370245812fb8c314f6ebff19c4adefa361",
+            "R_d16": "f17b9c3fc5fe25be7ffb7d3c19f1e36babbc625d98f456eaf5ce457b7d3692c9",
+            "R": "11179f55cce769431577c7ae48c27ac0910ae422d58827495e45feada1fa9cb8",
+            "BR_s02_d18": "0bf3421ed1e6d373a2849e6343eefd60ef81cbcb44780bc8bdb66b95ce0d623c",
+            "BR": "26405bfe1773ae54ae36f7557cccfcc830dd5edaa41c3a7f89693edc672b6b24"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_intermediate_p0_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 228.62888250514362,
+          "supported": true,
+          "checked_references": {
+            "B": "4f04db8641489a14d4328dd2f6c86fb99c5b326b261b92d59754491a66008de5",
+            "B_g06": "c092b4ee00893117b228ed55565415c25a2f6a85264b0c9f76dfb91e030e1247",
+            "R_d16": "79188ff853ec51d0f2de4f3056ccee6ad64b5bfbe50ee9fdd0c4769ad21c37b7"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 228.62888250514362,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "c092b4ee00893117b228ed55565415c25a2f6a85264b0c9f76dfb91e030e1247",
+            "B": "4f04db8641489a14d4328dd2f6c86fb99c5b326b261b92d59754491a66008de5",
+            "R_d16": "79188ff853ec51d0f2de4f3056ccee6ad64b5bfbe50ee9fdd0c4769ad21c37b7",
+            "R": "e8700d4e14b42ce7a5507bfaacdd0fcda734d60f20efa8108177c199369ab5a4",
+            "BR_s02_d18": "1d9f7d0d300f22f8d6d6c91d3d0ef8ff408ccbe7c60e7a336e7d5c15615f9923",
+            "BR": "049f3be36a89f8b391da05a087ee9456881864bbab028a910d38ea1306ae6a0f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_intermediate_p1_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 484.4519207343971,
+          "supported": true,
+          "checked_references": {
+            "B": "7cb7a5fbef23de640b627ac3a7980d40c5a469149f099dd48816a1e74f2c8ee3",
+            "B_g06": "9d8d12daee12a167918b26691216e20e0010f87e1c1835798325cf1bbffdf9e9",
+            "R_d16": "5f3bc4b1408e2c6b46081e3c899e5a61d3b144ef9397b92f3fb8d3f6ad4bfd22"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 484.4519207343971,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "9d8d12daee12a167918b26691216e20e0010f87e1c1835798325cf1bbffdf9e9",
+            "B": "7cb7a5fbef23de640b627ac3a7980d40c5a469149f099dd48816a1e74f2c8ee3",
+            "R_d16": "5f3bc4b1408e2c6b46081e3c899e5a61d3b144ef9397b92f3fb8d3f6ad4bfd22",
+            "R": "15e9988e6043464a4dcc113c7b3778aca46a57e8fab2dac22009a3d517c49ee1",
+            "BR_s02_d18": "8dfd3dc0837d4dbc3e1785f277b291f9ac9ab2f72fe9d8038aca73503b356d25",
+            "BR": "cec8194dca5c4687981223f8592f3d739b9a3b0255eff1ea042fba2814f6706a"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_open_p0_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.546729706789,
+          "supported": true,
+          "checked_references": {
+            "B": "cb639b144b8a9fe1fc8d985a0dfa1eebc8d4b7fc830d9bdf4274ea3ea961f808",
+            "B_g06": "aed2d344dc1ed81b51bec8b62d2c7bc002538fc2436a34bc6f9bd6f0603b3379",
+            "R_d16": "f6f4b5e7b0d1fd1fb1ced31c816b22994532d7eed5058cd4fb0bafab6c06ae1b"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.546729706789,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "aed2d344dc1ed81b51bec8b62d2c7bc002538fc2436a34bc6f9bd6f0603b3379",
+            "B": "cb639b144b8a9fe1fc8d985a0dfa1eebc8d4b7fc830d9bdf4274ea3ea961f808",
+            "R_d16": "f6f4b5e7b0d1fd1fb1ced31c816b22994532d7eed5058cd4fb0bafab6c06ae1b",
+            "R": "05129067932169890cf534d76fc942848c3d60b64289abcee0e3c44d8802c8bc",
+            "BR_s02_d18": "93b6a1049689aff3d914ea6d58d342bb31cdccf0aa4863469fad004b88a4a0e0",
+            "BR": "8befe863831d089c0943e8d179559a4f76c68611ec98954e0c78690fb5dc29e9"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr01_open_p1_post_action",
+        "group": "m17_tr01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.62250037023904,
+          "supported": true,
+          "checked_references": {
+            "B": "be1733b81dea874485c9b70dd112a04bc9d866a27bc8cfaf36ee17aeb8c574c2",
+            "B_g06": "4eabba91fa1c18c78fc85bf9a5cfe1d568160ccc0fc2d04adb55fe7a2963ce6b",
+            "R_d16": "52dfba96b61a2961c74aca1290f69065a3541db7b85d19c46d9d05f2f4a6ed1b"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.62250037023904,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "4eabba91fa1c18c78fc85bf9a5cfe1d568160ccc0fc2d04adb55fe7a2963ce6b",
+            "B": "be1733b81dea874485c9b70dd112a04bc9d866a27bc8cfaf36ee17aeb8c574c2",
+            "R_d16": "52dfba96b61a2961c74aca1290f69065a3541db7b85d19c46d9d05f2f4a6ed1b",
+            "R": "60a594a9e806b658df2256456038226a5ae028c0b30864227323513485386ac9",
+            "BR_s02_d18": "52168da3cca268013f72311533c893a1c5fcd9c8f0f52f8af0d448fac90e8153",
+            "BR": "2a0955d7ee566cfc32df4d99fa9ccfa0b8c52fab32c4ac6a0dda2eed47517ffc"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_occupied_p0_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 224.96217747214484,
+          "supported": true,
+          "checked_references": {
+            "B": "e835298d5ac73128bec1a0c4c906ad76f39b534751aa5c27c064da40050583cd",
+            "B_g06": "b4bcb3b85d81671052f075cc6282a38103cca1b0d3bf592acb7d7bda235f1dec",
+            "R_d16": "fcefea4e156b1a57a941a81a3d195c8fd5ebf7cbdb4c470ade64734d45387e14"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 224.96217747214484,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "b4bcb3b85d81671052f075cc6282a38103cca1b0d3bf592acb7d7bda235f1dec",
+            "B": "e835298d5ac73128bec1a0c4c906ad76f39b534751aa5c27c064da40050583cd",
+            "R_d16": "fcefea4e156b1a57a941a81a3d195c8fd5ebf7cbdb4c470ade64734d45387e14",
+            "R": "faf8ac02ca6dac92ab78c09ca5a060a39c10b4cc346eec5802f8f07d6e174823",
+            "BR_s02_d18": "8cf7cf15a8d4585caec4ca6f32cd088ae781f1a94e28c2941f2926d802ff4700",
+            "BR": "da715fbbfb3b31210454c395bc8f7cf265c1137caefa2fd44d95b80c77b51225"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_occupied_p1_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 239.55795150319324,
+          "supported": true,
+          "checked_references": {
+            "B": "f11ff32c856235d1e9b4068169def84b682036e13525c5c172f70cf757c782b7",
+            "B_g06": "8967ca81343fea4d70143e689aff322b783407be1b6f681c0c012ae07243787d",
+            "R_d16": "9806b76ee13bc0c3eb700d48e5055f39632ca1aa243cd75329345eec782d18cc"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 239.55795150319324,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "8967ca81343fea4d70143e689aff322b783407be1b6f681c0c012ae07243787d",
+            "B": "f11ff32c856235d1e9b4068169def84b682036e13525c5c172f70cf757c782b7",
+            "R_d16": "9806b76ee13bc0c3eb700d48e5055f39632ca1aa243cd75329345eec782d18cc",
+            "R": "7048e90afebb77707eb8c9879ae1de3214c6a2e7e8648165a1cdeae1a921c045",
+            "BR_s02_d18": "ded7a4b5be09b7f6370bd4f43660f9f7b23be5f12b28237649a359f1fe78ca66",
+            "BR": "4aa8b10cd78185cfb106f3414ef175e6fcbfe8447ad32312e10e05342b343ead"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_intermediate_p0_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 224.96217747214484,
+          "supported": true,
+          "checked_references": {
+            "B": "2149b66e461958dd899c4cfa1868e947ddcaa4572e9ca5c139c0f44f5d5b2659",
+            "B_g06": "62439996c39d5609e0d21e3e482e031c16abb42430bc1593e63eaa9b704a8a05",
+            "R_d16": "400d88184bbda955caaf962783d9d51635075348a7af80b91882d6e164abdfde"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 224.96217747214484,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "62439996c39d5609e0d21e3e482e031c16abb42430bc1593e63eaa9b704a8a05",
+            "B": "2149b66e461958dd899c4cfa1868e947ddcaa4572e9ca5c139c0f44f5d5b2659",
+            "R_d16": "400d88184bbda955caaf962783d9d51635075348a7af80b91882d6e164abdfde",
+            "R": "72d0737bce55ebeeb8317cb0caa6c203700ffe1d013690430daedf6aa75ce248",
+            "BR_s02_d18": "3d2bf100c5c31fb04a8818f9dbe641f51b72bbdeec9c4db960d6a51aaa6c8589",
+            "BR": "d9eaed83d96cf95e06362c762c5216816f7e05af87d1faac010e893f435db786"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_intermediate_p1_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 239.55795150319324,
+          "supported": true,
+          "checked_references": {
+            "B": "243205a9768d39f285f6f3b235b07607b3b6b90fb151ab595c1471e0b6d9bba5",
+            "B_g06": "79d90e806451298c237fc74b44fa609c59a8f98dbe14ef5fd048f754b348c060",
+            "R_d16": "3c8652ec134cbf2f7a71edfa0fdf78a7ca9e670b529f1f27ca44901a0d3b8bd4"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 239.55795150319324,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "79d90e806451298c237fc74b44fa609c59a8f98dbe14ef5fd048f754b348c060",
+            "B": "243205a9768d39f285f6f3b235b07607b3b6b90fb151ab595c1471e0b6d9bba5",
+            "R_d16": "3c8652ec134cbf2f7a71edfa0fdf78a7ca9e670b529f1f27ca44901a0d3b8bd4",
+            "R": "155c35f5e3752893c832ef7e03d05e571a4b8979c6d80b04400a9c537cc8a5f1",
+            "BR_s02_d18": "1416c02f23e13bd6a1b094d80416b2122076d401e5dd4f73b854b5b295d6e4cc",
+            "BR": "78900d6f1a05d253e0bde9b45b995e2dbd83d43e6dc9a66e5568c7946240a7ff"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_open_p0_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 493.1247062549228,
+          "supported": true,
+          "checked_references": {
+            "B": "ae5da11f5b5ba96887cba016848bee44dde903e4b5626cb692e3be96e4ee6493",
+            "B_g06": "30aaf79045d5f9224bd4d5ae506551ffff4ff45e9564d8bd89d2e35782ce9cf2",
+            "R_d16": "c854fa88af04ec5bd66a592647d57713d581cc4866e3dda114f8d5188c240b85"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 493.1247062549228,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "30aaf79045d5f9224bd4d5ae506551ffff4ff45e9564d8bd89d2e35782ce9cf2",
+            "B": "ae5da11f5b5ba96887cba016848bee44dde903e4b5626cb692e3be96e4ee6493",
+            "R_d16": "c854fa88af04ec5bd66a592647d57713d581cc4866e3dda114f8d5188c240b85",
+            "R": "8856f6cc04cdde4427cba10a144e50b1d0ccf6ba9aec37b50e83bea2cf9d4d22",
+            "BR_s02_d18": "1c88727ab8ba09b1e661a0347601de9d2e09e9efc372c6d511ebc1d963134703",
+            "BR": "e933f370b1c1c8bdac8c000c9e1e02b5dfa3a14ebbf0448b8fe23e9924104ff4"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr02_open_p1_post_action",
+        "group": "m17_tr02",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 493.1903744019653,
+          "supported": true,
+          "checked_references": {
+            "B": "6d7b9e50fd671aa0ccd0ba56bfb59cd158f1a5635b3c967bb1843d799c8e5e27",
+            "B_g06": "220ed2f80888e915cb6ac835444ab450927a492d9acb18ac92b170a002258057",
+            "R_d16": "69de3e95bb3bb71943f1f23ce2772a67076a838409528571f1bdbbbd9abb8df5"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 493.1903744019653,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "220ed2f80888e915cb6ac835444ab450927a492d9acb18ac92b170a002258057",
+            "B": "6d7b9e50fd671aa0ccd0ba56bfb59cd158f1a5635b3c967bb1843d799c8e5e27",
+            "R_d16": "69de3e95bb3bb71943f1f23ce2772a67076a838409528571f1bdbbbd9abb8df5",
+            "R": "0f63b1f84d124137c78732c9e64e0fb87bb0b021d9e8aa2c1449216d73dc0d24",
+            "BR_s02_d18": "57a7ece4d2cdd95a01b391f24d63195f851ef13ef082061770c21ba35e90e877",
+            "BR": "b8d03ae15e121a786ad96ec151b76c0f1af8f58eeec753b760fc598be2b9df4f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_occupied_p0_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.50091295965663,
+          "supported": true,
+          "checked_references": {
+            "B": "e0cc73ec8fc8bc7628986b5c8b8472fafb7c10de213004d17a33b1bf5c6a1081",
+            "B_g06": "259a5a753ffe150e1eb6fd3290d4d0dada25877c8fd6366263807b3732a610aa",
+            "R_d16": "a6fe50934f747ec65c0cda2739acf08d5fa4bed496d1e87bb9d44e3c3a542b8c"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.50091295965663,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "259a5a753ffe150e1eb6fd3290d4d0dada25877c8fd6366263807b3732a610aa",
+            "B": "e0cc73ec8fc8bc7628986b5c8b8472fafb7c10de213004d17a33b1bf5c6a1081",
+            "R_d16": "a6fe50934f747ec65c0cda2739acf08d5fa4bed496d1e87bb9d44e3c3a542b8c",
+            "R": "f9a3128f5b97a5c85cd36eb9067ec59af5547984ca293cb219ad64110de60efd",
+            "BR_s02_d18": "52ec63cfc70e49ab25bc65ef11ac2e146c6536ff545b6434a49e608175a2cd9c",
+            "BR": "aa9932cdf982583f069d198e6ba4e92a2773771186fc0b144fd0f434c1588943"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_occupied_p1_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 241.20873315758806,
+          "supported": true,
+          "checked_references": {
+            "B": "6792b1c3e5ca60919c3372943dc08da636d6f4cca32d284700d551ecfe38c744",
+            "B_g06": "b8c2e18015be53084e4bec317b94f6356b7106a490908188e2b4cf1e89800946",
+            "R_d16": "2fc7066749953bc76049ede1c0f4a963ec0f7fd53e3a592626132e7019fb467a"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 241.20873315758806,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "b8c2e18015be53084e4bec317b94f6356b7106a490908188e2b4cf1e89800946",
+            "B": "6792b1c3e5ca60919c3372943dc08da636d6f4cca32d284700d551ecfe38c744",
+            "R_d16": "2fc7066749953bc76049ede1c0f4a963ec0f7fd53e3a592626132e7019fb467a",
+            "R": "e82356dd216cdc8842805b39209d1cb79de595c4cbdbe04feab313b756ab7b99",
+            "BR_s02_d18": "8a3d96f5b0c7c7185157c3962729ce12878ad219efd442c2600d16280c8f21c9",
+            "BR": "7168a14f7c9aebd40c46f72d7aa98297fb9f2ef04b77a85505f6c3fc30df3684"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_intermediate_p0_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.50091295965663,
+          "supported": true,
+          "checked_references": {
+            "B": "c67153206fd4a53bf9ac95da01388bab71f7e0cf0e46765b5839e75a6eed6bf7",
+            "B_g06": "615d9be90182280a6a707522ed4e85292d2496d4df110d84c8a969f1cba3b565",
+            "R_d16": "fbf6b7e6953bc5b9d03951436b99d2adb8bede4ddf6516dc81658ba540c02544"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.50091295965663,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "615d9be90182280a6a707522ed4e85292d2496d4df110d84c8a969f1cba3b565",
+            "B": "c67153206fd4a53bf9ac95da01388bab71f7e0cf0e46765b5839e75a6eed6bf7",
+            "R_d16": "fbf6b7e6953bc5b9d03951436b99d2adb8bede4ddf6516dc81658ba540c02544",
+            "R": "e641fef030f341fb8f273a53d8b3d6a393d6e32c9faf9b0593e98940f8a2ca43",
+            "BR_s02_d18": "ff2ab43ef28bae0a5cd66c6c715a8686e6b0ea8aa8ce361dbe63c9947c1b5a3c",
+            "BR": "5f54141e48a35723dc10525223f7c00d78da306a817eca7ff6c13be572f942dd"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_intermediate_p1_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 485.80044338104994,
+          "supported": true,
+          "checked_references": {
+            "B": "7dbe560669b9a4abbd5ddea2aeedbd55c611c9a26641b83a3a23027419b1a9ec",
+            "B_g06": "33f4b0078bfdfe0a073f426b607992eb793f8fd91cfdb2b67561a93fbaa3635e",
+            "R_d16": "4b1d974f98e5d9ec63688137d224e0e67181af25345f42d1260cbcd7478235b6"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 485.80044338104994,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "33f4b0078bfdfe0a073f426b607992eb793f8fd91cfdb2b67561a93fbaa3635e",
+            "B": "7dbe560669b9a4abbd5ddea2aeedbd55c611c9a26641b83a3a23027419b1a9ec",
+            "R_d16": "4b1d974f98e5d9ec63688137d224e0e67181af25345f42d1260cbcd7478235b6",
+            "R": "6e77874b35e37a213fdd1287e5732df91c9ae6028f944ab16db8227bdd7e75f3",
+            "BR_s02_d18": "adfb1288c2b721652743b64b7c9e2197d54d48eeb08b278bd72658e53a74acd8",
+            "BR": "2e27822185aa04e479aff47c88530fe3b7856c36efca6ec943e6c9b68e9aff39"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_open_p0_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 495.3977740011933,
+          "supported": true,
+          "checked_references": {
+            "B": "c99b838ee9256f1290b7f88170a092ad609873e44dd495dc75bcd1fbe6c58c2e",
+            "B_g06": "8823d10be2c8d78a1b82f004b5a3f47eb781d700a2d77869d3dde4a23ebba868",
+            "R_d16": "a3ebd034067507ff17810d9192a1b68b3531d267992c50b334de985ecbb9bf92"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 495.3977740011933,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "8823d10be2c8d78a1b82f004b5a3f47eb781d700a2d77869d3dde4a23ebba868",
+            "B": "c99b838ee9256f1290b7f88170a092ad609873e44dd495dc75bcd1fbe6c58c2e",
+            "R_d16": "a3ebd034067507ff17810d9192a1b68b3531d267992c50b334de985ecbb9bf92",
+            "R": "eb813f00f3ceb1fe272026c499e0fbbe466e51f41f27e1d385ef62461e631b28",
+            "BR_s02_d18": "03a2c3df599c29c6bbfd5d49d4b78608b4e7679d5dec1c0f1c941df6eca00010",
+            "BR": "085b5bbcf6d7a778f9b9da507bdcaf55231986a6ec8837852b8e4b2741f65675"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr03_open_p1_post_action",
+        "group": "m17_tr03",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 495.5017774510179,
+          "supported": true,
+          "checked_references": {
+            "B": "1e02f7cb0b50ac2f8dfaf5dd3c453953d608f6cd2b106768d992fc3eff2f2bd9",
+            "B_g06": "c1cb5cc6e598ccd6f328d21f46a971c8ee9844fd79976491dba1b3fccfb0d0cf",
+            "R_d16": "d9797d62736eca94dfcb182ff0995a67dd57d030dc1d2149068d1f01ad2fb46f"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 495.5017774510179,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "c1cb5cc6e598ccd6f328d21f46a971c8ee9844fd79976491dba1b3fccfb0d0cf",
+            "B": "1e02f7cb0b50ac2f8dfaf5dd3c453953d608f6cd2b106768d992fc3eff2f2bd9",
+            "R_d16": "d9797d62736eca94dfcb182ff0995a67dd57d030dc1d2149068d1f01ad2fb46f",
+            "R": "4b7842ad03e6e6f30bf51f43cfc502aa745c1a0553b31b011453fcb8d6ed8b53",
+            "BR_s02_d18": "917e6cf3597104a833c83b38014c9d5f2e339ebc08b127bdd04e425b40e35c02",
+            "BR": "d9cf4a3ff63c02f7290b12ebd07abb2f1c89310ac7525b0276c3342e45fcf206"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_occupied_p0_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 229.65351868411318,
+          "supported": true,
+          "checked_references": {
+            "B": "8d3b12edd1eca745a438f9c0e8b18f26310d728fe6cf6b5f20f6cda5768c9e6d",
+            "B_g06": "174e23841a8a34dd7ec7a31ce3ac94e2c32981d91199aae36185041c2cb70e77",
+            "R_d16": "4d649879b344f7ca291d2fa623b95772630492249a92ea6bcd59d8d95e738364"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 229.65351868411318,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "174e23841a8a34dd7ec7a31ce3ac94e2c32981d91199aae36185041c2cb70e77",
+            "B": "8d3b12edd1eca745a438f9c0e8b18f26310d728fe6cf6b5f20f6cda5768c9e6d",
+            "R_d16": "4d649879b344f7ca291d2fa623b95772630492249a92ea6bcd59d8d95e738364",
+            "R": "523e6860f81e05a4f1e441b42f1ee2ef40436bbd71fb4eccb7658509c61dfa6e",
+            "BR_s02_d18": "cfbceba32775de209073c67318122dde7073d9efe20f786ffdfdd39e170dba87",
+            "BR": "6fc7cc40e2b21b4801cc298b8da34bc880a193d588fd9d31cec16ac40a4c6bda"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_occupied_p1_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 244.65707034765865,
+          "supported": true,
+          "checked_references": {
+            "B": "396e03cdbc6f5804b359b81b94aecd17dc2068550c0214bff5e74eb3b4421731",
+            "B_g06": "f82a1661855501a50f4da35d04fb125171b48aaf50e7791e819828d5ce600b68",
+            "R_d16": "4bd1fc89323c4773b9d123e936433c4139c7dab18034f1e4d87fd35fa36de65d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 244.65707034765865,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "f82a1661855501a50f4da35d04fb125171b48aaf50e7791e819828d5ce600b68",
+            "B": "396e03cdbc6f5804b359b81b94aecd17dc2068550c0214bff5e74eb3b4421731",
+            "R_d16": "4bd1fc89323c4773b9d123e936433c4139c7dab18034f1e4d87fd35fa36de65d",
+            "R": "5f97e46cd73291d9fcda2adbe1c9a1c2c56233003e63568a71d8f9d43851e91a",
+            "BR_s02_d18": "3d795460bf49a219ab48d85a4cb2aff51c604f449109081c219994617de1cdb6",
+            "BR": "1932882ef3f32483e2aae3f34b8087d4e0dcd8aff3de16351a607f45216c4276"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_intermediate_p0_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 229.65351868411318,
+          "supported": true,
+          "checked_references": {
+            "B": "2d08462d144a94b555f05755434c6b60279b96634e8770bf911ced87720618d8",
+            "B_g06": "87809c5c30ed8c25b2fab0adb484c73e39510077d49b5a1f0c4c7fe12f8b2c24",
+            "R_d16": "3f907ca5f0ad7d1cf57b836ae3628e79c387e2e33b31025c5aec0a57503cffad"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 229.65351868411318,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "87809c5c30ed8c25b2fab0adb484c73e39510077d49b5a1f0c4c7fe12f8b2c24",
+            "B": "2d08462d144a94b555f05755434c6b60279b96634e8770bf911ced87720618d8",
+            "R_d16": "3f907ca5f0ad7d1cf57b836ae3628e79c387e2e33b31025c5aec0a57503cffad",
+            "R": "948657eb8f2e130a7e5ed08314f9acd612ce5ec98c3f095bf1a468ca377a1b3f",
+            "BR_s02_d18": "c4f4ee2fd6676bc12810a58f47af50306de7fd6ad83ef1fb64e23a8791a417b2",
+            "BR": "8d611684b836f83821231becc82407ff507c02ae7ba901991cd371350bd3a147"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_intermediate_p1_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 481.6500756675845,
+          "supported": true,
+          "checked_references": {
+            "B": "6eea51a568044d4e6a77e17237c726256a0093481b15dc5df246d8b6cd92fafc",
+            "B_g06": "45cec9a4b87fdf999a6c30a645993bf0a5812c500808557950e7d112713b45df",
+            "R_d16": "80163bd0e68bea308fde3a9f1c0e147736b76d03e14c0b326dfe6f2ac0b13d2d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 481.6500756675845,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "45cec9a4b87fdf999a6c30a645993bf0a5812c500808557950e7d112713b45df",
+            "B": "6eea51a568044d4e6a77e17237c726256a0093481b15dc5df246d8b6cd92fafc",
+            "R_d16": "80163bd0e68bea308fde3a9f1c0e147736b76d03e14c0b326dfe6f2ac0b13d2d",
+            "R": "794df206677f3daaa8193d5a31634ce78708424bcb233e46a3e9525c893118d4",
+            "BR_s02_d18": "287f263e98a2c64f955110d4511cfa3bc03d39039486625a3505f149bc7a93b1",
+            "BR": "2eb94f38995999cbe285b46444f7c03c094416801d1d54879c9e230af5b5c2a8"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_open_p0_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.2482605897193,
+          "supported": true,
+          "checked_references": {
+            "B": "6ce1efa6478861d9fae6ff47864099783de3fd9a6df4a92fb3b4c88c5ce9d401",
+            "B_g06": "9c59e5ee4427b2e0ebcae42aed8b3c7afd193b01657e7f958f7c203834b1ab91",
+            "R_d16": "d8fa90f142c3c173ebf7439447901344154888e285d998e0b19ea06613112330"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.2482605897193,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "9c59e5ee4427b2e0ebcae42aed8b3c7afd193b01657e7f958f7c203834b1ab91",
+            "B": "6ce1efa6478861d9fae6ff47864099783de3fd9a6df4a92fb3b4c88c5ce9d401",
+            "R_d16": "d8fa90f142c3c173ebf7439447901344154888e285d998e0b19ea06613112330",
+            "R": "c23d4e29e8449db89ff0be9e4b276ca43cf335917eefcd71c38ffc5d9983de01",
+            "BR_s02_d18": "92c4b28440750f68ab4c3bf8319b93c0514aa62cf87736495a389a0898ce2d2b",
+            "BR": "3cf0975ecf3eaf8ec945afc81d3e2d517af7d8d5b652c88d93330dccdb7f0c9f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr04_open_p1_post_action",
+        "group": "m17_tr04",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.34905957460956,
+          "supported": true,
+          "checked_references": {
+            "B": "799005230dd74cc1cbcb0ac59f235166ae154a934d3a89ffd8144ec2a4e64c75",
+            "B_g06": "a4fa99dedc954eb85f4c39ded3a84bb6ee703966bebf71b5d9714dc0bd2c6752",
+            "R_d16": "a642a0c198bf9859dff991ab527101f7a0bd0c03acdc14c537363c42520d3249"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.34905957460956,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "a4fa99dedc954eb85f4c39ded3a84bb6ee703966bebf71b5d9714dc0bd2c6752",
+            "B": "799005230dd74cc1cbcb0ac59f235166ae154a934d3a89ffd8144ec2a4e64c75",
+            "R_d16": "a642a0c198bf9859dff991ab527101f7a0bd0c03acdc14c537363c42520d3249",
+            "R": "b0c26f99d5eeb4d772ae2c08bd24552e41c7b053c40f7d102d02bee47ced90d5",
+            "BR_s02_d18": "f5e16c91e3601d457b4b7f50ba14f42f4cf249084891fa0bb768be93cedf0c31",
+            "BR": "1720a1d4b1d5478aa4dde6df9857669b8043e3b22f693273e151880547607754"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_occupied_p0_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 227.8223328357077,
+          "supported": true,
+          "checked_references": {
+            "B": "08139462fdbf0be513f9258ef2b56797549624cee3d70cc04f1223cae6215eee",
+            "B_g06": "d533750af7a8c372a364edde0d549548ff338534d135fbf9b828e42a38753e4e",
+            "R_d16": "4c0e3c3573fdbe34d7d4b6b73e69a410ed456a8cf60396dfe5454c82db41d43f"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 227.8223328357077,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "d533750af7a8c372a364edde0d549548ff338534d135fbf9b828e42a38753e4e",
+            "B": "08139462fdbf0be513f9258ef2b56797549624cee3d70cc04f1223cae6215eee",
+            "R_d16": "4c0e3c3573fdbe34d7d4b6b73e69a410ed456a8cf60396dfe5454c82db41d43f",
+            "R": "2e6d961cb4ede7183917e6a347c712b2f9ebc9ed4169781daeaf222a912bd9fb",
+            "BR_s02_d18": "a9e7d27943c6164719ddf4709a8b1020ceb054c24162adaccc9ed1af42a0577b",
+            "BR": "fb21f8f7b42e0df5e03485ce85213fa94271545db7fe3f0d71419f376759058a"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_occupied_p1_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 242.65117081312184,
+          "supported": true,
+          "checked_references": {
+            "B": "c75d314db3dc4d10f1f16f1967ddf6c71099ee08d75f103bb48acb54e50ebee1",
+            "B_g06": "0cdcc517eabfe80b8e14770b3a74952d1776dbaa8b5b35aefc358d5ba3d18bd7",
+            "R_d16": "2b635c2c74f44b53deebdbd1864def8ce92b73ab961efd5745a1261643b7db47"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 242.65117081312184,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "0cdcc517eabfe80b8e14770b3a74952d1776dbaa8b5b35aefc358d5ba3d18bd7",
+            "B": "c75d314db3dc4d10f1f16f1967ddf6c71099ee08d75f103bb48acb54e50ebee1",
+            "R_d16": "2b635c2c74f44b53deebdbd1864def8ce92b73ab961efd5745a1261643b7db47",
+            "R": "42ffe6ea1570dd34f5afb6c3c224e0a3eff02d21ba84fcdeb21520e3bdb699a6",
+            "BR_s02_d18": "a28b18f9c0eca1825d51f9f6685023f8437624fc5add7209738da5daf241971c",
+            "BR": "f5bf2f7bb1c43ccc5d2d4dd3345f552d9bd57c27ecb5c61ee9b2e72c6c6a4284"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_intermediate_p0_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 227.8223328357077,
+          "supported": true,
+          "checked_references": {
+            "B": "2a0edbe3635028b48d6c5bbd805021ac5c97360eae40e33da341261d4d844dc7",
+            "B_g06": "ddfbb88a5ca20aa416b38eb5065a5a6fa86f52877aaec1ddd12f4e41eda586ad",
+            "R_d16": "daa9cd9d4d0d133f56997a99df0fd38efa30caf8ff81128da720141cbd0e5354"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 227.8223328357077,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "ddfbb88a5ca20aa416b38eb5065a5a6fa86f52877aaec1ddd12f4e41eda586ad",
+            "B": "2a0edbe3635028b48d6c5bbd805021ac5c97360eae40e33da341261d4d844dc7",
+            "R_d16": "daa9cd9d4d0d133f56997a99df0fd38efa30caf8ff81128da720141cbd0e5354",
+            "R": "a66d874e827660465ef4bcb09ee45ffc01619e275df4ff447ab28d6fb49d7c2b",
+            "BR_s02_d18": "4280a42ae5e8304f865c5f97f4a9d3b72a929dacb0115aae74f17b3d6fbb6d67",
+            "BR": "7ed1c5aaa0bd25b0625491686f0411430b978a9ef4499f3b82e21281da394431"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_intermediate_p1_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 484.8311868810747,
+          "supported": true,
+          "checked_references": {
+            "B": "ce27b98f7e5fbe7cb1488be25b00c5b33b767545fc451ce35d108896b145e06b",
+            "B_g06": "227c0cf5b9b81972d18a810340aab7a6928aafbecfa9f16781bfca36254043d9",
+            "R_d16": "b6d41c871f0d3e6877a0a953e6e05258f0cfd99dccdeeb8643c0ee1c03aaee6a"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 484.8311868810747,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "227c0cf5b9b81972d18a810340aab7a6928aafbecfa9f16781bfca36254043d9",
+            "B": "ce27b98f7e5fbe7cb1488be25b00c5b33b767545fc451ce35d108896b145e06b",
+            "R_d16": "b6d41c871f0d3e6877a0a953e6e05258f0cfd99dccdeeb8643c0ee1c03aaee6a",
+            "R": "1583969d103e123cc4b9b01cdf2f2b1ddccc7bc34a7708893201242707098ef4",
+            "BR_s02_d18": "18c2d172057c48883d4b2d6a09aa8dd9d92e06a2d02a42215df5b1df0165a9b2",
+            "BR": "9281a5cd35e929c6b5af14b5bdf065518b0d43df35fd4cdcec631cd688018d1a"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_open_p0_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.7119448143376,
+          "supported": true,
+          "checked_references": {
+            "B": "0a31c683e77daa6e0496eb9d0eda0d989d1820c2c4b3cd171f6530f476f6eba9",
+            "B_g06": "29843ce2f878161e29e2735103aea15e3e940301cea522a0563d9697433dd344",
+            "R_d16": "768bba8e09293008e22bce950b74fdc29423e9fbe6d442e4f4b18300fafc5463"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.7119448143376,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "29843ce2f878161e29e2735103aea15e3e940301cea522a0563d9697433dd344",
+            "B": "0a31c683e77daa6e0496eb9d0eda0d989d1820c2c4b3cd171f6530f476f6eba9",
+            "R_d16": "768bba8e09293008e22bce950b74fdc29423e9fbe6d442e4f4b18300fafc5463",
+            "R": "108702e2af291396697fb9d159c91cccfce197457d3f85969fbefa00fc0bd143",
+            "BR_s02_d18": "db70a145df6e7934d5a3ecaa58df4ea6459ff8091041f5d7c62a89c3d0a9545d",
+            "BR": "374ba4db4e104b3fce3938ef14955deaa88e56fb4265761d996c1d3c91bb21bd"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_tr05_open_p1_post_action",
+        "group": "m17_tr05",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.83884008033056,
+          "supported": true,
+          "checked_references": {
+            "B": "9d788a0ff61dce4e4a28dd27dbaf14d2ece0c63fafba070486db05ff6bd630b1",
+            "B_g06": "aea9d3bae87301c24ae8098b133dcfb224a8f31330d3f8b4d3812b67e25c2647",
+            "R_d16": "944778f7379473cce575eaa87cbc5eb46936ea9189afdf773f02153afdc4e31e"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.83884008033056,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "aea9d3bae87301c24ae8098b133dcfb224a8f31330d3f8b4d3812b67e25c2647",
+            "B": "9d788a0ff61dce4e4a28dd27dbaf14d2ece0c63fafba070486db05ff6bd630b1",
+            "R_d16": "944778f7379473cce575eaa87cbc5eb46936ea9189afdf773f02153afdc4e31e",
+            "R": "6264e3316f8a68faea0f7050b3c01a5b52d589fbe76b0a9c0fbccbc0595ae95f",
+            "BR_s02_d18": "2535f06213bfefd64c4d56ed3057e07a9eb80662132c67245da65cb1b81b6f67",
+            "BR": "46763c2c795932abd01c594347293db273116d190d2b7fd10b14fd49308f640d"
+          }
+        },
+        "regret_m": 0.0
+      }
+    ],
+    "clipped_targets": 134,
+    "interpretation": "Contrast adequacy is descriptive. No cases are replaced, no safety limits relaxed, and no fitting rule is selected from these results."
+  },
+  "validation": {
+    "assigned_references": 144,
+    "qualified_references": 143,
+    "profiles": 24,
+    "types": {
+      "mixed": 17,
+      "unresolved": 1,
+      "all_supported": 6
+    },
+    "temporal": {
+      "gains": 12,
+      "losses": 2,
+      "unchanged": 57,
+      "unknown": 1,
+      "groups_with_changes": [
+        "m17_va00",
+        "m17_va01"
+      ]
+    },
+    "post_action_sign_patterns_by_corridor": {
+      "occupied": [
+        [
+          "+",
+          "+",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "intermediate": [
+        [
+          "+",
+          "+",
+          "+",
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "+",
+          "+",
+          "+",
+          "?",
+          "-",
+          "-"
+        ],
+        [
+          "+",
+          "+",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "open": [
+        [
+          "+",
+          "+",
+          "+",
+          "+",
+          "+",
+          "+"
+        ]
+      ]
+    },
+    "terminal_ablation_changed_values": 0,
+    "terminal_ablation_changed_signs": 0,
+    "fixed_pilot_shortlist": [
+      {
+        "id": "m17_va00_occupied_p0_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 229.0169596725076,
+          "supported": true,
+          "checked_references": {
+            "B": "df7c3699523c3badea8d920d123bdb4de8b7605afed1f7f5a6ae4b54892cfd53",
+            "B_g06": "05be1325bef670024a2002b993ff636ce0ef01d507b8b2efdcef69877ecd1885",
+            "R_d16": "b6087d3d9d9251b8ddc488cb2045c317de10638f381ca2141601bc60ffc965aa"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 229.0169596725076,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "05be1325bef670024a2002b993ff636ce0ef01d507b8b2efdcef69877ecd1885",
+            "B": "df7c3699523c3badea8d920d123bdb4de8b7605afed1f7f5a6ae4b54892cfd53",
+            "R_d16": "b6087d3d9d9251b8ddc488cb2045c317de10638f381ca2141601bc60ffc965aa",
+            "R": "41efd6195485787ddc0a0dd25d924b92bdc33d762f31e6045bdc2821b01d0e14",
+            "BR_s02_d18": "6af2d5f022803b381dd2daf5bcac72bedb84f163cda04a21f02642980d10ebd9",
+            "BR": "7a0181914463b6b2cce785312e7ef0a9ca09730b9b6e167c38b6bb7cbbb1f0f4"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va00_occupied_p1_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 243.91096054926084,
+          "supported": true,
+          "checked_references": {
+            "B": "bb4798484327b6e2d9440fd36aa04f6c9449ea2304f32877deb1beed4cf651f9",
+            "B_g06": "901674fd534215bfa6106220f188ff2888729c403a9c54d35431caf5d07d6f3c",
+            "R_d16": "7b43aad505b39b06ad19336ea9839d0baf3a8f52d4ab908d0ec2daa7bd95f4dc"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 243.91096054926084,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "901674fd534215bfa6106220f188ff2888729c403a9c54d35431caf5d07d6f3c",
+            "B": "bb4798484327b6e2d9440fd36aa04f6c9449ea2304f32877deb1beed4cf651f9",
+            "R_d16": "7b43aad505b39b06ad19336ea9839d0baf3a8f52d4ab908d0ec2daa7bd95f4dc",
+            "R": "5687093765e2f23d6438d5de063dd40e1e13dfbad24633652448aefcb83ec45c",
+            "BR_s02_d18": "b5b38dbce7292afe0b41347e086f30d717dca903c320af7be10e64cd10ce05c2",
+            "BR": "442f54b4ea49c1ec61be90cc4625062ef8a61f8fb2439f16b528a4d91732d5fa"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va00_intermediate_p0_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 229.0169596725076,
+          "supported": true,
+          "checked_references": {
+            "B": "4670c88719d1fd815798b8461f45c0fec95fe85888804697f0ee326c4469fe89",
+            "B_g06": "a742f4afda79bf9fb17a20d1ebeb514019f626399f276e7127b7a6946711a6f2",
+            "R_d16": "afb56c6b102c30ed24a3676fc7a73548c5983d6df8bd6a907336e072231e1abb"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 229.0169596725076,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "a742f4afda79bf9fb17a20d1ebeb514019f626399f276e7127b7a6946711a6f2",
+            "B": "4670c88719d1fd815798b8461f45c0fec95fe85888804697f0ee326c4469fe89",
+            "R_d16": "afb56c6b102c30ed24a3676fc7a73548c5983d6df8bd6a907336e072231e1abb",
+            "R": "6f05d3cd2efa88100eb46197fd4c4f06595b9a4c91a4e127e186b82376dd91a8",
+            "BR_s02_d18": "20a1f422ab2f9f2652b7e2b010f1a58430adcc753798dc31defd4b6f4cb9b674",
+            "BR": "61749e41a8cb65c84602bd542a2365fd0f7a10a55b26743098c9fcc55be91b81"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va00_intermediate_p1_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 484.4383080816006,
+          "supported": true,
+          "checked_references": {
+            "B": "83ef6d48c11ba7d3a6cb9367317a8dbf67c86e94cb74d890c98dad64ef63d5f0",
+            "B_g06": "b86c854743079b0f6a09bb7170c06eaeb3f97f39c3ea50adac07a3ebe08dc34f",
+            "R_d16": "fb7106d96eea176554127f0d9e860976936373c1027b7dac80ff9b47be29e188"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 484.4383080816006,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "b86c854743079b0f6a09bb7170c06eaeb3f97f39c3ea50adac07a3ebe08dc34f",
+            "B": "83ef6d48c11ba7d3a6cb9367317a8dbf67c86e94cb74d890c98dad64ef63d5f0",
+            "R_d16": "fb7106d96eea176554127f0d9e860976936373c1027b7dac80ff9b47be29e188",
+            "R": "e7db8ebddaead37c4f99e7d184b5b9be8b4b6664cd72a83a719f8caa19dda248",
+            "BR_s02_d18": "7c75fd217eab74d8ac7e60eeebf6432ac75db9e642a927f5a544c696c4ca8862",
+            "BR": "0e9ce76048826b3725eddf70e648d8c69d501591117756d9cf0b6f18243ac309"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va00_open_p0_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.5401523494599,
+          "supported": true,
+          "checked_references": {
+            "B": "4c8ca7b4111e1366940aa919da99d00f3df981a2f104a46a7a62f73fd3212b22",
+            "B_g06": "6fa0a3f64df1b5a9b24764a1454c977ae4306dbbed0ac9c44304a37f859e93ad",
+            "R_d16": "97d563d93bd3fa996310b2668b226cd0df2d10d3b00f4035a9da39875373dd4c"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.5401523494599,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "6fa0a3f64df1b5a9b24764a1454c977ae4306dbbed0ac9c44304a37f859e93ad",
+            "B": "4c8ca7b4111e1366940aa919da99d00f3df981a2f104a46a7a62f73fd3212b22",
+            "R_d16": "97d563d93bd3fa996310b2668b226cd0df2d10d3b00f4035a9da39875373dd4c",
+            "R": "733602ee04186ba446ade44f95c4b53e431b74d6311803b8758d1187971e6af1",
+            "BR_s02_d18": "b977c8191554363fc3d38da33353bca3867e0c35d25d13c7042bab76f70453b8",
+            "BR": "7e1444c9a18d4bb74009fb4c6f2ec07214361c03d7c3ef156ff9c80d9c311bc8"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va00_open_p1_post_action",
+        "group": "m17_va00",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 494.6466435962197,
+          "supported": true,
+          "checked_references": {
+            "B": "9a38c58be9d3795f7c44b27850cea16b4afb7d3350b6a04e1e07a3cfbb35c6dd",
+            "B_g06": "9a27505ba13bdfcd5a6d56a1a87f3a0eac5f5b82f8009491e0ef1b658410c48a",
+            "R_d16": "d5850160420a0e0216848f985f3690863ad1be844751fb0874626f49cd91a995"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 494.6466435962197,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "9a27505ba13bdfcd5a6d56a1a87f3a0eac5f5b82f8009491e0ef1b658410c48a",
+            "B": "9a38c58be9d3795f7c44b27850cea16b4afb7d3350b6a04e1e07a3cfbb35c6dd",
+            "R_d16": "d5850160420a0e0216848f985f3690863ad1be844751fb0874626f49cd91a995",
+            "R": "cd239bb8c89cde1356fe1b4263e90c222a97290b678d879d382a54f1ff74c31b",
+            "BR_s02_d18": "45313b4a9d21380606fbae44ff38b88db536c3167aedabbdd047e8d7a32bb0db",
+            "BR": "3966c4504d93e9309043abdfe45d729fbfc39cb3fed564ee289af06c70e26435"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_occupied_p0_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.64160676882415,
+          "supported": true,
+          "checked_references": {
+            "B": "ed9ffee9115644a07722748acda7e69d022af64d0603e5582ff2dc4068f9504e",
+            "B_g06": "dbf99281ede22f8c3617ed090e0617942b757eab51b4543c0a0eed1545845573",
+            "R_d16": "678f201ed7ea9d09c5db902ccea284964699d36f9db1823ecd42e33a53f53b7d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.64160676882415,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "dbf99281ede22f8c3617ed090e0617942b757eab51b4543c0a0eed1545845573",
+            "B": "ed9ffee9115644a07722748acda7e69d022af64d0603e5582ff2dc4068f9504e",
+            "R_d16": "678f201ed7ea9d09c5db902ccea284964699d36f9db1823ecd42e33a53f53b7d",
+            "R": "cce2a5c63ab5f6351113ee6d5a732b5cfa409d67c5e4774f2e53024737046c67",
+            "BR_s02_d18": "97d48f0c329efd133292f90f0e796711355076b1068ffa686d85b34523e902f0",
+            "BR": "8970fcb07151ef95d699f8f13caa668b144d48ee439a9e3bdbcb7532e51e794f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_occupied_p1_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 241.36986612446327,
+          "supported": true,
+          "checked_references": {
+            "B": "3db11849af110e2f3aa9a7051617c60876ef8007b141b0052075d1e2d5617db0",
+            "B_g06": "8f88bfad3ca0176483e77358305fa7288bdb0a63d9889444ac20b951234ffccf",
+            "R_d16": "74d7badcd04a144d379166cb9654db2fd5ce8522b3464557bf44020a8f6c8e9b"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 241.36986612446327,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "8f88bfad3ca0176483e77358305fa7288bdb0a63d9889444ac20b951234ffccf",
+            "B": "3db11849af110e2f3aa9a7051617c60876ef8007b141b0052075d1e2d5617db0",
+            "R_d16": "74d7badcd04a144d379166cb9654db2fd5ce8522b3464557bf44020a8f6c8e9b",
+            "R": "2a714a2e1ce911bf09926a30b32ae9a0ffeb3712c70af4f10eb26581e043aab7",
+            "BR_s02_d18": "eeb307a8cde96ae2506b7e3a6baf9b9a7f1532131bce48cbd01290ab69616f31",
+            "BR": "0cdfb975e241e8d062dd504980830ceaca3254bfeb5aaf89ed99d1cb0108703a"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_intermediate_p0_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "B_g06",
+          "progress_m": 226.64160676882415,
+          "supported": true,
+          "checked_references": {
+            "B": "9ce70be5417e7a46c57d3f4025dfe5dd21b4e24ec159a8233f967ef636e503a2",
+            "B_g06": "99602494bb138425354fd1b1fe6d11835dec69e7827a10d3cb01001cb3e4f72a",
+            "R_d16": "d34e71a038372b49eb58caf5492db6ac1535a1e7259c036696f9a619d3b947b0"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "B_g06",
+          "progress_m": 226.64160676882415,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "99602494bb138425354fd1b1fe6d11835dec69e7827a10d3cb01001cb3e4f72a",
+            "B": "9ce70be5417e7a46c57d3f4025dfe5dd21b4e24ec159a8233f967ef636e503a2",
+            "R_d16": "d34e71a038372b49eb58caf5492db6ac1535a1e7259c036696f9a619d3b947b0",
+            "R": "2b21d0373e93954e9fe7915dc6da45918484eeebd161c7d32232043bfe1e04c1",
+            "BR_s02_d18": "666780646e82384e24e6dfe289a25181d86bbe40ec539565727418e37b1a2c1f",
+            "BR": "4ed4ab6fd436525de0ea3f1b259a8b8a4c49e5b705dee94dbe7e4f7f21f9380f"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_intermediate_p1_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 482.2574316282798,
+          "supported": true,
+          "checked_references": {
+            "B": "a4165eef09b8af06c931ec5381d4cc5c89efe5fdb1bf73094403c821bdd3c7e9",
+            "B_g06": "6968b0e2b33b32e2bec84ebdf82d61eb8d75a548cec2eb788f5c9674cd167e33",
+            "R_d16": "6f5fea319f38f4a7bcd7eba52ad329f6ef98c16748775823726157b6a4b2fdef"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 482.2574316282798,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "6968b0e2b33b32e2bec84ebdf82d61eb8d75a548cec2eb788f5c9674cd167e33",
+            "B": "a4165eef09b8af06c931ec5381d4cc5c89efe5fdb1bf73094403c821bdd3c7e9",
+            "R_d16": "6f5fea319f38f4a7bcd7eba52ad329f6ef98c16748775823726157b6a4b2fdef",
+            "R": "c56d01b5ffce153ed4c17036f76dda8390e921c13ae44da4fb45be7a3f5a7e48",
+            "BR_s02_d18": "e1a05083ca1b61f29b54353579b9b33118d4e01f582ce5d0bb2a37dd453dcf8b",
+            "BR": "d35730c11cdace2b3b010d6d4c19461c0c43b7fd17c51699dd61da17d0e8f76d"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_open_p0_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.25720170885455,
+          "supported": true,
+          "checked_references": {
+            "B": "4e87cc608472e51d1b7c2a0906d3bceb6cffd8faf5d10fff703bf5828974b795",
+            "B_g06": "0406ad1681f2f5f0fdcf62fbb96bcd1b0e27f386c0d5ad40b7f18333ed2285f7",
+            "R_d16": "b637673b21395c33d45510bec9c63b870e3836154390d065b77b99e2a4dbaf5d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.25720170885455,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "0406ad1681f2f5f0fdcf62fbb96bcd1b0e27f386c0d5ad40b7f18333ed2285f7",
+            "B": "4e87cc608472e51d1b7c2a0906d3bceb6cffd8faf5d10fff703bf5828974b795",
+            "R_d16": "b637673b21395c33d45510bec9c63b870e3836154390d065b77b99e2a4dbaf5d",
+            "R": "193e1a154804d487ad557a9c32ca63cf479def3bd6f6fd61d217fc1d5c24af6f",
+            "BR_s02_d18": "4ad6b31f7222d9143f6c228daadf5512cd95e30836c5619108623319e9a60063",
+            "BR": "fdbe45cc894755c7b0e65f2838ec28f7a6c1af6a2e2e3d3bc35c9d3888fcb9a8"
+          }
+        },
+        "regret_m": 0.0
+      },
+      {
+        "id": "m17_va01_open_p1_post_action",
+        "group": "m17_va01",
+        "fixed": {
+          "candidates": [
+            "B",
+            "B_g06",
+            "R_d16"
+          ],
+          "checks": 3,
+          "selected": "R_d16",
+          "progress_m": 492.2848392938037,
+          "supported": true,
+          "checked_references": {
+            "B": "213136b7e665c0987cca7d888bde49a3356c7a55cc8dde787f7bfa6f63c99b42",
+            "B_g06": "c4bcd86544a2f9a3c9ff34187c945b00a8a91d43c794bbdf958e64778284a63c",
+            "R_d16": "c06769ecc021c15add98a8fad9ac329fd13d5c2ac35d874951d85e0cfcedf37d"
+          }
+        },
+        "exhaustive": {
+          "candidates": [
+            "B_g06",
+            "B",
+            "R_d16",
+            "R",
+            "BR_s02_d18",
+            "BR"
+          ],
+          "checks": 6,
+          "selected": "R_d16",
+          "progress_m": 492.2848392938037,
+          "supported": true,
+          "checked_references": {
+            "B_g06": "c4bcd86544a2f9a3c9ff34187c945b00a8a91d43c794bbdf958e64778284a63c",
+            "B": "213136b7e665c0987cca7d888bde49a3356c7a55cc8dde787f7bfa6f63c99b42",
+            "R_d16": "c06769ecc021c15add98a8fad9ac329fd13d5c2ac35d874951d85e0cfcedf37d",
+            "R": "fcd1c90e53e48f302b87e7d4a90f9515e4911f52330b25b92681c69c2c0f14f2",
+            "BR_s02_d18": "b40c66449d3bb1c2932e94561ee2ea76307b57f129d9de40cbab4a9e07be1b5c",
+            "BR": "723ad3aaa85d2b82b892762a89ced8492fc5002132d625752e01907099cafe14"
+          }
+        },
+        "regret_m": 0.0
+      }
+    ],
+    "clipped_targets": 44,
+    "interpretation": "Contrast adequacy is descriptive. No cases are replaced, no safety limits relaxed, and no fitting rule is selected from these results."
+  }
+}

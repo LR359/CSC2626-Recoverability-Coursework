@@ -1,0 +1,46 @@
+{
+  "pass_": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.8.0+cu128",
+  "fits": false,
+  "profiles": 4,
+  "arms": [
+    {
+      "arm": "direct_conditioned",
+      "loss": 0.8248871564865112,
+      "gradient_l1": 85.71221998333931,
+      "future_poisoning_exact": true,
+      "seconds": 0.31298041343688965
+    },
+    {
+      "arm": "trained_cv_clock",
+      "loss": 0.8223997354507446,
+      "gradient_l1": 87.47687730193138,
+      "future_poisoning_exact": true,
+      "seconds": 0.15816855430603027
+    },
+    {
+      "arm": "equal_label_causal",
+      "loss": 0.9898761510848999,
+      "gradient_l1": 119.40585182607174,
+      "future_poisoning_exact": true,
+      "seconds": 0.2097773551940918
+    },
+    {
+      "arm": "full_profile_causal",
+      "loss": 1.4644534587860107,
+      "gradient_l1": 134.44240413606167,
+      "future_poisoning_exact": true,
+      "seconds": 0.21965980529785156
+    },
+    {
+      "arm": "equal_label_no_terminal",
+      "loss": 0.9898761510848999,
+      "gradient_l1": 119.40585182607174,
+      "future_poisoning_exact": true,
+      "seconds": 0.17609786987304688
+    }
+  ],
+  "scope": "Historical pilot only, random initialization, no optimization or prediction-accuracy claim.",
+  "source_sha256": "7adfbe876179f9f20a1a7cb8522d8dbef65028f076db4130065c69e8cacbf256"
+}

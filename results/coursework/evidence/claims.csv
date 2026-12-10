@@ -1,0 +1,13 @@
+claim_id,values,packaged_source,locator
+archive_counts,21577 current; 20947 sequences; 938 histories; 9116 entries,fred_claims_manifest.csv,C001-C020; raw accounting and profiles
+scenario_contrasts,138/186; 65 to 32 of 160; 0/224,kent_claims_manifest.csv,C13-C15
+memory_family,140/184 vs 73/184,victor_claims_manifest.csv,matched RC14 family comparison
+surrogate_false_safe,104/703 and 113/1733,victor_claims_manifest.csv,predicted PASS / physical FAIL
+archive_prediction,MAE and paired intervals,course_mission22_full_v1_DIRECT_ARCHIVE_INTERPRETATION.md,replay/DIRECT_ARCHIVE_RESULTS_V1.json; replay/archive_test_predictions.npz; scripts/reproduce_statistics.py
+successor_prediction,0.8821; 0.3167; full difference +0.0411,course_successor_stage2_v2_INTERPRETATION.md,positive horizons; all-query difference separately
+motorway_prediction,0.11430; 0.11798; +0.01120,course_post_action_learning_v1_INTERPRETATION.md,forecasting primary table
+motorway_students,105/108 raw; 108/108 checked; progress,course_post_action_learning_v1_INTERPRETATION.md,fresh physical students
+pedestrian_prediction,0.20347; 0.21219; 0.20610,course_pedestrian_belief_v1_INTERPRETATION.md,prospective cue forecasts
+aggregation,94/108 to 76/108,course_successor_students_v1_INTERPRETATION.md,matched pre/post correction
+repair,106 TRAIN targets; frozen-history checked selections 20/36 to 24/36,course_student_repair_v1_INTERPRETATION.md,four changed assignments correspond to one distinct validation history; no fresh repaired-student driving
+target_vectors,628 TRAIN; 391 validation ties distinguished,course_structured_targets_v1_INTERPRETATION.md,target audit

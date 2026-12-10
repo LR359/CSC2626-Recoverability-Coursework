@@ -1,0 +1,25 @@
+{
+  "pass_all": true,
+  "review": {
+    "path": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/delivery/mission18_llm_review.zip",
+    "bytes": 305533007,
+    "sha256": "3dc0261d3aa4265c4cea892ab3bd53704a5d28f8599d82483a8ed7ff3b2132c7",
+    "files": 15023,
+    "clean_extraction_verified": true,
+    "offline_metric_replay": {
+      "pass_all": true,
+      "main_references": 1152,
+      "fits": 21,
+      "recomputed_metrics": 312,
+      "scope": "Stored public predictions and targets; no simulator replay or raw-trace relabeling"
+    }
+  },
+  "demo": {
+    "path": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/delivery/mission18_portable_demo.zip",
+    "bytes": 172999880,
+    "sha256": "5d68901280c672887accb2cb356cd858fa0713e22c82bd4d55ca44b364dcb03e",
+    "files": 26,
+    "clean_extraction_verified": true,
+    "offline_metric_replay": null
+  }
+}

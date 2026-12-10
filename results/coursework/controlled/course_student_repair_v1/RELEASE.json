@@ -1,0 +1,10 @@
+{
+  "release_url": "https://github.com/LR359/recoverability-project/releases/tag/course-student-repair-v1",
+  "asset_url": "https://github.com/LR359/recoverability-project/releases/download/course-student-repair-v1/coursework_student_repair_review_20261118T172006Z.zip",
+  "bytes": 11567148,
+  "github_digest": "sha256:f086c9ce355d180db52aae030a305e96eb16491d0f6d2611f135516078e185d2",
+  "local_sha256": "f086c9ce355d180db52aae030a305e96eb16491d0f6d2611f135516078e185d2",
+  "digest_matches": true,
+  "private_repository": true,
+  "branch": "coursework"
+}

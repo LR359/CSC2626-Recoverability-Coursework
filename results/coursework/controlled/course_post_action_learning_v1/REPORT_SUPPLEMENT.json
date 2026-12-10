@@ -1,0 +1,1046 @@
+{
+  "scope": "Descriptive summaries of the registered metrics; no changes to models, labels, assignments, thresholds or primary inference.",
+  "reference": {
+    "train/early": {
+      "assigned": 216,
+      "qualified": 216,
+      "unresolved": 0,
+      "qualified_status": {
+        "SUPPORTED": 105,
+        "REFUTED": 111
+      },
+      "all_assigned_contacts": 46,
+      "clipped": 46,
+      "limiting_components": {
+        "envelope": 215,
+        "clearance": 1
+      },
+      "component_violations": {
+        "envelope": 110,
+        "clearance": 47,
+        "road": 20,
+        "stability": 26,
+        "terminal_spacing": 3,
+        "terminal_stability": 3,
+        "contact": 46
+      },
+      "raw_margin_range": [
+        -26.149343827518276,
+        0.27244433582021016
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    },
+    "train/post_action": {
+      "assigned": 216,
+      "qualified": 216,
+      "unresolved": 0,
+      "qualified_status": {
+        "SUPPORTED": 126,
+        "REFUTED": 90
+      },
+      "all_assigned_contacts": 89,
+      "clipped": 88,
+      "limiting_components": {
+        "envelope": 214,
+        "contact": 1,
+        "clearance": 1
+      },
+      "component_violations": {
+        "envelope": 89,
+        "clearance": 90,
+        "road": 42,
+        "stability": 48,
+        "terminal_spacing": 2,
+        "terminal_stability": 3,
+        "contact": 89
+      },
+      "raw_margin_range": [
+        -55.29090192254221,
+        0.06870004594197314
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    },
+    "validation/early": {
+      "assigned": 72,
+      "qualified": 72,
+      "unresolved": 0,
+      "qualified_status": {
+        "SUPPORTED": 32,
+        "REFUTED": 40
+      },
+      "all_assigned_contacts": 15,
+      "clipped": 15,
+      "limiting_components": {
+        "envelope": 71,
+        "clearance": 1
+      },
+      "component_violations": {
+        "envelope": 39,
+        "clearance": 16,
+        "road": 7,
+        "stability": 8,
+        "terminal_spacing": 2,
+        "terminal_stability": 2,
+        "contact": 15
+      },
+      "raw_margin_range": [
+        -25.827288881647668,
+        0.27359360399101684
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    },
+    "validation/post_action": {
+      "assigned": 72,
+      "qualified": 71,
+      "unresolved": 1,
+      "qualified_status": {
+        "SUPPORTED": 42,
+        "REFUTED": 29
+      },
+      "all_assigned_contacts": 29,
+      "clipped": 29,
+      "limiting_components": {
+        "envelope": 71,
+        "clearance": 1
+      },
+      "component_violations": {
+        "envelope": 29,
+        "clearance": 30,
+        "road": 13,
+        "stability": 17,
+        "terminal_spacing": 1,
+        "terminal_stability": 1,
+        "contact": 29
+      },
+      "raw_margin_range": [
+        -28.07681726514174,
+        0.06524046305369743
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    },
+    "confirmation/early": {
+      "assigned": 216,
+      "qualified": 216,
+      "unresolved": 0,
+      "qualified_status": {
+        "SUPPORTED": 103,
+        "REFUTED": 113
+      },
+      "all_assigned_contacts": 46,
+      "clipped": 46,
+      "limiting_components": {
+        "envelope": 215,
+        "clearance": 1
+      },
+      "component_violations": {
+        "envelope": 112,
+        "clearance": 47,
+        "road": 21,
+        "stability": 24,
+        "terminal_spacing": 4,
+        "terminal_stability": 5,
+        "contact": 46
+      },
+      "raw_margin_range": [
+        -53.97163081965733,
+        0.2745487582090789
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    },
+    "confirmation/post_action": {
+      "assigned": 216,
+      "qualified": 215,
+      "unresolved": 1,
+      "qualified_status": {
+        "SUPPORTED": 125,
+        "REFUTED": 90
+      },
+      "all_assigned_contacts": 88,
+      "clipped": 88,
+      "limiting_components": {
+        "envelope": 214,
+        "clearance": 2
+      },
+      "component_violations": {
+        "envelope": 89,
+        "clearance": 90,
+        "road": 40,
+        "stability": 50,
+        "terminal_spacing": 4,
+        "terminal_stability": 4,
+        "contact": 88
+      },
+      "raw_margin_range": [
+        -28.60596576329069,
+        0.06865063215887986
+      ],
+      "note": "Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause."
+    }
+  },
+  "teachers": {
+    "train/always_B": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B": 36
+      },
+      "selected_progress_mean_m": 226.08497711849395,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 128.47482310610255,
+      "max_progress_regret_m": 277.44993014686906,
+      "charged_checks": 36
+    },
+    "train/direct_conditioned_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/direct_conditioned_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/direct_conditioned_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/equal_label_causal_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/equal_label_causal_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/equal_label_causal_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/exhaustive_reference": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5598002245965,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 216
+    },
+    "train/fixed_train_shortlist": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5598002245965,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 108
+    },
+    "train/frozen_pilot_shortlist": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5598002245965,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 108
+    },
+    "train/full_profile_causal_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/full_profile_causal_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 12
+      },
+      "selected_progress_mean_m": 354.0884145663175,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4713856582789017,
+      "max_progress_regret_m": 1.6555974071986839,
+      "charged_checks": 108
+    },
+    "train/full_profile_causal_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 11,
+        "BR_s02_d18": 6
+      },
+      "selected_progress_mean_m": 354.3241941928188,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.2356060317776496,
+      "max_progress_regret_m": 1.5732575968835363,
+      "charged_checks": 108
+    },
+    "train/single_B_g06": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 36
+      },
+      "selected_progress_mean_m": 234.6720114321638,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 119.88778879243273,
+      "max_progress_regret_m": 268.8968610415367,
+      "charged_checks": 36
+    },
+    "validation/always_B": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B": 12
+      },
+      "selected_progress_mean_m": 226.58015895746425,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 134.83838572708623,
+      "max_progress_regret_m": 274.36209713670905,
+      "charged_checks": 12
+    },
+    "validation/direct_conditioned_seed17": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/direct_conditioned_seed29": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/direct_conditioned_seed43": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/equal_label_causal_seed17": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/equal_label_causal_seed29": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/equal_label_causal_seed43": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/exhaustive_reference": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 6
+      },
+      "selected_progress_mean_m": 361.41854468455057,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 72
+    },
+    "validation/fixed_train_shortlist": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 6
+      },
+      "selected_progress_mean_m": 361.41854468455057,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 36
+    },
+    "validation/frozen_pilot_shortlist": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 6
+      },
+      "selected_progress_mean_m": 361.41854468455057,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 36
+    },
+    "validation/full_profile_causal_seed17": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/full_profile_causal_seed29": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 2,
+        "BR_s02_d18": 4
+      },
+      "selected_progress_mean_m": 360.9097172064837,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.5088274780667632,
+      "max_progress_regret_m": 1.5457724473934604,
+      "charged_checks": 36
+    },
+    "validation/full_profile_causal_seed43": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 6,
+        "R_d16": 4,
+        "BR_s02_d18": 2
+      },
+      "selected_progress_mean_m": 361.1666363057743,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 0.25190837877615496,
+      "max_progress_regret_m": 1.539377992828804,
+      "charged_checks": 36
+    },
+    "validation/single_B_g06": {
+      "assigned": 12,
+      "supported": 12,
+      "selected_actions": {
+        "B_g06": 12
+      },
+      "selected_progress_mean_m": 235.23484827876402,
+      "jointly_supported_ceiling_pairs": 12,
+      "mean_progress_regret_m": 126.18369640578653,
+      "max_progress_regret_m": 265.6155949400304,
+      "charged_checks": 12
+    },
+    "confirmation/always_B": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B": 36
+      },
+      "selected_progress_mean_m": 226.12895870418217,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 128.46415002040845,
+      "max_progress_regret_m": 276.7991619588676,
+      "charged_checks": 36
+    },
+    "confirmation/direct_conditioned_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/direct_conditioned_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/direct_conditioned_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/equal_label_causal_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/equal_label_causal_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/equal_label_causal_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/exhaustive_reference": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5931087245906,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 216
+    },
+    "confirmation/fixed_train_shortlist": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5931087245906,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 108
+    },
+    "confirmation/frozen_pilot_shortlist": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 17
+      },
+      "selected_progress_mean_m": 354.5931087245906,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.0,
+      "max_progress_regret_m": 0.0,
+      "charged_checks": 108
+    },
+    "confirmation/full_profile_causal_seed17": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/full_profile_causal_seed29": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 5,
+        "BR_s02_d18": 11,
+        "R": 1
+      },
+      "selected_progress_mean_m": 354.1130143166937,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.4800944078968554,
+      "max_progress_regret_m": 1.660855615114201,
+      "charged_checks": 108
+    },
+    "confirmation/full_profile_causal_seed43": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 19,
+        "R_d16": 11,
+        "R": 1,
+        "BR_s02_d18": 5
+      },
+      "selected_progress_mean_m": 354.35286038631114,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 0.2402483382794287,
+      "max_progress_regret_m": 1.5841231369525985,
+      "charged_checks": 108
+    },
+    "confirmation/single_B_g06": {
+      "assigned": 36,
+      "supported": 36,
+      "selected_actions": {
+        "B_g06": 36
+      },
+      "selected_progress_mean_m": 234.72419845903337,
+      "jointly_supported_ceiling_pairs": 36,
+      "mean_progress_regret_m": 119.86891026555719,
+      "max_progress_regret_m": 268.2855671979391,
+      "charged_checks": 36
+    }
+  },
+  "student_fitting": {
+    "direct_conditioned_seed17/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "direct_conditioned_seed17/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "direct_conditioned_seed29/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "direct_conditioned_seed29/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "direct_conditioned_seed43/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 2.9103830456733704e-10
+    },
+    "direct_conditioned_seed43/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 2.9103830456733704e-10
+    },
+    "equal_label_causal_seed17/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "equal_label_causal_seed17/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "equal_label_causal_seed29/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "equal_label_causal_seed29/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "equal_label_causal_seed43/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 2.9103830456733704e-10
+    },
+    "equal_label_causal_seed43/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 2.9103830456733704e-10
+    },
+    "fixed_train_shortlist_seed17/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 2.6193447411060333e-10
+    },
+    "fixed_train_shortlist_seed17/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 2.6193447411060333e-10
+    },
+    "fixed_train_shortlist_seed29/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 4.0745362639427185e-10
+    },
+    "fixed_train_shortlist_seed29/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 4.0745362639427185e-10
+    },
+    "fixed_train_shortlist_seed43/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 1.1920928955078125e-07
+    },
+    "fixed_train_shortlist_seed43/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 1.1920928955078125e-07
+    },
+    "full_profile_causal_seed17/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "full_profile_causal_seed17/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 5.238689482212067e-10
+    },
+    "full_profile_causal_seed29/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "full_profile_causal_seed29/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 4.94765117764473e-10
+    },
+    "full_profile_causal_seed43/train": {
+      "assigned": 36,
+      "positive_targets": 36,
+      "agreement": 36,
+      "braking_targets": 19,
+      "braking_agreement": 19,
+      "export_max_probability_error": 5.820766091346741e-10
+    },
+    "full_profile_causal_seed43/validation": {
+      "assigned": 12,
+      "positive_targets": 12,
+      "agreement": 12,
+      "braking_targets": 6,
+      "braking_agreement": 6,
+      "export_max_probability_error": 5.820766091346741e-10
+    }
+  },
+  "fits": {
+    "trained_cv_clock_seed29": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 135.33020281791687,
+      "checkpoint_reload_error": 0.0
+    },
+    "full_profile_causal_seed43": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 160.63929390907288,
+      "checkpoint_reload_error": 0.0
+    },
+    "trained_cv_clock_seed17": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 133.831684589386,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_causal_seed29": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 156.2008762359619,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_causal_seed43": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 155.94007682800293,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_no_terminal_seed17": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 158.2908730506897,
+      "checkpoint_reload_error": 0.0
+    },
+    "full_profile_causal_seed17": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 160.62477350234985,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_no_terminal_seed29": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 152.230721950531,
+      "checkpoint_reload_error": 0.0
+    },
+    "direct_conditioned_seed29": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 6.802088499069214,
+      "checkpoint_reload_error": 0.0
+    },
+    "direct_conditioned_seed17": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 6.803481340408325,
+      "checkpoint_reload_error": 0.0
+    },
+    "full_profile_causal_seed29": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 161.5652892589569,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_no_terminal_seed43": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 157.4780833721161,
+      "checkpoint_reload_error": 0.0
+    },
+    "trained_cv_clock_seed43": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 135.96379256248474,
+      "checkpoint_reload_error": 0.0
+    },
+    "direct_conditioned_seed43": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 49106,
+      "wall_seconds": 6.798967361450195,
+      "checkpoint_reload_error": 0.0
+    },
+    "equal_label_causal_seed17": {
+      "parameter_count": 75957,
+      "trainable_parameter_count": 75957,
+      "wall_seconds": 158.05921864509583,
+      "checkpoint_reload_error": 0.0
+    }
+  },
+  "student_fit_wall_seconds_sum": 9.095602989196777,
+  "derivation_source": "from pathlib import Path\nfrom collections import Counter,defaultdict\nimport json,numpy as np\nfrom course_post_action_learning.common import BASE,read,write\nr=read(BASE/'RESULTS.json');out={'scope':'Descriptive summaries of the registered metrics; no changes to models, labels, assignments, thresholds or primary inference.'}\nmeans=lambda xs: float(np.mean(xs)) if xs else None\nout['reference']={}\nfor split in ['train','validation','confirmation']:\n d=read(BASE/(split+'_data.json'))\n for condition in ['early','post_action']:\n  ps=[p for p in d['profiles'] if p['condition']==condition];rr=[o for p in ps for o in p['outcomes']]\n  good=[o for o in rr if o['qualified']]\n  out['reference'][split+'/'+condition]=dict(assigned=len(rr),qualified=len(good),unresolved=len(rr)-len(good),\n   qualified_status=dict(Counter(o['status'] for o in good)),all_assigned_contacts=sum(o['contact'] for o in rr),\n   clipped=sum(o['raw_margin']!=o['target'] for o in rr),limiting_components=dict(Counter(min(o['components'],key=o['components'].get) for o in rr)),\n   component_violations={k:sum(o['components'][k]<0 for o in rr) for k in rr[0]['components']},\n   raw_margin_range=[min(o['raw_margin'] for o in rr),max(o['raw_margin'] for o in rr)],\n   note='Component violation counts include all assigned raw executions, including unresolved constructions. Minimum-component ties use dictionary order; they do not establish first cause.')\nout['teachers']={}\nfor split in ['train','validation','confirmation']:\n rows=[x for x in r['teachers'] if x['split']==split];ceil={x['id']:x for x in rows if x['name']=='exhaustive_reference'}\n for name in sorted(set(x['name'] for x in rows)):\n  ss=[x for x in rows if x['name']==name];good=[x for x in ss if x['supported']];paired=[x for x in good if ceil[x['id']]['supported']]\n  regrets=[max(0.,ceil[x['id']]['progress_m']-x['progress_m']) for x in paired]\n  out['teachers'][split+'/'+name]=dict(assigned=len(ss),supported=len(good),selected_actions=dict(Counter(x['selected'] for x in ss)),\n   selected_progress_mean_m=means([x['progress_m'] for x in good]),jointly_supported_ceiling_pairs=len(paired),mean_progress_regret_m=means(regrets),max_progress_regret_m=max(regrets) if regrets else None,charged_checks=sum(x['checks'] for x in ss))\nout['student_fitting']={}\nfor p in sorted((BASE/'students').glob('*/RESULTS.json')):\n d=read(p)\n for split in ['train','validation']:\n  rows=[x for x in d['rows'] if x['split']==split];pos=[x for x in rows if x['teacher'] is not None];br=[x for x in pos if x['teacher'] in ['B','B_g06']]\n  out['student_fitting'][p.parent.name+'/'+split]=dict(assigned=len(rows),positive_targets=len(pos),agreement=sum(x['selected']==x['teacher'] for x in pos),braking_targets=len(br),braking_agreement=sum(x['selected']==x['teacher'] for x in br),export_max_probability_error=d['export_error'])\nout['fits']={p.parent.name:{k:read(p)[k] for k in ['parameter_count','trainable_parameter_count','wall_seconds','checkpoint_reload_error']} for p in (BASE/'models').glob('*/RESULTS.json')}\nout['student_fit_wall_seconds_sum']=sum(read(p)['wall_seconds'] for p in (BASE/'students').glob('*/RESULTS.json'))\nout['derivation_source']=Path(__file__).read_text()\nwrite(BASE/'REPORT_SUPPLEMENT.json',out)\nprint(json.dumps({k:v for k,v in out.items() if k not in ['derivation_source','teachers','student_fitting','fits']},indent=2))\n"
+}

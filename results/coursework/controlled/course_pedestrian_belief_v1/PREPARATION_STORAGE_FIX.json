@@ -1,0 +1,6 @@
+{
+  "prior_manifest_sha256": "e2361373a594e2daf30b2086119b863c39b24ac76f9aa4787d525569c1494dbd",
+  "new_manifest_sha256": "71116200c1ed8a60ad986e284a91e98256a29bd6b408e48bda48848c8c0cfdc0",
+  "frames": 0,
+  "reason": "Before any trajectory: inspect free space on the trace SSD mount rather than compact-report directory on root filesystem. Physical settings unchanged. First attempt failed at storage assertion before connecting to world."
+}

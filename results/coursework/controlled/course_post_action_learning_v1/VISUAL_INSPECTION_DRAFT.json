@@ -1,0 +1,32 @@
+{
+  "inspected": true,
+  "frames_per_video": 4,
+  "times_s": [
+    5.04,
+    6.16,
+    9.0,
+    20.0
+  ],
+  "videos": 18,
+  "frames": 72,
+  "contact_sheets": {
+    "VISUAL_CONTACTS_1.png": "d9edcbb87f06ae5ba2aa74efd1cd719c776d58104e8c4528d901f3aba7474bb6",
+    "VISUAL_CONTACTS_2.png": "00a999908cbada51f329ef81b62e4068b2c8c26593f2fe9acfd92a0538bf44ce",
+    "VISUAL_CONTACTS_3.png": "fdca4c3f3a5f397d46cd31ac066d29d51ec2e28a59bcf89e883f9ba4a31fadb0",
+    "VISUAL_CONTACTS_4.png": "ce8b820d85d38224ad39fa5e79de9bd948df7441ad1759bdd437f9592a0f953f",
+    "VISUAL_CONTACTS_5.png": "99f76da2bfd89f96d6fa8cb48f769859d389ce4ac24b0271b23bed68129c4603",
+    "VISUAL_CONTACTS_6.png": "6843559c87848eb01acba9b07ca4545dacfb51e3cc2d61b7fe0deaa5036c3b5b"
+  },
+  "figure_sha256": {
+    "SUMMARY.png": "a02eb9caf2d1b476e3dc72306248df264363ce4ecde7b9f2126f0abd132862a6",
+    "SUPPORT_PROFILES.png": "4010dae4bd93981072b4eb384164fcc8e79723b9b26bbf647eaea92ea81274c5"
+  },
+  "observations": [
+    "All three native views show the expected motorway and traffic. Sampled frames are rendered, legible and temporally different.",
+    "Occupied students continue braking; open students visibly shift laterally. Raw and checked predetermined illustrations are similar, consistent with their selected outcomes.",
+    "Overhead is a wide scene view, so cars are small. Dashcam and conflict views provide closer traffic context.",
+    "No video selection was changed after outcomes. These fixed unswitched-plan cases do not illustrate the switched-plan raw envelope violation.",
+    "Summary labels and counts are legible; support coverage accompanies conditional progress. Support heatmap preserves the unresolved cell and explicitly labels predicted signs as predictions."
+  ],
+  "scope": "Agent visual inspection of 72 sampled native frames plus both scientific figures; full 18-video decoding and exact 1400-tick source-repeat comparison are in DEMO_VERIFICATION.json. Browser/package verification follows separately."
+}

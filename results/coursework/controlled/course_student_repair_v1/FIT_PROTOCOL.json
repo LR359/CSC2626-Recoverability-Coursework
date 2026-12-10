@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "intervention": "TRAIN-only affine feature standardization; binary known/visible/activation features unchanged; per-feature standard deviation floor .01 on existing dimensionless scale. No clipping.",
+  "rationale": "All nine frozen fits show opposing exception/evasion shared gradients (cosines near -1); nearby distinct histories differ by small input values. This tests conditioning as a hypothesis, not an established cause.",
+  "training": "Same parent original+learner TRAIN rows, own teachers, source-averaged 50/50 CE, same initial tensors, Adam lr=.002, 600 full-batch updates, all seeds 17/29/43. No class weights or extra updates.",
+  "conditions": [
+    "control",
+    "standardized"
+  ],
+  "normalization": "Statistics computed separately per teacher on all eligible TRAIN history frames only, with duplicates retained as in fitting; fixed before evaluation. Original raw features remain runtime inputs; transform is folded into first linear layer.",
+  "checkpoint": "Fixed update600, no validation checkpoint selection.",
+  "audit_sha256": "cfcd20638e5f0941ca7d8433d22e024e5cf69c36ad6c7eb1c2777339b5f5c686",
+  "source_sha256": "a73033ba2f306213308c3a8df6a2cbd5c71b68910c14b1b59f7fe273d0e83ef8",
+  "audit_source_sha256": "9991299e81eda39e9be510cedfe4cc16374dcfc503bca9cf5132f1deea171e2e",
+  "train_arrays": {
+    "extension_histories.npz": "66b5d2bf498f7d06509f49887a906ff3faf40dc36705344fd242e9ddd8fecca0",
+    "aggregation_histories.npz": "c5c97e4d28ddaf2a609066806a2ed47c8575499cd10f2084408bbd84bd08ed93"
+  },
+  "expected_control": "All tensor values must exactly reproduce parent post_v2 fixed600 checkpoints before treating the new intervention as a matched comparison.",
+  "export": "Normalized torch versus folded torch versus NumPy probability error <1e-5 and identical argmax across original TRAIN/validation and learner TRAIN. New validation also audited after collection.",
+  "scope": "No learner validation labels or historical TEST outcomes accessed by fitting."
+}

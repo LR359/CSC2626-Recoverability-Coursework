@@ -1,0 +1,11 @@
+# Sources (paths relative to the repository root, commit a99e7428500eda601a0f340042fb0834ae980fde)
+- Index: results_search/summary/carla_runs.json, .csv
+- Runs: results_search/<rc>/carla/<batch>/[repeats/]runs/<run>/
+- Candidates: results_search/<rc>/search/<batch>/candidates*.json
+- Superseded batches: results_search/rc_status.json
+- Search: search/cem.py, search/cases.py, search/kent_cases.py, search/pipeline.py, tools/run_cem.py, tools/run_boundary.py
+- Execution: tools/verify_carla.py, rcx/, rc01/, carla_rc/teachers/carla_verify.py, carla_rc/teachers/evidence.py
+- Judging: rcx/constraints.py, carla_rc/teachers/evidence.py
+- Pilot: results_free/
+- Docs: README.md, docs/ (docs/presentation/ is not committed to git)
+- Videos (not packaged): results_search/videos/ (14 clips and plan.json)

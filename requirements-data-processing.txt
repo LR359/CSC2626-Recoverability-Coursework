@@ -1,0 +1,4 @@
+# Data-processing component (wmdata). Python 3.12 (tested: 3.12.15). No CARLA, no GPU.
+# Versions below are the ones that built wm_dataset_v3 and ran the tests; other versions were not tested.
+numpy        # tested: 2.5.4 (runtime: the only third-party package wmdata and mining/contract.py import)
+pytest       # tested: 9.1.1 (tests only)

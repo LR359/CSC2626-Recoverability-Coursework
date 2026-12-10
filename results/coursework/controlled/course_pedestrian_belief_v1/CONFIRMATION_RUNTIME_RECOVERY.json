@@ -1,0 +1,12 @@
+{
+  "reason": "Native CARLA Vulkan surface eviction SIGSEGV; cleanup RPCs wait for absent server",
+  "tag": "m18_g15_cross_then_pause_d0_nominal_later_immediate",
+  "archived": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/interrupted_attempts/vulkan_crash",
+  "completed_before": 1134,
+  "remaining": 18,
+  "no_scored_trace_or_result": true,
+  "completed_outcomes_replaced": 0,
+  "source_configs_unchanged": true,
+  "recorded_unix": 1795099425.3682292,
+  "manifest_sha256": "af699053472ca2d4ce2d587fb06f5b018f1ffef024ac36e52fb98c8174a57c63"
+}

@@ -1,0 +1,382 @@
+{
+  "version": "course_pedestrian_successor_bank_v1",
+  "groups": [
+    {
+      "id": "m22ped00",
+      "split": "train",
+      "ego_speed_mps": 10.078035,
+      "release_s": 4.355642,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped03",
+      "split": "train",
+      "ego_speed_mps": 10.056325,
+      "release_s": 4.299097,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped05",
+      "split": "train",
+      "ego_speed_mps": 10.125613,
+      "release_s": 4.334878,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped10",
+      "split": "train",
+      "ego_speed_mps": 9.927458,
+      "release_s": 4.406877,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped11",
+      "split": "train",
+      "ego_speed_mps": 9.994315,
+      "release_s": 4.363303,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped16",
+      "split": "train",
+      "ego_speed_mps": 10.123368,
+      "release_s": 4.409826,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped20",
+      "split": "train",
+      "ego_speed_mps": 9.834477,
+      "release_s": 4.30257,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped21",
+      "split": "train",
+      "ego_speed_mps": 9.801245,
+      "release_s": 4.393854,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped06",
+      "split": "development",
+      "ego_speed_mps": 10.011503,
+      "release_s": 4.301803,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped08",
+      "split": "development",
+      "ego_speed_mps": 10.052364,
+      "release_s": 4.398267,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped13",
+      "split": "development",
+      "ego_speed_mps": 9.853074,
+      "release_s": 4.397804,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped19",
+      "split": "development",
+      "ego_speed_mps": 9.934692,
+      "release_s": 4.32086,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped27",
+      "split": "development",
+      "ego_speed_mps": 9.892241,
+      "release_s": 4.350012,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped29",
+      "split": "development",
+      "ego_speed_mps": 10.115746,
+      "release_s": 4.215318,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped30",
+      "split": "development",
+      "ego_speed_mps": 9.882612,
+      "release_s": 4.299776,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped31",
+      "split": "development",
+      "ego_speed_mps": 10.071645,
+      "release_s": 4.265501,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped01",
+      "split": "confirmation",
+      "ego_speed_mps": 10.101913,
+      "release_s": 4.22966,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped02",
+      "split": "confirmation",
+      "ego_speed_mps": 9.938249,
+      "release_s": 4.380744,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped04",
+      "split": "confirmation",
+      "ego_speed_mps": 10.125934,
+      "release_s": 4.327327,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped07",
+      "split": "confirmation",
+      "ego_speed_mps": 10.169748,
+      "release_s": 4.347061,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped09",
+      "split": "confirmation",
+      "ego_speed_mps": 10.18262,
+      "release_s": 4.312469,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped12",
+      "split": "confirmation",
+      "ego_speed_mps": 10.10823,
+      "release_s": 4.260532,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped14",
+      "split": "confirmation",
+      "ego_speed_mps": 10.156837,
+      "release_s": 4.220342,
+      "gate_s_m": 90.0
+    },
+    {
+      "id": "m22ped15",
+      "split": "confirmation",
+      "ego_speed_mps": 10.145972,
+      "release_s": 4.282992,
+      "gate_s_m": 90.0
+    }
+  ],
+  "group_selection": "All eight TRAIN/development groups, first eight confirmation IDs; no successor outcome selection.",
+  "worlds": [
+    {
+      "id": "cross_then_pause",
+      "speed_mps": 1.6
+    },
+    {
+      "id": "cross_fast",
+      "speed_mps": 2.1
+    },
+    {
+      "id": "wait_on_sidewalk",
+      "speed_mps": 0.0
+    }
+  ],
+  "conditions": [
+    {
+      "id": "early",
+      "delay_s": 0.0
+    },
+    {
+      "id": "late",
+      "delay_s": 2.0
+    }
+  ],
+  "prefix": {
+    "prefix": "pulse",
+    "query_offset_s": 1.0,
+    "pulse_start_s": 0.0,
+    "pulse_end_s": 0.4,
+    "pulse_ax_mps2": -3.0
+  },
+  "qualification": {
+    "clearance_reserve_m": 0.5,
+    "terminal_speed_mps": 0.2,
+    "terminal_window_s": 1.0,
+    "terminal_longitudinal_acceleration_mps2": 0.5,
+    "terminal_lateral_m": 1.0,
+    "stopped_or_passed": "Stop stably or pass crossing by 10m without conflict ahead within stopping distance",
+    "pedestrian_path_tolerance_m": 0.4,
+    "pedestrian_speed_tolerance_mps": 0.25,
+    "ego_position_tolerance_m": 0.3,
+    "ego_speed_tolerance_mps": 0.2,
+    "feature_tolerance": 0.02,
+    "control_tolerance": 0.02
+  },
+  "initial_policies": [
+    {
+      "id": "immediate",
+      "mode": "immediate",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "stop45",
+      "mode": "immediate",
+      "brake_mps2": 4.5,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    }
+  ],
+  "observation_s": [
+    0.4,
+    0.8
+  ],
+  "library": [
+    {
+      "id": "nominal",
+      "mode": "nominal",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "immediate",
+      "mode": "immediate",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "conditioned",
+      "mode": "conditioned",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "stop45",
+      "mode": "immediate",
+      "brake_mps2": 4.5,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "caution60",
+      "mode": "caution",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "observe06",
+      "mode": "observe",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "stop62",
+      "mode": "immediate",
+      "brake_mps2": 6.2,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "conditioned62",
+      "mode": "conditioned",
+      "brake_mps2": 6.2,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "caution67",
+      "mode": "caution",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.67,
+      "observe_s": 0.6
+    },
+    {
+      "id": "observe09",
+      "mode": "observe",
+      "brake_mps2": 7.0,
+      "delay_s": 0.0,
+      "speed_fraction": 0.6,
+      "observe_s": 0.9
+    },
+    {
+      "id": "stop_d035",
+      "mode": "immediate",
+      "brake_mps2": 7.0,
+      "delay_s": 0.35,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    },
+    {
+      "id": "conditioned_d035",
+      "mode": "conditioned",
+      "brake_mps2": 7.0,
+      "delay_s": 0.35,
+      "speed_fraction": 0.6,
+      "observe_s": 0.6
+    }
+  ],
+  "continuation_ids": {
+    "train": [
+      "nominal",
+      "immediate",
+      "conditioned",
+      "stop45",
+      "caution60",
+      "observe06"
+    ],
+    "development": [
+      "nominal",
+      "immediate",
+      "conditioned",
+      "stop45",
+      "caution60",
+      "observe06"
+    ],
+    "confirmation": [
+      "nominal",
+      "immediate",
+      "conditioned",
+      "stop62",
+      "caution67",
+      "observe09"
+    ]
+  },
+  "executions": {
+    "train": 1152,
+    "development": 1152,
+    "confirmation": 1152,
+    "total": 3456
+  },
+  "independent_base_groups": 24,
+  "evidence_budget_gib": 20.0,
+  "expansion_over_unpaired_E2": 1728,
+  "scientific_fit_credit": 0,
+  "confirmation_locked": true,
+  "query_rule": "0.4/0.8 seconds after the initial query, accepted only when changed throttle/brake authority began at that query and the measured state changed. No response/control state reset.",
+  "compatible_world_rule": "Partition declared worlds by exact complete delivered history and carried native-controller state at each query. No grouping by future outcome or hidden mode. Each equivalence class gets its own universal finite-mode reference.",
+  "timing_intervention_rule": "Compare early/late physical ego/control prefixes within each world at the original query and successor. A difference at the successor is retained as a response difference, not called a pure fixed-physical-prefix information effect.",
+  "held_policy_scope": "Three common controls plus three held parameterizations; novel-composition transfer remains separately required.",
+  "prior_information": "Initial TRAIN outcomes and engineering trajectories were available. Initial actions chosen to provide two measured braking strengths; fresh successor outcomes were unavailable and confirmation remains sealed.",
+  "reference_rule": "Original sampled-state and final-second/post-final-tick terminal contract; prefix violations remain separate and mask successful recovery targets."
+}

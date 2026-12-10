@@ -1,0 +1,21 @@
+{
+  "pass_": true,
+  "assigned": 1944,
+  "workers": 16,
+  "source_analysis_sha256": "5f714aae7ddba8085c6102ac09870200b62ea8f6e1a4ba0949b83000049bad76",
+  "function_source": "def first_failures():\n    # Per-tick acceleration/stability checks use physical quantities; terminal\n    # predicates remain end-of-horizon conditions, not invented early events.\n    rows=[]\n    for j in read(BASE/'JOBS.json')+read(BASE/'STUDENTS_JOBS.json'):\n        path=BASE/'runs'/j['tag'];ref=read(path/'reference.json');rr=trace(path)\n        contacts=ref['source_evaluator']['ego_contacts'];first_contact=min([(c['frame']-rr[0]['pre_frame'])*.02 for c in contacts] or [None])\n        first_envelope=None\n        for r in rr:\n            e=r['actors']['ego']\n            if np.linalg.norm(e['road_acceleration'])>9.80665:\n                first_envelope=r['post_time_s'];break\n        rows.append(dict(tag=j['tag'],first_contact_s=first_contact,first_acceleration_norm_over_g_s=first_envelope,\n            first_native_road_failure_s=ref['native_road'].get('first_failure_time_by_actor',{}).get('ego'),\n            note='Acceleration norm is a separate timestamp diagnostic; scalar reference components and terminal predicates remain authoritative.'))\n    write(BASE/'FIRST_FAILURE_TIMING.json',rows)\n",
+  "wrapper_source": "\"\"\"Run the frozen timing-analysis function over disjoint assignment partitions.\n\nOnly job-list reads and the output sink are redirected. All per-trace formulas\nexecute directly from the frozen analysis source. Source and inputs are unchanged.\n\"\"\"\nimport sys,concurrent.futures,time,inspect\nfrom pathlib import Path\nROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))\nfrom course_post_action_learning.common import BASE,read,write,sha\nfrom course_post_action_learning.campaign import verify_learning\n\ndef worker(jobs):\n import course_post_action_learning.analysis as a\n original_read=a.read;original_write=a.write;result=[]\n def partition_read(p):\n  if p==BASE/'JOBS.json':return jobs\n  if p==BASE/'STUDENTS_JOBS.json':return []\n  return original_read(p)\n def sink(p,v):\n  assert p==BASE/'FIRST_FAILURE_TIMING.json';result.extend(v)\n a.read=partition_read;a.write=sink\n try:a.first_failures()\n finally:a.read=original_read;a.write=original_write\n assert len(result)==len(jobs)\n return result\n\ndef main():\n output=BASE/'PARALLEL_FIRST_FAILURE_TIMING.json';assert not output.exists();verify_learning();start=time.time()\n jobs=read(BASE/'JOBS.json')+read(BASE/'STUDENTS_JOBS.json');chunks=[jobs[i:i+24] for i in range(0,len(jobs),24)]\n rows=[]\n with concurrent.futures.ProcessPoolExecutor(max_workers=16) as pool:\n  for part in pool.map(worker,chunks):\n   rows.extend(part);print('PARALLEL TIMING',len(rows),'/1944',flush=True)\n assert len(rows)==1944 and [r['tag'] for r in rows]==[j['tag'] for j in jobs]\n # Re-run selected disjoint rows serially through the same frozen function.\n indices=[0,431,575,1007,1008,1333,1800,1943];serial=worker([jobs[i] for i in indices]);assert serial==[rows[i] for i in indices]\n write(output,rows)\n import course_post_action_learning.analysis as a\n write(BASE/'PARALLEL_ANALYSIS_VERIFICATION.json',dict(pass_=True,assigned=1944,workers=16,source_analysis_sha256=sha(ROOT/'course_post_action_learning/analysis.py'),\n  function_source=inspect.getsource(a.first_failures),wrapper_source=Path(__file__).read_text(),serial_equivalence_indices=indices,\n  output_sha256=sha(output),wall_seconds=time.time()-start,scope='Same frozen first_failures function, partitioned input assignments and captured output only. Exact serial sample equality and complete ordered coverage. No label, threshold, model, input or scientific formula changes.'))\n print('PARALLEL ANALYSIS VERIFIED',flush=True)\nif __name__=='__main__':main()\n",
+  "serial_equivalence_indices": [
+    0,
+    431,
+    575,
+    1007,
+    1008,
+    1333,
+    1800,
+    1943
+  ],
+  "output_sha256": "5a974ac82ca5f6018cb17c5453849c987372efb709480cbc6fa0ba067110fa2f",
+  "wall_seconds": 265.5285460948944,
+  "scope": "Same frozen first_failures function, partitioned input assignments and captured output only. Exact serial sample equality and complete ordered coverage. No label, threshold, model, input or scientific formula changes."
+}

@@ -1,0 +1,25 @@
+{
+  "study": "archive",
+  "rows": 9021,
+  "training_exact_entries": 3549,
+  "feature_dim": 3510,
+  "policy_dim": 1460,
+  "coverage": {
+    "profiles_without_sequence_reference": 320,
+    "profiles_with_candidate_rows": 934,
+    "profiles_without_candidate_rows": 0,
+    "entries_without_single_source_bound_program": 83
+  },
+  "reference_replacements": 0,
+  "panels": {
+    "validation": 1694,
+    "retrospective_test": 2207,
+    "train": 5120
+  },
+  "registration_sha256": "b034dd6c7910d85ee911756106d76ae7e09aa34c78f3ef9a2b16a07ca6c9b0cb",
+  "outputs": {
+    "data.npz": "e3bc4973d2b3f1dce56faff0bfffb22b08d3e70f9ceee46fdac6f9dd8dc0b3ef",
+    "rows.json": "fc30688dd2c62c74213649cabebfcc54ef6b42e4fc27157696325d4157a3cd68",
+    "reference_replacements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

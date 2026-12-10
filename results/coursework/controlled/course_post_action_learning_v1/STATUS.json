@@ -1,0 +1,24 @@
+{
+  "reference_complete": {
+    "train": 432,
+    "validation": 144,
+    "confirmation": 432
+  },
+  "reference_assigned": 1008,
+  "predictor_fits_complete": 15,
+  "predictor_fits_assigned": 15,
+  "student_fits_complete": 12,
+  "student_fits_assigned": 12,
+  "physical_students_complete": {
+    "student": 864,
+    "baseline": 72
+  },
+  "physical_students_and_baselines_assigned": 936,
+  "datasets": {
+    "train": true,
+    "validation": true,
+    "confirmation": true
+  },
+  "confirmation_frozen": true,
+  "packages_ready": true
+}

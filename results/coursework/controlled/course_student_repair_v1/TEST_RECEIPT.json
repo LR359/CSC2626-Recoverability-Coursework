@@ -1,0 +1,22 @@
+{
+  "command": ".venv-m07/bin/python -m pytest -q tests/test_course_student_repair.py tests/test_course_successor_*.py",
+  "passed": 46,
+  "log_sha256": "0b93728629bd13bad32b7665f7862200ff36769cf5d9ef6221c9a06ef30c6ddc",
+  "tests": {
+    "tests/test_course_student_repair.py": "7bdec55d0b7d7ee2c366480db0e222acb893526031683f04b6c1919a6a3ce406",
+    "tests/test_course_successor_aggregation.py": "3c3a34585e4bce1ab187954f1bac145d6fcea09942edbb5f84e2d09762531bc4",
+    "tests/test_course_successor_analysis.py": "59a8ae4620034b919eb4ca38369c465325492002070780a63473ccafb69eec6c",
+    "tests/test_course_successor_learning.py": "11f01fa5ae0c3f925a7d6b156674c7803c99c1c766a60a049832dbcef8f619f9",
+    "tests/test_course_successor_learning_v2.py": "85b07ca35aa14f0396852f68afa6dc25f4898d72cc57e8112b912df12331f9a1",
+    "tests/test_course_successor_objectives.py": "27df56baf5a13f3c44060ab075d3b349480ab285e5dad9d121893f15ecd3c8c4",
+    "tests/test_course_successor_results.py": "0e616a0db3d2bf4010ce70bfc2bcf3ffa36710f20e6dd52c4c42adcb3ada6399",
+    "tests/test_course_successor_rollout.py": "6c6b8891def4c332d41fed0677c4de993eed3493cae70d3820b4f67da327cc51",
+    "tests/test_course_successor_stage2.py": "71af74788fea80e81a5fafe1fcf51a8caab031e80511380765ac300a478c6dd5",
+    "tests/test_course_successor_student.py": "5d156a25c6eff8bf016823690241b1b3996288191f0761a2980a83c4a6803e5e",
+    "tests/test_course_successor_students_core.py": "443e165f146ccb8d5df8d7d780603e3413a05eba77721c450e41ef3074f8186a",
+    "tests/test_course_successor_synchronized.py": "ef39063f9d446a4fdc421a8d2beabd1fb179f0337d5f4725a08648c9955f2c61",
+    "tests/test_course_successor_teacher.py": "3f950b4522eae2c8a9477b15c12ef2aece2a003b3f09f562aff0b82ed37a8279",
+    "tests/test_course_successor_two_decision.py": "76d5778d0ed7b66efae1c737660eb9323494424aaec36b9b2e30edb0898c9051"
+  },
+  "scope": "Unit/regression suite run during the experiment. Final full-evidence integration is verified separately in CLOSURE_VERIFICATION.json."
+}

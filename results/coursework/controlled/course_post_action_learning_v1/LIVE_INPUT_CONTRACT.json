@@ -1,0 +1,29 @@
+{
+  "pass_": true,
+  "source_sha256": "ffe7b36a04b8f8a6b8013ef5ba1f59b124685f9974dd7a02d63a9aebf2cf80a9",
+  "engineering_source": "Historical pilot only; no fitted model or new confirmation outcomes",
+  "forecast": [
+    {
+      "arm": "direct_conditioned",
+      "live_cue_vs_archived_prefix_error": 0.0
+    },
+    {
+      "arm": "trained_cv_clock",
+      "live_cue_vs_archived_prefix_error": 0.0
+    },
+    {
+      "arm": "equal_label_causal",
+      "live_cue_vs_archived_prefix_error": 0.0
+    },
+    {
+      "arm": "full_profile_causal",
+      "live_cue_vs_archived_prefix_error": 0.0
+    },
+    {
+      "arm": "equal_label_no_terminal",
+      "live_cue_vs_archived_prefix_error": 0.0
+    }
+  ],
+  "student_online_vs_offline_error": 0.0,
+  "rows": 68
+}

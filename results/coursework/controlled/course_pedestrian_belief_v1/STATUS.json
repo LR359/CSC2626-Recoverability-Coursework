@@ -1,0 +1,18 @@
+{
+  "mission": 18,
+  "status": "complete",
+  "main_reference_executions": 1152,
+  "main_fits": 21,
+  "main_complete": true,
+  "updated_unix": 1795100921.8234684,
+  "demonstration_reruns": 6,
+  "native_views": 18,
+  "closure_audit_passed": true,
+  "source_and_timing_audit_passed": true,
+  "all_reference_audits_passed": true,
+  "exact_model_request_replays": 3276,
+  "native_videos_verified": 18,
+  "demo_repeat_passes": 6,
+  "portable_viewer_verified": true,
+  "package_clean_extraction_verified": true
+}

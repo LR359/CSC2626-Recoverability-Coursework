@@ -1,0 +1,67 @@
+{
+  "pass_all": true,
+  "checks": [
+    {
+      "phase": "cue",
+      "arm": "direct",
+      "parsed": true
+    },
+    {
+      "phase": "cue",
+      "arm": "finite_mode",
+      "parsed": true
+    },
+    {
+      "phase": "cue",
+      "arm": "deterministic",
+      "parsed": true
+    },
+    {
+      "phase": "cue",
+      "arm": "stochastic",
+      "parsed": true
+    },
+    {
+      "phase": "cue",
+      "arm": "full",
+      "parsed": true
+    },
+    {
+      "phase": "cue",
+      "arm": "scalar",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "direct",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "finite_mode",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "deterministic",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "stochastic",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "full",
+      "parsed": true
+    },
+    {
+      "phase": "query",
+      "arm": "scalar",
+      "parsed": true
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "scope": "Real-trace native Route encoding and every live-service output shape, using unfitted smoke models. No main fit or result."
+}

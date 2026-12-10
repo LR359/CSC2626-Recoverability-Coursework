@@ -1,0 +1,10 @@
+{
+  "zip": "mission20_structured_targets_review.zip",
+  "bytes": 15503580,
+  "sha256": "6da84c1aef8e112f76edb0e15048ce741e9cc161bde1a0e2b08d815c0da42772",
+  "files": 2593,
+  "manifest_verified": true,
+  "target_summary_recomputation_exact": true,
+  "pilot_baselines_recomputation_exact": true,
+  "raw_physical_reconstruction_included": false
+}

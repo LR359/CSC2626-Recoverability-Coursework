@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-18T19:20:38.511987+00:00",
+  "design": {
+    "mission": 17,
+    "title": "Learn and Select Recovery After an Applied Action",
+    "status": "PROPOSED_DESIGN_NOT_EXECUTION_FREEZE",
+    "created_date": "2026-11-18",
+    "branch": "coursework",
+    "scenario_family": "motorway",
+    "timing": "Post-action: >=0.4s continuous applied feedback since latest hold, cue-relative 10Hz cadence; paired early reference: cue+1.0s",
+    "base_groups": {
+      "train": 6,
+      "validation": 2,
+      "confirmation": 6
+    },
+    "corridors": [
+      "occupied",
+      "intermediate",
+      "open"
+    ],
+    "initial_plans": [
+      "cue/BR",
+      "BR/h0.5/R_d16"
+    ],
+    "continuations": [
+      "B_g06",
+      "B",
+      "R_d16",
+      "R",
+      "BR_s02_d18",
+      "BR"
+    ],
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "updates": 600,
+    "hidden": 64,
+    "batch_size": 24,
+    "learning_rate": 0.002,
+    "checkpoint": "fixed_endpoint",
+    "prediction_arms": [
+      "direct_conditioned",
+      "trained_cv_clock",
+      "equal_label_causal",
+      "full_profile_causal",
+      "equal_label_no_terminal"
+    ],
+    "student_teachers": [
+      "direct_conditioned",
+      "equal_label_causal",
+      "full_profile_causal",
+      "fixed_train_shortlist"
+    ],
+    "student_modes": [
+      "raw",
+      "checked"
+    ],
+    "teacher_checks_per_state": 3,
+    "checked_student_checks_per_state": 3,
+    "exhaustive_checks_per_state": 6,
+    "scored_reference_executions": 1008,
+    "scored_student_executions": 864,
+    "scored_baseline_executions": 72,
+    "total_scored_executions": 1944,
+    "predictor_fits": 15,
+    "student_fits": 12,
+    "illustrative_reruns": 6,
+    "pilot_readiness": "Earlier failed gate remains failed; easy all-supported controls are retained under this separately proposed mission.",
+    "completion": "All assigned comparisons executed, verified and reported; positive scientific effects are not a completion condition.",
+    "exact_parameter_manifest": null,
+    "input_schema_freeze": null,
+    "loss_schema_freeze": null,
+    "execution_source_freeze": null,
+    "exclusions": [
+      "stochastic_latent_architecture",
+      "scalar_safety_head",
+      "second_family_successor_experiment",
+      "new_aggregation_round"
+    ],
+    "design_revision": 2,
+    "review_date": "2026-11-18",
+    "reference_timings": [
+      "early",
+      "post_action"
+    ],
+    "student_timing": "post_action",
+    "reference_decision_states": 168,
+    "paired_reference_states": 84,
+    "confirmation_student_states": 36,
+    "core_predictor_fits": 12,
+    "ablation_predictor_fits": 3,
+    "frozen_pilot_shortlist": [
+      "B",
+      "B_g06",
+      "R_d16"
+    ],
+    "paired_metrics": [
+      "both_support_endpoints",
+      "support_gains",
+      "support_losses",
+      "margin_change",
+      "unchanged_pairs"
+    ],
+    "contrast_role_corridors": [
+      "occupied",
+      "intermediate"
+    ],
+    "benign_role_corridors": [
+      "open"
+    ],
+    "contrast_adequacy": "Report separately from technical validity; no adaptive resampling to manufacture sign changes.",
+    "additional_reference_diagnostics": [
+      "single_B_g06",
+      "frozen_pilot_shortlist"
+    ],
+    "timing_guard": "Reset continuous active interval on every scheduled switch; switch precedes post-action readiness on same tick; actual physical audit required."
+  },
+  "groups": [
+    {
+      "id": "m17_tr00_occupied",
+      "base_group": "m17_tr00",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.642174,
+      "right_brake_phase_s": -0.079036,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr00_intermediate",
+      "base_group": "m17_tr00",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.642174,
+      "right_brake_phase_s": -0.079036,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr00_open",
+      "base_group": "m17_tr00",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 99.642174,
+      "right_brake_phase_s": -0.079036,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_tr01_occupied",
+      "base_group": "m17_tr01",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.554682,
+      "right_brake_phase_s": 0.034215,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr01_intermediate",
+      "base_group": "m17_tr01",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.554682,
+      "right_brake_phase_s": 0.034215,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr01_open",
+      "base_group": "m17_tr01",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 100.554682,
+      "right_brake_phase_s": 0.034215,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_tr02_occupied",
+      "base_group": "m17_tr02",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.213622,
+      "right_brake_phase_s": -0.03272,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr02_intermediate",
+      "base_group": "m17_tr02",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.213622,
+      "right_brake_phase_s": -0.03272,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr02_open",
+      "base_group": "m17_tr02",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 99.213622,
+      "right_brake_phase_s": -0.03272,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_tr03_occupied",
+      "base_group": "m17_tr03",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.769874,
+      "right_brake_phase_s": 0.100609,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr03_intermediate",
+      "base_group": "m17_tr03",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.769874,
+      "right_brake_phase_s": 0.100609,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr03_open",
+      "base_group": "m17_tr03",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 99.769874,
+      "right_brake_phase_s": 0.100609,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_tr04_occupied",
+      "base_group": "m17_tr04",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.930302,
+      "right_brake_phase_s": -0.111268,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr04_intermediate",
+      "base_group": "m17_tr04",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.930302,
+      "right_brake_phase_s": -0.111268,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr04_open",
+      "base_group": "m17_tr04",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 100.930302,
+      "right_brake_phase_s": -0.111268,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_tr05_occupied",
+      "base_group": "m17_tr05",
+      "split": "train",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.25198,
+      "right_brake_phase_s": 0.045971,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_tr05_intermediate",
+      "base_group": "m17_tr05",
+      "split": "train",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.25198,
+      "right_brake_phase_s": 0.045971,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_tr05_open",
+      "base_group": "m17_tr05",
+      "split": "train",
+      "corridor": "open",
+      "ego_speed_kmh": 100.25198,
+      "right_brake_phase_s": 0.045971,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_va00_occupied",
+      "base_group": "m17_va00",
+      "split": "validation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.686347,
+      "right_brake_phase_s": 0.0304,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_va00_intermediate",
+      "base_group": "m17_va00",
+      "split": "validation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.686347,
+      "right_brake_phase_s": 0.0304,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_va00_open",
+      "base_group": "m17_va00",
+      "split": "validation",
+      "corridor": "open",
+      "ego_speed_kmh": 100.686347,
+      "right_brake_phase_s": 0.0304,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_va01_occupied",
+      "base_group": "m17_va01",
+      "split": "validation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.818084,
+      "right_brake_phase_s": -0.098588,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_va01_intermediate",
+      "base_group": "m17_va01",
+      "split": "validation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.818084,
+      "right_brake_phase_s": -0.098588,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_va01_open",
+      "base_group": "m17_va01",
+      "split": "validation",
+      "corridor": "open",
+      "ego_speed_kmh": 99.818084,
+      "right_brake_phase_s": -0.098588,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co00_occupied",
+      "base_group": "m17_co00",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.81135,
+      "right_brake_phase_s": -0.034649,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co00_intermediate",
+      "base_group": "m17_co00",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.81135,
+      "right_brake_phase_s": -0.034649,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co00_open",
+      "base_group": "m17_co00",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 99.81135,
+      "right_brake_phase_s": -0.034649,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co01_occupied",
+      "base_group": "m17_co01",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.224377,
+      "right_brake_phase_s": -0.077571,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co01_intermediate",
+      "base_group": "m17_co01",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.224377,
+      "right_brake_phase_s": -0.077571,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co01_open",
+      "base_group": "m17_co01",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 99.224377,
+      "right_brake_phase_s": -0.077571,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co02_occupied",
+      "base_group": "m17_co02",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.373302,
+      "right_brake_phase_s": 0.0973,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co02_intermediate",
+      "base_group": "m17_co02",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.373302,
+      "right_brake_phase_s": 0.0973,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co02_open",
+      "base_group": "m17_co02",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 100.373302,
+      "right_brake_phase_s": 0.0973,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co03_occupied",
+      "base_group": "m17_co03",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 99.556595,
+      "right_brake_phase_s": 0.028989,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co03_intermediate",
+      "base_group": "m17_co03",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 99.556595,
+      "right_brake_phase_s": 0.028989,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co03_open",
+      "base_group": "m17_co03",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 99.556595,
+      "right_brake_phase_s": 0.028989,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co04_occupied",
+      "base_group": "m17_co04",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.631274,
+      "right_brake_phase_s": -0.095517,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co04_intermediate",
+      "base_group": "m17_co04",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.631274,
+      "right_brake_phase_s": -0.095517,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co04_open",
+      "base_group": "m17_co04",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 100.631274,
+      "right_brake_phase_s": -0.095517,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "m17_co05_occupied",
+      "base_group": "m17_co05",
+      "split": "confirmation",
+      "corridor": "occupied",
+      "ego_speed_kmh": 100.864184,
+      "right_brake_phase_s": 0.051941,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "m17_co05_intermediate",
+      "base_group": "m17_co05",
+      "split": "confirmation",
+      "corridor": "intermediate",
+      "ego_speed_kmh": 100.864184,
+      "right_brake_phase_s": 0.051941,
+      "right_rear_delta_m": -17.5,
+      "right_lead_delta_m": 10.0
+    },
+    {
+      "id": "m17_co05_open",
+      "base_group": "m17_co05",
+      "split": "confirmation",
+      "corridor": "open",
+      "ego_speed_kmh": 100.864184,
+      "right_brake_phase_s": 0.051941,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "library": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    }
+  ],
+  "actions": [
+    "B_g06",
+    "B",
+    "R_d16",
+    "R",
+    "BR_s02_d18",
+    "BR"
+  ],
+  "plans": [
+    "cue/BR",
+    "BR/h0.5/R_d16"
+  ],
+  "reference_timings": [
+    "early",
+    "post_action"
+  ],
+  "sampling_seed": 170017,
+  "sampling": "Split-specific Independent jittered Latin strata; speed [99.12,101.02], brake phase [-.12,.12]; paired occupied/midpoint/open offsets. No outcome-guided redraw.",
+  "historical_parameter_audit": {
+    "configs": [
+      {
+        "path": "configs/course_boundary_diagnostic/protocol_v1.json",
+        "sha256": "2f00f10f6fdd309e90cd5a1962232e1c448930ff06fcf37be77a559913f89db0"
+      },
+      {
+        "path": "configs/course_comparison/analysis_contract_v1.json",
+        "sha256": "ff6c83b5e1aab92084aca8d5fb218aee50deafb2310ba20f44d2d4e508b9ff8b"
+      },
+      {
+        "path": "configs/course_comparison/frozen_v1.json",
+        "sha256": "27361dcd2c31e27d400fec28ddacc21717e9d6706e6da40182bc308ca7b4d4bd"
+      },
+      {
+        "path": "configs/course_contrasts/development_v1.json",
+        "sha256": "89baeccf0edb85c9d401b24fc187011aeacfd6b5351a16b3ca8119fc70d72708"
+      },
+      {
+        "path": "configs/course_contrasts/development_v2.json",
+        "sha256": "6d8011ca52c5545260262b02b3b7e123f872a844281d6a8164e7306eaf50ce18"
+      },
+      {
+        "path": "configs/course_dynamics_repair/pilot_v1.json",
+        "sha256": "6effdaedc7f0148d082bf9aa1707be708c1ab2b45ce829a77c5c5f79ca5a3fab"
+      },
+      {
+        "path": "configs/course_dynamics_repair/pilot_v2.json",
+        "sha256": "3183ba33bfcd0d47f94e48ca5e913f65f450e8e04c1f3498fa4087287cf561a3"
+      },
+      {
+        "path": "configs/course_imitation/diagnostic_v1.json",
+        "sha256": "27b8fe3a889b546db21f65ccbdd4457edb96c272a42692afa919e525ac973e05"
+      },
+      {
+        "path": "configs/course_imitation/initial_v1.json",
+        "sha256": "bc71cb195d6520260267b1f5bd83025041a0ff1497f2655bc73028c8f0c29ebb"
+      },
+      {
+        "path": "configs/course_imitation/round1.json",
+        "sha256": "a3793adf8b4e56dfd6cc7366e1d2c41122f59ac84a09b02f0d577ad8ce0ead7f"
+      },
+      {
+        "path": "configs/course_interface/frozen_v1.json",
+        "sha256": "e05b0e28ad30a16ef35637b8abc50a10c2c7a2411994109cb4fac7f77e78dc26"
+      },
+      {
+        "path": "configs/course_motorway/pilot_v1.json",
+        "sha256": "d824991714d7b905350ec5eea0d20c79bd648fb0389406cfe4d1109f1523cdc1"
+      },
+      {
+        "path": "configs/course_motorway/pilot_v2.json",
+        "sha256": "6f258c765de7632f8a06d3d9cd97e1cb836684b32be6924463188633c87d5e42"
+      },
+      {
+        "path": "configs/course_motorway/pilot_v3.json",
+        "sha256": "c4da988bdb3fc6ce7e1d2b0e98a68c3b2c5e66b1bd1ee87394889c7571635424"
+      },
+      {
+        "path": "configs/course_parameter_learning/protocol_v1.json",
+        "sha256": "c4a101208a2cebf0884d1105b1919e06736ef776e198dce81399a5b46d0f6038"
+      },
+      {
+        "path": "configs/course_pedestrian/development_jobs.json",
+        "sha256": "96993e8b88186fcc60ed13d34cb477e8254e0167bd2cf21e0529a9bfa99f5145"
+      },
+      {
+        "path": "configs/course_pedestrian/p00_cross_then_pause.json",
+        "sha256": "cf13b45194851eb892221d551e72acd108087006f589ed27ee00a8f1fed4bdbf"
+      },
+      {
+        "path": "configs/course_pedestrian/p00_wait_on_sidewalk.json",
+        "sha256": "413da875840f3558a1c6e2f40fea490d19c2be66ebabaafe7a234ff8bea239e4"
+      },
+      {
+        "path": "configs/course_pedestrian/p01_cross_then_pause.json",
+        "sha256": "9868cc4d4e8b473f1a2845de78e7f037514cd6e8cd85d6d9ef2fd8544e38ad15"
+      },
+      {
+        "path": "configs/course_pedestrian/p01_wait_on_sidewalk.json",
+        "sha256": "1ca46b6a30db2709fff715e630afa56b6e917d082b242507f3f82563bbcfcdbd"
+      },
+      {
+        "path": "configs/course_pedestrian/p02_cross_then_pause.json",
+        "sha256": "463f943051cf929c61814406d481cd552e0a17a6f6f48d1ac11cc19d63e9fa89"
+      },
+      {
+        "path": "configs/course_pedestrian/p02_wait_on_sidewalk.json",
+        "sha256": "a23d69a0a1e3b36f750f82cc7bebff07f5a1531eb169546e35fd509b2bc13b2b"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/cross_then_pause_early.json",
+        "sha256": "b54740e5f03c2935f689452ad8d732407eedad882e7ebcb22c318cfd88e29652"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/cross_then_pause_late.json",
+        "sha256": "fa85c8ad36fb4d4feb7420163f994daeb8cbbb7954a0e7bda4bde38eac8f99eb"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/pd01_cross_then_pause.json",
+        "sha256": "e18efeaeea4204cbce4d39f6746b854c9b51095960a21b3dd64852ee1944ec82"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/pd01_wait_on_sidewalk.json",
+        "sha256": "771ab8d822e44efcec2597ec41a51ee6a067f15d4b5b6f8fc3ac1f0b9baa66a6"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/qualification_extra_v1.json",
+        "sha256": "50dec0956fd6f81322415524b055364283b90ef5ee3c1170d88d376071a71e25"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/qualification_v1.json",
+        "sha256": "4c8799002dec3a1e169d83b658caa85946cd22abd9b96add79989360f0cd72d0"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/study_v1.json",
+        "sha256": "7796e587218218db08b9ae046de60a56ae363ff2f238639e20fcc8b234bf8cbe"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/wait_on_sidewalk_early.json",
+        "sha256": "3dfe484155a132d8274bb837fc31e72ab95f6b75042b64a620d69c7f35ef31bd"
+      },
+      {
+        "path": "configs/course_pedestrian_timing/wait_on_sidewalk_late.json",
+        "sha256": "c063fc5416d77e1ea04c0136c43a583a8babd09498160eb3363b62d8df003228"
+      },
+      {
+        "path": "configs/course_post_action/pilot_v1.json",
+        "sha256": "9740fea15bae607d1263adc58311112a10268f240af211244c3c183dc80717f3"
+      },
+      {
+        "path": "configs/course_selector/protocol_v1.json",
+        "sha256": "62fe672e38089749c7dfdd78f18c363e0b75f359f511ba866d52d046eac682d3"
+      },
+      {
+        "path": "configs/course_student_repair/protocol_v1.json",
+        "sha256": "ac34fe4917893ff7cba630c483f9cd030ab12ce26c8041855bda7ac40a33a406"
+      },
+      {
+        "path": "configs/course_successor_learning/pilot_v1.json",
+        "sha256": "7be29905fa399123d93289cdb04ff8fce1db225f537c0fbfa2646fe17a076069"
+      },
+      {
+        "path": "configs/course_successor_learning/pilot_v2.json",
+        "sha256": "62cdf0521f431ea204ae46bd156b36465df91ca09e0ccd41e5ac341a0f2669b8"
+      },
+      {
+        "path": "configs/course_successor_learning/stage2_v1.json",
+        "sha256": "134a1b0b955fd33a02c35eb713161264c377ed59fe4fd06d32565784bb4f9d40"
+      },
+      {
+        "path": "configs/course_successor_learning/stage2_v2.json",
+        "sha256": "cb41f313ccd6d78294c66c158ba1cba9e8b80286a45e4ae1ecb1ef6bec3e1c96"
+      },
+      {
+        "path": "configs/course_successor_students/execution_v2.json",
+        "sha256": "47f3043ddd80b8bfbab384469cb11de8a8673c4b96c4486fb57763491750240b"
+      },
+      {
+        "path": "configs/course_successor_students/study_v1.json",
+        "sha256": "bc1b8289c06377d42af1d41ac0e7567e60d24b040236991fb48237a446a0ec51"
+      },
+      {
+        "path": "configs/course_support_supervision/proposal_v1.json",
+        "sha256": "5592b2bd0b596ece9c6eeee62be68fc495bc5fb1b859a5acccb9ecd32fcae2b2"
+      },
+      {
+        "path": "configs/course_support_supervision/protocol_v1.json",
+        "sha256": "de39739311d4b30fcb8827d04cb91fb10af379744247426bf4e33429dc2f9d08"
+      },
+      {
+        "path": "configs/course_transfer/protocol_v1.json",
+        "sha256": "fc506b7d0bfe17850e5d83520cc572a00f614af3d519b261ebb9968e675d61a8"
+      }
+    ],
+    "joint_vectors": 120,
+    "novel_joint_vectors": 42
+  },
+  "physical": {
+    "duration": 28.0,
+    "dt": 0.02,
+    "delay": 0.65,
+    "observation_seconds": 0.4,
+    "clock": "Current uninterrupted active interval; scheduled switch first; early cue+1.0"
+  },
+  "learning": {
+    "hidden": 64,
+    "updates": 600,
+    "batch_size": 24,
+    "learning_rate": 0.002,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "checkpoint": "fixed_endpoint",
+    "arms": [
+      "direct_conditioned",
+      "trained_cv_clock",
+      "equal_label_causal",
+      "full_profile_causal",
+      "equal_label_no_terminal"
+    ],
+    "weights": {
+      "actual_margin": 1.0,
+      "prediction": 1.0,
+      "rollout": 1.0,
+      "imagined_margin": 0.3,
+      "actual_pair": 0.1,
+      "imagined_pair": 0.1,
+      "variance": 0.01,
+      "progress": 1.0
+    },
+    "normalization": "TRAIN unique profile history frames; std floor .01; binary known/visible unchanged; observation transform only inside encoder; physical observation skip retains original units.",
+    "context": "Two known-plan one-hot values plus horizon/2.0, appended to every margin/progress readout; no scene labels.",
+    "progress": "SmoothL1 of full-horizon progress/500, weight 1.0 for each supervised readout; qualified labels only.",
+    "direct": "Original cue history plus plan/horizon/continuation; same recurrent encoder and two readouts; forecasting losses only.",
+    "simple": "Constant-velocity public-state update, own recurrent encoder/readouts trained on synthetic history; no residual prior/decoder.",
+    "causal": "Full causal controller generated actions; stop gradient through controller; learned residual state transitions.",
+    "no_terminal": "Remove terminal_spacing and terminal_stability from min-component margin target before clipping [-2,2]; unchanged physical qualification masks and complete terminal evaluation.",
+    "sampling": "Identical seed/update minibatch stream across all arms; both timing horizons. No winning checkpoint or seed."
+  },
+  "student": {
+    "teachers": [
+      "direct_conditioned",
+      "equal_label_causal",
+      "full_profile_causal",
+      "fixed_train_shortlist"
+    ],
+    "updates": 600,
+    "hidden": 64,
+    "learning_rate": 0.002,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "inputs": "100 public observation/activation features + 2 prescribed-plan one-hot + elapsed-since-cue/2; same TRAIN frame normalization across teachers; no privileged role IDs.",
+    "checkpoint": "fixed_endpoint",
+    "objective": "Full-batch cross entropy over own positive post-action TRAIN teacher targets; no labels for unresolved/no-supported-target states.",
+    "export": "Explicit NumPy normalization; probabilities within 1e-5 and identical argmax on all assigned development histories."
+  },
+  "teacher": {
+    "checks": 3,
+    "mandatory": "B",
+    "rule": "Predicted-supported nonB sorted progress then actionID; fill two slots by margin then ID; verify two+B; supported maximum progress, within .1m prefer B then ID.",
+    "fixed": "Enumerate 10 nonB pairs on post-action TRAIN; maximize supported coverage, then mean supported selected progress, then IDs.",
+    "frozen_pilot": [
+      "B",
+      "B_g06",
+      "R_d16"
+    ]
+  },
+  "reporting": {
+    "independent_unit": "base_group",
+    "bootstrap_seed": 170018,
+    "bootstrap_samples": 10000,
+    "interval": 0.95,
+    "primary": [
+      "equal_label_causal-direct_conditioned",
+      "equal_label_causal-trained_cv_clock"
+    ],
+    "secondary": [
+      "full_profile_causal-equal_label_causal",
+      "equal_label_no_terminal-equal_label_causal"
+    ],
+    "masks": "All assigned coverage. Invalid prefixes cannot produce positive supervision; unresolved labels masked. Seeds and sibling states stay in each bootstrap group.",
+    "transition": "Both support endpoints correct, gains/losses and unchanged pairs, signed margin-change error; empty subsets not estimable."
+  },
+  "confirmation": "Freeze all 15 predictor and 12 student checkpoints, inference rules and analysis source before outcomes. First assigned reference at each state pauses at cue for forecasts, and at decision for student probabilities, before suffix. All hooks causal.",
+  "budget": {
+    "reference": 1008,
+    "student": 864,
+    "baseline": 72,
+    "scored_total": 1944,
+    "demos": 6
+  },
+  "resource_plan": {
+    "raw_reference_estimate_gib": 30,
+    "all_scored_estimate_gib": 60,
+    "media_estimate_gib": 4,
+    "ssd_floor_gib": 10,
+    "main_floor_gib": 21,
+    "workers": 4,
+    "training_gpu": "RTX 5090 CUDA",
+    "physical_runtime": "Prior pilot ~18 seconds execution per run plus fresh-server startup/replay; measure preflight throughput before projection."
+  },
+  "source_commit": "a17fc18f3486b907ae94363209b83c352003a08e"
+}

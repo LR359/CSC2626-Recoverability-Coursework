@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+smoke_out/
+results_search/
+results_free/
+*.pkl
+*.mp4
+*.log

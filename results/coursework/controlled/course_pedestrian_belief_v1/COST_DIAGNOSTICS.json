@@ -1,0 +1,243 @@
+{
+  "fits": {
+    "direct_17": {
+      "seconds": 2.6552321910858154,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "direct_29": {
+      "seconds": 2.664639949798584,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "direct_43": {
+      "seconds": 2.7836477756500244,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "finite_mode_17": {
+      "seconds": 53.10522222518921,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "finite_mode_29": {
+      "seconds": 53.10152983665466,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "finite_mode_43": {
+      "seconds": 53.11915159225464,
+      "parameters": 115955,
+      "gradient_active_parameters": 43992
+    },
+    "deterministic_17": {
+      "seconds": 61.98984503746033,
+      "parameters": 115955,
+      "gradient_active_parameters": 84962
+    },
+    "deterministic_29": {
+      "seconds": 61.9905526638031,
+      "parameters": 115955,
+      "gradient_active_parameters": 84962
+    },
+    "deterministic_43": {
+      "seconds": 62.044296979904175,
+      "parameters": 115955,
+      "gradient_active_parameters": 84962
+    },
+    "stochastic_17": {
+      "seconds": 67.61038088798523,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    "stochastic_29": {
+      "seconds": 67.60626220703125,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    "stochastic_43": {
+      "seconds": 67.58449244499207,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    "full_17": {
+      "seconds": 67.88941717147827,
+      "parameters": 115955,
+      "gradient_active_parameters": 111538
+    },
+    "full_29": {
+      "seconds": 67.89037275314331,
+      "parameters": 115955,
+      "gradient_active_parameters": 111538
+    },
+    "full_43": {
+      "seconds": 67.98655676841736,
+      "parameters": 115955,
+      "gradient_active_parameters": 111538
+    },
+    "scalar_17": {
+      "seconds": 1.575798749923706,
+      "parameters": 115955,
+      "gradient_active_parameters": 38017
+    },
+    "scalar_29": {
+      "seconds": 1.587498664855957,
+      "parameters": 115955,
+      "gradient_active_parameters": 38017
+    },
+    "scalar_43": {
+      "seconds": 1.601717472076416,
+      "parameters": 115955,
+      "gradient_active_parameters": 38017
+    },
+    "no_terminal_17": {
+      "seconds": 67.9372808933258,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    "no_terminal_29": {
+      "seconds": 67.90935349464417,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    },
+    "no_terminal_43": {
+      "seconds": 65.68273258209229,
+      "parameters": 115955,
+      "gradient_active_parameters": 110242
+    }
+  },
+  "fit_seconds": {
+    "count": 21,
+    "mean": 46.015046778179354,
+    "median": 61.9905526638031,
+    "p95": 67.9372808933258,
+    "sum": 966.3159823417664
+  },
+  "reference_execution_seconds": {
+    "count": 1152,
+    "mean": 4.776388501541482,
+    "median": 4.588466048240662,
+    "p95": 6.001205599308015,
+    "sum": 5502.399553775787
+  },
+  "attempt_seconds_including_review": {
+    "count": 1153,
+    "mean": 12.374835498417758,
+    "median": 11.891745567321777,
+    "p95": 15.06605920791625,
+    "sum": 14268.185329675674
+  },
+  "main_campaign_elapsed_seconds": 6552.846836805344,
+  "recorded_attempts": 1153,
+  "nonzero_attempt_returns": 1,
+  "unique_confirmation_inference_requests": 156,
+  "request_seconds": {
+    "count": 156,
+    "mean": 0.3456681355451926,
+    "median": 0.027994632720947266,
+    "p95": 1.0526904463768005,
+    "sum": 53.92422914505005
+  },
+  "per_model_inference_seconds": {
+    "direct_cue": {
+      "count": 216,
+      "mean": 0.003104838398114764,
+      "median": 0.0010792900011438178,
+      "p95": 0.010867025750485482,
+      "sum": 0.670645093992789
+    },
+    "finite_mode_cue": {
+      "count": 216,
+      "mean": 0.05173175868997162,
+      "median": 0.06480474800082447,
+      "p95": 0.08915932650052127,
+      "sum": 11.17405987703387
+    },
+    "deterministic_cue": {
+      "count": 216,
+      "mean": 0.045548657870363565,
+      "median": 0.06127336549798201,
+      "p95": 0.06698656124990521,
+      "sum": 9.83851009999853
+    },
+    "stochastic_cue": {
+      "count": 216,
+      "mean": 0.047098903601973115,
+      "median": 0.0668716134987335,
+      "p95": 0.06929577049959335,
+      "sum": 10.173363178026193
+    },
+    "full_cue": {
+      "count": 216,
+      "mean": 0.0469436050185592,
+      "median": 0.06743844199991145,
+      "p95": 0.06933151250086667,
+      "sum": 10.139818684008787
+    },
+    "scalar_cue": {
+      "count": 216,
+      "mean": 0.0006227132501374365,
+      "median": 0.00042444249993423,
+      "p95": 0.0009000217514767428,
+      "sum": 0.1345060620296863
+    },
+    "no_terminal_cue": {
+      "count": 216,
+      "mean": 0.04634600647681576,
+      "median": 0.050479160498070996,
+      "p95": 0.06930813049802964,
+      "sum": 10.010737398992205
+    },
+    "direct_query": {
+      "count": 252,
+      "mean": 0.0010164148292576088,
+      "median": 0.0007297829997696681,
+      "p95": 0.0014045630488908499,
+      "sum": 0.2561365369729174
+    },
+    "finite_mode_query": {
+      "count": 252,
+      "mean": 0.0008217748927130568,
+      "median": 0.0005263884995656554,
+      "p95": 0.0009508361994448929,
+      "sum": 0.20708727296369034
+    },
+    "deterministic_query": {
+      "count": 252,
+      "mean": 0.0006237980594036459,
+      "median": 0.0005345315003069118,
+      "p95": 0.0009564855999997235,
+      "sum": 0.15719711096971878
+    },
+    "stochastic_query": {
+      "count": 252,
+      "mean": 0.0008132929999827332,
+      "median": 0.0006086260018491885,
+      "p95": 0.0010715194999647787,
+      "sum": 0.20494983599564875
+    },
+    "full_query": {
+      "count": 252,
+      "mean": 0.0014003371985121962,
+      "median": 0.0007158634998631896,
+      "p95": 0.0012375144495308632,
+      "sum": 0.35288497402507346
+    },
+    "scalar_query": {
+      "count": 252,
+      "mean": 0.0002459713611628219,
+      "median": 0.0002178764989366755,
+      "p95": 0.00036156329897494286,
+      "sum": 0.06198478301303112
+    },
+    "no_terminal_query": {
+      "count": 252,
+      "mean": 0.0008336092697636415,
+      "median": 0.0006893994996062247,
+      "p95": 0.0010445821990288093,
+      "sum": 0.21006953598043765
+    }
+  },
+  "max_cuda_allocated_bytes": 27846144,
+  "scope": "Wall times from the tested RTX 5090 host. Fit sums are not parallel elapsed time. Native reference timing excludes runtime startup; attempt timing includes review. System-killed attempts may lack a completed attempt-log line and are preserved in MEMORY_RECOVERY, SOURCE_SNAPSHOT_RECOVERY and CONFIRMATION_RUNTIME_RECOVERY. Cached inference deduplication does not reduce charged reference branch checks. No on-road real-time speedup claim."
+}

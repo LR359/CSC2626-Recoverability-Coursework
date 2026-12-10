@@ -1,0 +1,10 @@
+{
+  "passed": 7,
+  "command": ".venv-m07/bin/python -m pytest -q tests/test_course_pedestrian_belief.py tests/test_course_pedestrian_belief_model.py tests/test_course_successor_synchronized.py",
+  "scope": "Prefix/latch semantics, delayed-delivery isolation, public-response causality, future-input isolation, stochastic prior/posterior gradients, checked command batching",
+  "files": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_course_pedestrian_belief.py": "5a5adc193ca210484364d3e8624d8132f687934bd5a7885fb019926ad67f3c4c",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_course_pedestrian_belief_model.py": "513729516b2f8c36e7a1d8e75bab9358fdc9670bf9b71fe7f1192fe7baa9fcf6",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_course_successor_synchronized.py": "ef39063f9d446a4fdc421a8d2beabd1fb179f0337d5f4725a08648c9955f2c61"
+  }
+}

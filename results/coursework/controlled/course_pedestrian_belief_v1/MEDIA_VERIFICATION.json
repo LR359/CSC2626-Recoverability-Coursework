@@ -1,0 +1,307 @@
+{
+  "native_resolution": [
+    1920,
+    1080
+  ],
+  "quality": "Epic",
+  "all_videos_decoded": true,
+  "views": 18,
+  "receipts": [
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d0_pulse_later_conditioned",
+      "source_tag": "m18_g10_cross_then_pause_d0_pulse_later_conditioned",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "aa20f444159859ace45292ed2283a5ac38d35aa92cd45f586d596df46227031f",
+      "demo_trace_sha256": "bc4ead868a9315a964f9a763323086d71ac07f80162919b5ac735eec19f3d852",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_cross_then_pause_d0_pulse_later_conditioned/dashcam.mp4",
+          "sha256": "cca232ef3dbadd2de48a2138e0a856959dcfe89b748d8a5dbb38c050667f8e9c",
+          "native_sha256": "db672c9070630b6edb38fcc2ade018b65014e022359b02b1542f01554efe22bc",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_cross_then_pause_d0_pulse_later_conditioned/overhead.mp4",
+          "sha256": "14cc5d6bf6b8898d7dbae590cbb762958880c887427604bca3929198b73d9c88",
+          "native_sha256": "1c757fb9435f9e04d10449ba7a5f1f6224877ed9dcbc910b5f27df59474a30e9",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_cross_then_pause_d0_pulse_later_conditioned/conflict.mp4",
+          "sha256": "2301c8e150d958b52f6556e8ac960b4e61b6f0ac1447d632668a5e62318bb81e",
+          "native_sha256": "386ef11bbec2d70e8bb5068b877c5539e6cbd9f78ad4eadf988058b4b2fb0f9f",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d2_pulse_later_conditioned",
+      "source_tag": "m18_g10_cross_then_pause_d2_pulse_later_conditioned",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "02dafa92abf7867506e9e9fb65a6c0d105bc3c24110b5196461054349d9e6e67",
+      "demo_trace_sha256": "680e8c066cfcd44b944144f98893293096143252eca8083ff0265102544730f8",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_cross_then_pause_d2_pulse_later_conditioned/dashcam.mp4",
+          "sha256": "c465f2c8d88768cc358d1cdf60d4ca127378f9e3cb15778e51de4975e3fccd05",
+          "native_sha256": "f8828db437e332c8b7fa425de4dd2df453c6e1915e5ddae2744d85189192ceaf",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_cross_then_pause_d2_pulse_later_conditioned/overhead.mp4",
+          "sha256": "3dfc435d2a7993557bc7161b2d1a98eed4807f84a29d75584b39a6571e5e1c39",
+          "native_sha256": "ee646c8e8a9615d1ca068128ec616a4a3308ec4401e62bd0e2dfa75b854d6aab",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_cross_then_pause_d2_pulse_later_conditioned/conflict.mp4",
+          "sha256": "0b5c3b15c0583295427526c1032ecf6f369fed62995d03d0d2d490123c1b903c",
+          "native_sha256": "18522c160215b63937c47b6a335b098a6c1486dc9990c1d5f1740633cc6681b9",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d3_pulse_later_conditioned",
+      "source_tag": "m18_g10_cross_then_pause_d3_pulse_later_conditioned",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "0e2f7c2dcc2d90486512c2dc23badf59d1ba2b33b731000fbb6ec3dba8234e83",
+      "demo_trace_sha256": "2f0e823264fe65b01a5fd8a53c85fca6a6a671df0fa23b8dfd65dd09e362a90d",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_conditioned/dashcam.mp4",
+          "sha256": "c41427a15ce80e6aaaf0527339def1fe1526a7e7e70c29e04548babdf9863d04",
+          "native_sha256": "69bd3ec8a734a18a3361c5c4876027ae18b232cf93f371cbfc6eab82f893fec3",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_conditioned/overhead.mp4",
+          "sha256": "bf8c959fd35e05091ac44137b14831a0b6ade2a88f16898736bb53430ee96a9f",
+          "native_sha256": "401e88043dd6cbc75b28b7c06e3664f37e0bdd5fedf5e3e6944522cd0e18a28f",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_conditioned/conflict.mp4",
+          "sha256": "3e546f6564e6eb2acf7549af6a742fb4a67c506271c4726d68dfb94291b131a6",
+          "native_sha256": "0a0fc1e2a5ef800d7f92b1906e0edfccd12bb78e5e344fe43faa52e275421926",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    },
+    {
+      "tag": "demo_m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned",
+      "source_tag": "m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "f298ad73059d655eb8f84aa980203d104ee7f7773d4e941672a9dc8153761885",
+      "demo_trace_sha256": "2007d333c7ed02f3aa025e80fbbe2c9c1e42b6075264ffe9e4b2b011dbe5377a",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned/dashcam.mp4",
+          "sha256": "23767539ae50e644048c32c25930a7d6bc8dd33ac8da9275b02463c92e18dafc",
+          "native_sha256": "c1f232d44c88dc11b061e48249b5a04a6742f53fa17b54a409e6508b7fcec69c",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned/overhead.mp4",
+          "sha256": "f73896007888dba4a852c2b20e3b3baa01dc8ed8d19a77bad2617ab1a36e4c63",
+          "native_sha256": "a4b69ca3db77cab9e515149cfffc59cbd8b19d8781221d6496a3d4afdfed87e7",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned/conflict.mp4",
+          "sha256": "e327b29635d756e48b3aaa585451b548eeb2b3bbd6881e1d48e751487e68edda",
+          "native_sha256": "83b6264178a1e5a9f63c134cf442478567f466fda7f842ac85e9374e801b1fb7",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    },
+    {
+      "tag": "demo_m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned",
+      "source_tag": "m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "3c998393bd96866ac13b87910e7eb5f05875774056a2b3ab59e2a325af65c6c7",
+      "demo_trace_sha256": "caa92fc8fd61d0d609b3208d9aaf740288a926b0411a199567fc5b5bde73bf86",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned/dashcam.mp4",
+          "sha256": "ae694943f50e965ae008dbd73e8e8a5ef21badf9989d03a148819d07dcd3d5f0",
+          "native_sha256": "e850013a7c0a3d194b6a16bf516ce33a3bb15e7d917640d63366b3e6282f8a81",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned/overhead.mp4",
+          "sha256": "d11672f5b7e3e8b2d1c4e77dc97317cc59b2f18901798d4e4345b027588a60ce",
+          "native_sha256": "b16a03fee5f58f4659dff9d5aca9bd7c9a97d9b920eff2c3ac2b0295f58f810b",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned/conflict.mp4",
+          "sha256": "a88278ae3c2b3a3a67985a7ebc2f8ba8539a2db47c633c8c9ff444f1db383c2a",
+          "native_sha256": "0f1da5e90778ea6f24adc8332c371fafbedd6d0fee75767bee8269a42fc05ce7",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d3_pulse_later_immediate",
+      "source_tag": "m18_g10_cross_then_pause_d3_pulse_later_immediate",
+      "repeat_pass": true,
+      "maximum_differences": {
+        "ego_position": 0.0,
+        "ego_speed_mps": 0.0,
+        "screen_van_position": 0.0,
+        "screen_van_speed_mps": 0.0,
+        "pedestrian_0_position": 0.0,
+        "pedestrian_0_speed_mps": 0.0,
+        "ego_control": 0.0,
+        "margin": 0.0
+      },
+      "scored_trace_sha256": "ee827a6105b30aebff7a63df4a119749de16266c06950cae6f9de011fb92cbe5",
+      "demo_trace_sha256": "31528ff43c28a4b089d6bce61acb8e9b5ff25dae245b207c34d7614dcb59b146",
+      "videos": [
+        {
+          "view": "dashcam",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_immediate/dashcam.mp4",
+          "sha256": "bdf91ad686a0fac4371d6d5a1f48a5015aeec1d32c941a3cb109fe267067e7a9",
+          "native_sha256": "3ac66016168c5322d6bc3664ff3b40f241615d5068d468a9e027a443f056229f",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "overhead",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_immediate/overhead.mp4",
+          "sha256": "3bb1ff568be17eefaf8cad4ed60553bd53df1187d0a1e546f2d2b99a220a154e",
+          "native_sha256": "d453bfc4d2c45b66f030cdb98d78fbb46143e2f3057b92383717161c877d25e1",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        },
+        {
+          "view": "conflict",
+          "path": "demos/demo_m18_g10_cross_then_pause_d3_pulse_later_immediate/conflict.mp4",
+          "sha256": "d5def5a4d6cb81a5df8760b34a1913e53e8227ba74c35b551aa25547c105da9e",
+          "native_sha256": "9f97a10545594ca2eb5e95234afc928bcd6b37765cda19bcdc18272a52a09780",
+          "width": 1920,
+          "height": 1080,
+          "duration": "28.000000",
+          "nb_frames": "700"
+        }
+      ]
+    }
+  ],
+  "repeat_passes": 6,
+  "scope": "Six native reruns; originals remain scored evidence. State/observation telemetry is pre-tick; camera frames show that tick after 20 ms physics."
+}

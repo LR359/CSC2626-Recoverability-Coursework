@@ -1,0 +1,14 @@
+{
+  "python": "3.13.11",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "numpy": "2.5.1",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "shapely": "2.1.2",
+  "carla_contract": "0.9.15; per-run map.json records server/client map evidence"
+}

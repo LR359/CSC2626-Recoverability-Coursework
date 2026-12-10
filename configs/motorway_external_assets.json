@@ -1,0 +1,46 @@
+{
+  "REGISTRATION.json": {
+    "bytes": 35562,
+    "sha256": "40b36d251f99dcafcbbe30003c9260eae6bfd513d7d83104b75127e4c4f83f9c"
+  },
+  "JOBS.json": {
+    "bytes": 9479595,
+    "sha256": "7b25d1d6c659ac9979511c48c95edbcabf61ae0c7b39b76aa54280d2c8997085"
+  },
+  "LEARNING_FREEZE.json": {
+    "bytes": 3443,
+    "sha256": "a398d071c7cdfe12a83078930d5d64d4726c7e48f1bfd596464abf8c1c4930c2"
+  },
+  "train_data.json": {
+    "bytes": 1128741,
+    "sha256": "6e43f3848c7e92da4c7345d6dd9bd4e79a17bf054246fc646ebd8e538ed1e17b"
+  },
+  "train_data.npz": {
+    "bytes": 1278188,
+    "sha256": "c2ba3b449a44a0eff5b54419a705905e10390f757fd45c6e5c2adb7e0b31f052"
+  },
+  "train_controllers.pkl": {
+    "bytes": 4733173,
+    "sha256": "ac716998b06eccec33f011897cc38779a311048ac0464662387af93e281e3430"
+  },
+  "train_students.npz": {
+    "bytes": 911391,
+    "sha256": "a7c8dc7595844166705f875e89c83c0c8cdb1dfe4389c656b45968845f8c0fb5"
+  },
+  "validation_data.json": {
+    "bytes": 380216,
+    "sha256": "a184f49c5c4f15cf98d891fe5cfc309d773752abc6817b74690ab18e621adaae"
+  },
+  "validation_data.npz": {
+    "bytes": 426080,
+    "sha256": "0070d653030c86762f684f8457598e1ba3b6081da0b9db41174abf531d192f12"
+  },
+  "validation_controllers.pkl": {
+    "bytes": 1579261,
+    "sha256": "072302ac91e15843277b741d502bd7fcbb12b98df68268826808df383f87cf78"
+  },
+  "validation_students.npz": {
+    "bytes": 303663,
+    "sha256": "57bc8eba41e6e9a96ea1bb6823f9cfcff00914a47b8f51aad70c07adebe84fd5"
+  }
+}

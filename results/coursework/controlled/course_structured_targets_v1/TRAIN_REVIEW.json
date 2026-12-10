@@ -1,0 +1,5 @@
+{
+  "train_sha256": "9e5b537d64aae89971950631feafd3c593b91ccfda4906778968a2d1d41b2f9a",
+  "review": "All 628 originally tied supported TRAIN pairs are separated by constraint components alone; 540 by future scalar. Reconstruction maximum error 2.22e-15. Gate passes. Scalar/progress pair rankings are mixed, so do not use future margin as a progress ranking oracle.",
+  "validation_started_after_this_review": true
+}

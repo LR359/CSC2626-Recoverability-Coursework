@@ -1,0 +1,19 @@
+{
+  "assigned": 1008,
+  "qualified": 1006,
+  "qualified_limiting_components": {
+    "envelope": 1000,
+    "clearance": 5,
+    "contact": 1
+  },
+  "supported": 533,
+  "supported_limiting_components": {
+    "envelope": 533
+  },
+  "inputs": {
+    "reports/course_post_action_learning_v1/train_data.json": "6e43f3848c7e92da4c7345d6dd9bd4e79a17bf054246fc646ebd8e538ed1e17b",
+    "reports/course_post_action_learning_v1/validation_data.json": "a184f49c5c4f15cf98d891fe5cfc309d773752abc6817b74690ab18e621adaae",
+    "reports/course_post_action_learning_v1/confirmation_data.json": "33a84695d0f000c18ef0b8ac73fa80a51aca2d8f255d96aeb8f88878bcf231dc"
+  },
+  "scope": "Read-only reproduction of the review component counts. Dictionary-order ties are retained; minimum component does not identify crash causality."
+}

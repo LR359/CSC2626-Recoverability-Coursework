@@ -1,0 +1,21 @@
+step,source,stage,unit,count,excluded_or_note,computed_from
+F1,teammate_rcx,run folders in the delivery index (summary/carla_runs.csv),run folder,24712,,raw_index_audit.json accounting.index_rows
+F2,teammate_rcx,run rows in runs.jsonl.gz,run row,24712,every index row becomes a row (superseded and INVALID kept),runs_compact.csv
+F3,teammate_rcx,current runs (index current == True),run,21577,"3135 superseded (a later batch replaces them, mostly longer pre-roll)",runs_compact.csv superseded
+F4,teammate_rcx,"current, label not INVALID (default set)",run,21471,106 current INVALID (scene did not match its declared setup),runs_compact.csv label
+F5,teammate_rcx,"current, not INVALID, table reaches the decision point",run,20947,524 ended before the decision point (check ended_before_decision; validity invalid),runs_compact.csv checks
+F6,teammate_rcx,runs with a model-ready sequence,run,20947,sequence errors listed in manifest.json sequence_errors,runs_compact.csv has_sequence
+F7,teammate_rcx,current runs with validity valid,run,20947,superseded rows are not re-checked and keep validity valid; only current rows are counted here,runs_compact.csv validity
+F8,teammate_rcx,"runs listed in a recovery profile (current, not ended before the decision)",run,21053,INVALID current runs are listed but give no margin,profiles.jsonl entries.run_ids
+F9,teammate_rcx,"profile runs that give a margin (valid, numeric margin)",run,20947,,profiles.jsonl + runs_compact.csv
+F10,teammate_rcx,histories of current runs,history,970,32 hold only runs that ended before the decision point (no profile),runs_compact.csv history_id
+F11,teammate_rcx,histories with a recovery profile,history,938,,profiles.jsonl
+F12,teammate_rcx,profile entries (history x policy),entry,9116,,profiles.jsonl entries
+F12a,teammate_rcx,entries supported,entry,2634,,entries.status
+F12b,teammate_rcx,entries refuted,entry,5277,,entries.status
+F12c,teammate_rcx,entries unresolved,entry,1205,,entries.status
+G1,fred_scenariorunner,run rows,run,5351,,runs_compact.csv
+G2,fred_scenariorunner,current runs,run,2993,superseded records of earlier sessions,runs_compact.csv
+G3,fred_scenariorunner,default set,run,2977,,runs_compact.csv in_default_set
+G4,fred_scenariorunner,runs with a sequence,run,0,the records store no per-tick data,runs_compact.csv
+G5,fred_scenariorunner,histories with a profile,history,316,,profiles.jsonl

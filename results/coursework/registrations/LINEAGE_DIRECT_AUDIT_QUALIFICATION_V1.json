@@ -1,0 +1,61 @@
+{
+  "status": "PASS_FIVE_TESTS_AND_SIX_ACTUAL_TRAIN_CONTROL_RECONSTRUCTIONS",
+  "tests_stdout": ".....                                                                    [100%]\n5 passed in 0.98s\n",
+  "tests_stderr": "",
+  "returncode": 0,
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_audit_queue_v1.py": "9f1b888beea0e74c15c9d52afac2b3a3b0cbfbc260f734d3225a8cd8fdb9034a",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/verify_lineage_direct_results_v1.py": "009d156cdd33f3c98c1155b92790273e957016b17a8c5c8c28076098c99e90ea",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_mission22_lineage_direct_audit.py": "d316eb0c0b53bccc61de18ed5e7b7cf5c44fa123c3541957e1332c47801a3255",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/common.py": "dcd7606f48e4dadaeb7d6d6b5495d0b322ccad72db3ecac30281c4fe8e28bae8",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/native_baselines.py": "a100a8de108a6660aa99979909ce93e573277536bf6b2ae89fa52d72524ecf43",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_study_v1.py": "3471219550958ba1535fcf2631c6b9f5a6e2c9428a921cd690018a9a36e3ce5b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_DIRECT_EVALUATION_REGISTRATION_V1.json": "e5674a3570cfeda9e37744af16817c7545fdbffda44e28593c79f733bfd03eaf",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_DIRECT_ARCHIVE_REGISTRATION_V1.json": "6fe72119e718db41c6ea4f85dc5dbb709afe3b5ebc185dc475c29969b0092135",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_BASELINES_VERIFICATION_V1.json": "c7d47c4b9d48487c303d7ae2f0e617dedb68840ee4c46ed862ecb2b2fa9cc889",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/TRAINING.json": "7a3c128b21479f6541adbedacef7d7b52613be7424165067a7914de18499930c",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/DATA_RECEIPT.json": "e372c89bea66c4607eae3987ecf79d1f50eb6b0a5398a2164881628d4f812581",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/data.npz": "8958d7b81ed45d215f164134b4258d4aa06dd07a3756e96f875ffc2b82933c0e",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/rows.json": "761ea0141c15c4e13db49066a262559c71f29700882932c8f9b14db290c25306"
+  },
+  "training_controls": {
+    "extra_trees": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "4c199b0ca1466fc893f0701e44d81e6f8d6a9fafbe62cea2407ef25d763dafd5",
+      "native_and_refutation_metrics_match": true
+    },
+    "policy_trees": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "f9c0575279b2cffc342c3d506347001f30a6e421937028c484a0885745e9d89a",
+      "native_and_refutation_metrics_match": true
+    },
+    "boosted_trees": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "d96a05d54957ff05a0b9a83efe3850f539f8cd6102b000cdbc1a81097b645536",
+      "native_and_refutation_metrics_match": true
+    },
+    "nearest": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "04300ad31a4284dc77820c065fc2837a0fccd89150ee3871834fd0f3679bb9ad",
+      "native_and_refutation_metrics_match": true
+    },
+    "program_mean": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "d38c11933dafdfb7cf9a9e991aafec3dfe98f991535de731d32d57ed024db5ca",
+      "native_and_refutation_metrics_match": true
+    },
+    "constant": {
+      "training_candidates": 4484,
+      "known_numerical_entries": 3303,
+      "model_sha256": "cd85bb48a4a767b1bcaee6b1991d509f4eefab18a4458e0260f29c32454b7665",
+      "native_and_refutation_metrics_match": true
+    }
+  },
+  "repaired_held_predictions_accessed": false,
+  "scientific_fit_credit": 0
+}

@@ -1,0 +1,27 @@
+{
+  "offline_source_outcomes_reconstructed": 432,
+  "maximum_component_error": 3.552713678800501e-15,
+  "fresh_executions": 288,
+  "exact_replayed_controller_ticks": 403200,
+  "qualified_fresh_outcomes": 287,
+  "unknown_fresh_outcomes": 1,
+  "registered_sources_unchanged": true,
+  "tests_passed": 28,
+  "visual_review": "All four scientific figures inspected; one footer clarified regret coverage.",
+  "information_gate": "GO_FRESH_HEADROOM_PILOT",
+  "learning_gate": "NO_GO_FOR_LEARNING_ON_THIS_PANEL",
+  "conditional_learning_and_student_stages_executed": false,
+  "owned_simulators_stopped": true,
+  "files": {
+    "reports/course_structured_targets_v1/RESULTS.json": "0ac9b3083f3009fa44d323d5c6e25f13546c4500bea15016f5ab8e9065bec277",
+    "reports/course_structured_targets_v1/COMPONENT_CONTROL.json": "d78b1d50828eb18506eeec7f176855f1ae8bac4a1c5ea154c3f6179c2d6b1d34",
+    "reports/course_structured_targets_v1/INTERPRETATION.md": "c33bcc8908598120020728952e1b4c8d1dbb415129f1bc2fe2bf5d2d41abb50e",
+    "reports/course_structured_targets_v1/NEXT_STEP.md": "71c26e3301997070e7c1bfa2daa21aa32a45ada9c928e941c47eea38a356dc1d",
+    "reports/course_structured_targets_v1/TARGET_INFORMATION.png": "2ae8874d8fba98784b56e427a8b29a4830ea6333b83aee854fe82385646ca8b9",
+    "reports/course_structured_targets_v1/HEADROOM.png": "af978e668b04d808fcb274398b91f8255429f4379c7ee2ca10a39dac03d7259a",
+    "reports/course_structured_targets_v1/PROFILES.png": "66da21b4ad51a8593b36cca9a227cb9a820743f88d856a1d63263f633d4a2840",
+    "reports/course_structured_targets_v1/TIMING_SUPPORT.png": "b82f0c2595bbe941d06e72753af3166d614fdb7052bcf8e50a399b551cd04d6b",
+    "reports/course_structured_headroom_v1/RESULTS.json": "ffa8ebd8decbab2f7509de7cc96e5c0545360be4c4ae7bccf90d2d42f77fad3d",
+    "reports/course_structured_headroom_v1/UNRESOLVED_AUDIT.json": "694c3d5e2c493a095b99b6d2e404b03c106427a72e26e3e0d51701ee0d9a4abf"
+  }
+}

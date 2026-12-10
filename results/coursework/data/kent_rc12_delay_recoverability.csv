@@ -1,0 +1,9 @@
+delay_s,scenes,recoverable
+0.0,160,65
+0.3,160,54
+0.6,160,51
+0.9,160,40
+1.2,160,37
+1.5,160,32
+
+# scene patterns over the delays: {"lost after some delay (monotone)": 32, "recoverable at every delay": 32, "unrecoverable at every delay": 92, "non-monotone (recovers again at a longer delay)": 4}

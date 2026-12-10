@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "created_utc": "2026-11-17T21:27:36.162284+00:00",
+  "scope": "Prospective design, not completed student training or physical evaluation.",
+  "world_protocol_sha256": "cb41f313ccd6d78294c66c158ba1cba9e8b80286a45e4ae1ecb1ef6bec3e1c96",
+  "world_registration_sha256": "50d86fe501270eac93f305472f5ba8a6516503ed17c94d819e3680df022dc008",
+  "arms": [
+    {
+      "id": "equal_label_causal",
+      "world_arm": "equal_label",
+      "future_mode": "policy_driven"
+    },
+    {
+      "id": "full_causal",
+      "world_arm": "full",
+      "future_mode": "policy_driven"
+    },
+    {
+      "id": "full_no_propagation",
+      "world_arm": "full",
+      "future_mode": "no_propagation"
+    }
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "reference_student": "Separate exhaustive-reference teaching ceiling; not a budget-matched causal arm.",
+  "library": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    }
+  ],
+  "plans": [
+    "cue/B_g06",
+    "cue/B",
+    "cue/R_d16",
+    "cue/R",
+    "cue/BR_s02_d18",
+    "cue/BR",
+    "BR/h0.5/B_g06",
+    "BR/h0.5/B",
+    "BR/h0.5/R_d16",
+    "BR/h0.5/R",
+    "BR/h0.5/BR_s02_d18",
+    "BR/h0.5/BR",
+    "BR/h1.0/B_g06",
+    "BR/h1.0/B",
+    "BR/h1.0/R_d16",
+    "BR/h1.0/R",
+    "BR/h1.0/BR_s02_d18",
+    "BR/h1.0/BR",
+    "BR/h2.0/B_g06",
+    "BR/h2.0/B",
+    "BR/h2.0/R_d16",
+    "BR/h2.0/R",
+    "BR/h2.0/BR_s02_d18",
+    "BR/h2.0/BR"
+  ],
+  "teacher": {
+    "check_budget": 3,
+    "fallback": "cue/B",
+    "ranking": "Model margins only; future plans use the named imagined/no-propagation mode. Never actual successor history for cue-time future ranking.",
+    "checking": "Two highest-ranked non-fallback plans plus reserved fallback, all charged. Only resolved nonnegative-margin independently checked plans eligible.",
+    "selection": "Maximum measured progress among eligible checked plans; within 0.1 m choose braking first, then lexical plan ID.",
+    "no_supported": "No positive training target. Record coverage; runtime emits a fixed braking command only as explicit no-support fallback, not a certified supported action.",
+    "cost": "Retrospective lookup; report queries and physical evidence cost, never claim measured online search savings."
+  },
+  "student": {
+    "input": "100 public features: existing 99 observation/history features plus latched activation. No scenario ID, privileged state, teacher outcome or future observation.",
+    "architecture": "Linear(100,64), tanh, single-layer GRU(64), categorical linear head over 24 plans.",
+    "objective": "Cross entropy on one checked supported target. Unchecked/unknown outcomes are never negative safety labels; plan-class CE is a teaching objective, not calibrated option safety.",
+    "cadence_s": 0.1,
+    "forced_cue_update": true,
+    "seed_pairing": "Student seed matches world-model seed across all three arms.",
+    "optimizer": "Adam",
+    "learning_rate": 0.002,
+    "updates": 600,
+    "batch": "All eligible TRAIN contexts per update, same seed and update budget across arms.",
+    "validation_every": 50,
+    "selection": "Lowest validation CE against common exhaustive supported maximum-progress reference targets; earliest tie. Equal context weights, no test selection.",
+    "authority": "One high-level commitment at the original cue. Each component policy retains closed-loop physical feedback and a timed continuation starts a fresh relative controller. Original 0.65s delay, pending queue and 28s horizon retained.",
+    "export_gate": "CPU NumPy versus torch probabilities max absolute error <1e-5 and identical selected plan; full request/queue/tracker replay before physical evaluation."
+  },
+  "development_groups": [
+    {
+      "id": "s2pt00_occupied",
+      "base_group": "s2pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt00_open",
+      "base_group": "s2pt00",
+      "split": "train",
+      "ego_speed_kmh": 99.12,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt01_occupied",
+      "base_group": "s2pt01",
+      "split": "train",
+      "ego_speed_kmh": 99.42,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt01_open",
+      "base_group": "s2pt01",
+      "split": "train",
+      "ego_speed_kmh": 99.42,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt02_occupied",
+      "base_group": "s2pt02",
+      "split": "train",
+      "ego_speed_kmh": 99.72,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt02_open",
+      "base_group": "s2pt02",
+      "split": "train",
+      "ego_speed_kmh": 99.72,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt03_occupied",
+      "base_group": "s2pt03",
+      "split": "train",
+      "ego_speed_kmh": 100.12,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt03_open",
+      "base_group": "s2pt03",
+      "split": "train",
+      "ego_speed_kmh": 100.12,
+      "right_brake_phase_s": 0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt04_occupied",
+      "base_group": "s2pt04",
+      "split": "train",
+      "ego_speed_kmh": 100.42,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt04_open",
+      "base_group": "s2pt04",
+      "split": "train",
+      "ego_speed_kmh": 100.42,
+      "right_brake_phase_s": -0.12,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pt05_occupied",
+      "base_group": "s2pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pt05_open",
+      "base_group": "s2pt05",
+      "split": "train",
+      "ego_speed_kmh": 100.82,
+      "right_brake_phase_s": 0.0,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pv00_occupied",
+      "base_group": "s2pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pv00_open",
+      "base_group": "s2pv00",
+      "split": "validation",
+      "ego_speed_kmh": 99.57,
+      "right_brake_phase_s": -0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "s2pv01_occupied",
+      "base_group": "s2pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "s2pv01_open",
+      "base_group": "s2pv01",
+      "split": "validation",
+      "ego_speed_kmh": 100.57,
+      "right_brake_phase_s": 0.06,
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "test_groups": [
+    {
+      "id": "student_cf00_occupied",
+      "base_group": "student_cf00",
+      "ego_speed_kmh": 98.91,
+      "right_brake_phase_s": -0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf00_open",
+      "base_group": "student_cf00",
+      "ego_speed_kmh": 98.91,
+      "right_brake_phase_s": -0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "student_cf01_occupied",
+      "base_group": "student_cf01",
+      "ego_speed_kmh": 99.31,
+      "right_brake_phase_s": 0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf01_open",
+      "base_group": "student_cf01",
+      "ego_speed_kmh": 99.31,
+      "right_brake_phase_s": 0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "student_cf02_occupied",
+      "base_group": "student_cf02",
+      "ego_speed_kmh": 99.71,
+      "right_brake_phase_s": -0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf02_open",
+      "base_group": "student_cf02",
+      "ego_speed_kmh": 99.71,
+      "right_brake_phase_s": -0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "student_cf03_occupied",
+      "base_group": "student_cf03",
+      "ego_speed_kmh": 100.11,
+      "right_brake_phase_s": 0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf03_open",
+      "base_group": "student_cf03",
+      "ego_speed_kmh": 100.11,
+      "right_brake_phase_s": 0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "student_cf04_occupied",
+      "base_group": "student_cf04",
+      "ego_speed_kmh": 100.51,
+      "right_brake_phase_s": -0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf04_open",
+      "base_group": "student_cf04",
+      "ego_speed_kmh": 100.51,
+      "right_brake_phase_s": -0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    },
+    {
+      "id": "student_cf05_occupied",
+      "base_group": "student_cf05",
+      "ego_speed_kmh": 100.91,
+      "right_brake_phase_s": 0.03,
+      "corridor": "occupied",
+      "right_rear_delta_m": 0.0,
+      "right_lead_delta_m": 0.0
+    },
+    {
+      "id": "student_cf05_open",
+      "base_group": "student_cf05",
+      "ego_speed_kmh": 100.91,
+      "right_brake_phase_s": 0.03,
+      "corridor": "open",
+      "right_rear_delta_m": -35.0,
+      "right_lead_delta_m": 20.0
+    }
+  ],
+  "test_execution": {
+    "students": 12,
+    "contexts": 12,
+    "student_runs": 144,
+    "always_brake_runs": 12,
+    "frozen_before_test": true,
+    "selection": "No per-model winning-seed selection; report all three seeds.",
+    "raw_filtered": "Primary executions use identical low-level physical controller projection in every arm. No oracle high-level runtime filter. Raw candidate classifications versus checked teacher outcomes are reported separately; not claimed as unfiltered physical execution."
+  },
+  "aggregation": {
+    "rounds": 1,
+    "scope": "Separate matched two-decision extension, so genuinely new successor states can affect deployed decisions. It does not retroactively turn the committed-plan experiment into replanning.",
+    "architecture": "Same 100-feature encoder/GRU, initial 24-plan head plus separate six-continuation head.",
+    "authority": "Both pre-aggregation and post-aggregation agents make the cue commitment and exactly one observed-successor decision at cue+1.0s; later scheduled switches are cancelled at that decision. Fresh relative continuation controller, original queue/delay/horizon retained.",
+    "baseline_training": "Train the initial head on the declared cue teacher targets and the successor head on TRAIN BR-prefix 1.0s teacher targets; matched 600 updates and common validation selection.",
+    "acquisition": "All nine non-oracle baseline students execute each of the 12 TRAIN contexts. Retain every assigned learner trajectory, including early failure/unknown. Replay its exact prefix up to 1.0s for independent continuation checks.",
+    "continuation_library": [
+      "B_g06",
+      "B",
+      "R_d16",
+      "R",
+      "BR_s02_d18",
+      "BR"
+    ],
+    "check_budget": 3,
+    "fallback": "B",
+    "successor_ranking": "Current observed-history margin head for the six immediate continuations at the new state; no actual future suffix information. Same checked-progress rule. Use all three arms as declared, without selecting the best world model.",
+    "validity": "Labels preserve original prefix violations and original terminal horizon. Require prefix/history/queue match; invalid or no-support states remain explicit unknown/no-positive targets.",
+    "correction": "Each arm aggregates its own learner-state checked targets. Train fresh paired seeds on original plus new targets, 50/50 loss weighting by dataset source where both are nonempty; no preferential failed-state selection.",
+    "updates": 600,
+    "selection": "Same predeclared validation set and CE rule; no new test tuning.",
+    "evaluation": "Execute all nine pre-aggregation and nine post-aggregation students on the same 12 fresh held-out contexts, identical two-decision authority. 216 assigned executions; seed/group-paired differences.",
+    "required_new_runtime": "The existing single-commitment interface does not implement this extension. Freeze its implementation and pass synthetic switch/queue and physical replay gates before acquisition."
+  },
+  "reporting": {
+    "primary": [
+      "assigned/qualified/unresolved/contact/support counts",
+      "progress among supported qualified episodes plus coverage",
+      "teacher proposal support and target disagreement before student training",
+      "checks and wall time",
+      "paired per-seed and base-group differences"
+    ],
+    "uncertainty": "2000 paired independent-base-group bootstrap samples, seed 2026; average model seeds within each group; no sibling pseudoreplication.",
+    "boundaries": "One motorway family, finite controller library, retrospective checking. No general safety guarantee or stochastic-belief-model claim."
+  },
+  "stopping": "Complete predeclared comparisons even for null effects. Preserve failed attempts; source/processing changes require versioned amendments. Do not adapt plan library or test groups to a winning model."
+}

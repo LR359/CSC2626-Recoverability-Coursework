@@ -1,0 +1,209 @@
+{
+  "scope": "Original 20-fit direct archive cohort used throughout this report; no new fits",
+  "registration": {
+    "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/DIRECT_ARCHIVE_REGISTRATION_V1.json",
+    "sha256": "50cfc7edbca1df10bd2fed49c2b4df19b83cb4edf4254a0fdab0a8fa96d84293"
+  },
+  "campaign": {
+    "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/DIRECT_ARCHIVE_CAMPAIGN_V1.json",
+    "sha256": "4e1fb8cafe6a435510004c23f2667fab79c9747828b4e5d498913fbe13ba1f4b",
+    "started_unix": 1796458186.226238,
+    "finished_unix": 1796468725.1617336
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5090, 450.00 W, 55.94 W, 965 MiB, 21 %",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "timing_definition": "Sum the final elapsed_invocation_seconds at pass 30 and at pass 100. The counter resets for the 70-pass extension. Includes optimization and validation, and preceding checkpoint overhead; excludes initialization before the counters and final checkpoint/evaluation after them.",
+  "fits": [
+    {
+      "arm": "C",
+      "seed": 101,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/C_101/FIT.json",
+      "sha256": "4936427ea24669bbca77b4694c83cc1cbf29c976f0bf0b33788c4154a2cc1b1f",
+      "initial_30_pass_seconds": 42.294394364987966,
+      "extension_70_pass_seconds": 196.18417293499806,
+      "logged_fit_seconds": 238.47856729998603
+    },
+    {
+      "arm": "C",
+      "seed": 11,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/C_11/FIT.json",
+      "sha256": "38d5664dea0a127c2e9fbbd004ac270e48a51fb11900e0d600dcc01a4b8503ef",
+      "initial_30_pass_seconds": 51.86604524200084,
+      "extension_70_pass_seconds": 117.51259104299243,
+      "logged_fit_seconds": 169.37863628499326
+    },
+    {
+      "arm": "C",
+      "seed": 23,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/C_23/FIT.json",
+      "sha256": "bcf43f6cbb84374963698557cdca63cbf3639e55ea23803a586b59e7ae7ea706",
+      "initial_30_pass_seconds": 42.05688478401862,
+      "extension_70_pass_seconds": 188.74895431799814,
+      "logged_fit_seconds": 230.80583910201676
+    },
+    {
+      "arm": "C",
+      "seed": 47,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/C_47/FIT.json",
+      "sha256": "20b772e35f53993005cc2f166e1363bacfafbceac9bc8d1976e60e2b9ab73cb5",
+      "initial_30_pass_seconds": 61.36693792900769,
+      "extension_70_pass_seconds": 200.53488432298764,
+      "logged_fit_seconds": 261.9018222519953
+    },
+    {
+      "arm": "C",
+      "seed": 71,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/C_71/FIT.json",
+      "sha256": "2de74d787ebb80be2c98dcabbdf40af9d499637638bca03da12b8c65f65ed804",
+      "initial_30_pass_seconds": 53.052087513991864,
+      "extension_70_pass_seconds": 120.46078772097826,
+      "logged_fit_seconds": 173.51287523497012
+    },
+    {
+      "arm": "G",
+      "seed": 101,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/G_101/FIT.json",
+      "sha256": "3eb3f31e1ccf416dcfa499b2fa8e3929c9e3c06424f53f3a7f40e4e75533eed0",
+      "initial_30_pass_seconds": 197.78469462800422,
+      "extension_70_pass_seconds": 460.7541773750272,
+      "logged_fit_seconds": 658.5388720030314
+    },
+    {
+      "arm": "G",
+      "seed": 11,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/G_11/FIT.json",
+      "sha256": "4bdc02d956fa1781918b35411614a9892e16ddc8dda56808013155f39175942b",
+      "initial_30_pass_seconds": 195.8260609600111,
+      "extension_70_pass_seconds": 462.57009527800255,
+      "logged_fit_seconds": 658.3961562380136
+    },
+    {
+      "arm": "G",
+      "seed": 23,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/G_23/FIT.json",
+      "sha256": "65799755ffbda5d048535e2b21c50bed150812b8f8574e4768f2bbce5caaaf71",
+      "initial_30_pass_seconds": 227.61802240501856,
+      "extension_70_pass_seconds": 753.1066033009847,
+      "logged_fit_seconds": 980.7246257060033
+    },
+    {
+      "arm": "G",
+      "seed": 47,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/G_47/FIT.json",
+      "sha256": "15e4a0ba03da1d9e67eeddc0ed3bc5c4455fa8bef701661355bf8637dd475162",
+      "initial_30_pass_seconds": 197.1006045130198,
+      "extension_70_pass_seconds": 900.1623080570134,
+      "logged_fit_seconds": 1097.2629125700332
+    },
+    {
+      "arm": "G",
+      "seed": 71,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/G_71/FIT.json",
+      "sha256": "f50700225be8ad23419384d25eb5da316257a91aee009d2daf4f9ca467f9d63e",
+      "initial_30_pass_seconds": 195.49471637699753,
+      "extension_70_pass_seconds": 875.5188689350034,
+      "logged_fit_seconds": 1071.013585312001
+    },
+    {
+      "arm": "L",
+      "seed": 101,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/L_101/FIT.json",
+      "sha256": "37be749911b58bcbc1abf03d495bdd5b40b0e5d9e16a32b5fbdb777e8d7f3c30",
+      "initial_30_pass_seconds": 35.06733679299941,
+      "extension_70_pass_seconds": 147.47792615898652,
+      "logged_fit_seconds": 182.54526295198593
+    },
+    {
+      "arm": "L",
+      "seed": 11,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/L_11/FIT.json",
+      "sha256": "e0460682ffd980dee7510955c5612071cb00dab3051841a0ca8698bbed6353d7",
+      "initial_30_pass_seconds": 35.19367463400704,
+      "extension_70_pass_seconds": 92.72582459199475,
+      "logged_fit_seconds": 127.91949922600179
+    },
+    {
+      "arm": "L",
+      "seed": 23,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/L_23/FIT.json",
+      "sha256": "75ea2c6f7e29a6692149350921029db44a7a13e86611e1ff4f7f333fbbe0d072",
+      "initial_30_pass_seconds": 34.602537339000264,
+      "extension_70_pass_seconds": 166.5177739810024,
+      "logged_fit_seconds": 201.12031132000266
+    },
+    {
+      "arm": "L",
+      "seed": 47,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/L_47/FIT.json",
+      "sha256": "f77a4bfaa5d313cfb461b2ecb509dcbbc1e62205c424e4f0235ddf3c898421e8",
+      "initial_30_pass_seconds": 34.32819512998685,
+      "extension_70_pass_seconds": 150.82935298400116,
+      "logged_fit_seconds": 185.157548113988
+    },
+    {
+      "arm": "L",
+      "seed": 71,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/L_71/FIT.json",
+      "sha256": "585d5489be0435bf75aa44de48f74cf409660d2013adc7d6e9d21d10625975a2",
+      "initial_30_pass_seconds": 39.6413378760044,
+      "extension_70_pass_seconds": 89.43845967200468,
+      "logged_fit_seconds": 129.07979754800908
+    },
+    {
+      "arm": "T",
+      "seed": 101,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/T_101/FIT.json",
+      "sha256": "93a80ff3fa96e6f996aeb0fd65a11c76399590ffdf280032e47381ea0656cd30",
+      "initial_30_pass_seconds": 195.08759127598023,
+      "extension_70_pass_seconds": 465.6806885760161,
+      "logged_fit_seconds": 660.7682798519963
+    },
+    {
+      "arm": "T",
+      "seed": 11,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/T_11/FIT.json",
+      "sha256": "ad0fad93e0543831fd98db8b4e82f4aa778b5ef65f66ed6f2525fc87cfb297a9",
+      "initial_30_pass_seconds": 194.4639865270001,
+      "extension_70_pass_seconds": 460.300217794982,
+      "logged_fit_seconds": 654.7642043219821
+    },
+    {
+      "arm": "T",
+      "seed": 23,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/T_23/FIT.json",
+      "sha256": "dc220e737455af640f2ad3166ef196d9ad0aa9a6fadfbe26756918b03d4d6b53",
+      "initial_30_pass_seconds": 194.8161096739932,
+      "extension_70_pass_seconds": 892.3516581220028,
+      "logged_fit_seconds": 1087.167767795996
+    },
+    {
+      "arm": "T",
+      "seed": 47,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/T_47/FIT.json",
+      "sha256": "e3112671a23cb63b129c8e2dcdced3b842713ba691c1cd08c8fbd83300dcb0d1",
+      "initial_30_pass_seconds": 194.1166297860036,
+      "extension_70_pass_seconds": 893.7214265299845,
+      "logged_fit_seconds": 1087.838056315988
+    },
+    {
+      "arm": "T",
+      "seed": 71,
+      "source": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/direct_archive_v1/fits/T_71/FIT.json",
+      "sha256": "efea4766340842de7c6f291f0d47457a373a3a6b52f1654923b1128426e17682",
+      "initial_30_pass_seconds": 194.09278835100122,
+      "extension_70_pass_seconds": 459.1766069029982,
+      "logged_fit_seconds": 653.2693952539994
+    }
+  ],
+  "mean_logged_seconds_by_arm": {
+    "G": 893.1872303658165,
+    "T": 828.7615407079924,
+    "L": 165.1644838319975,
+    "C": 214.8155480347923
+  },
+  "total_logged_seconds": 10509.644014702993,
+  "campaign_elapsed_seconds": 10538.935495615005
+}

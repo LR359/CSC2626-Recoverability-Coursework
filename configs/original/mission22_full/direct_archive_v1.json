@@ -1,0 +1,22 @@
+{
+  "study": "core_architectures_direct_archive_v1",
+  "arms": ["G", "T", "L", "C"],
+  "seeds": [11, 23, 47, 71, 101],
+  "context_s": 4,
+  "target_parameters": 8000000,
+  "batch_size": 256,
+  "evaluation_batch_size": 64,
+  "initial_joint_equivalent_passes": 30,
+  "maximum_joint_equivalent_passes": 100,
+  "trajectory_anchor_to_profile_exposure_ratio": 8,
+  "representation_pretraining": "None: these four arms are direct supervised predictors, not dynamics models.",
+  "sampling": "Same seed-specific draws for all arms; engine/case/component/profile balanced; family/program balanced inside each profile.",
+  "optimizer": {"name": "AdamW", "lr": 0.0003, "minimum_lr": 0.00003, "weight_decay": 0.01, "clip_norm": 5, "warmup_fraction_initial_budget": 0.05},
+  "loss": {"margin_gaussian_nll": 1, "incomplete_upper_bound_hinge_squared": 1, "component_huber": 1, "predicate_bce": 1, "ranking_softplus": 0.25, "ranking_minimum_target_gap": 0.06},
+  "precision": "BF16 forward; FP32 loss/reductions and evaluation tensors; TF32 eligible under high matmul precision. No power-cap change.",
+  "validation": {"interval_equivalent_passes": 1, "selection": "minimum complete-margin component-equal MAE; earliest exact tie", "test_access": "Only after all 20 fits finish the common budget and final checkpoint hashes are frozen."},
+  "extension": {"decision": "If any arm has median paired relative improvement >= 0.01 across five seeds comparing best validation at passes 25-27 versus 28-30, extend all 20 fits to 100 equivalent passes.", "later_learning_rate": 0.00003, "maximum_extensions": 1},
+  "evaluation": {"admission_threshold": 0.03, "incomplete_refutation_threshold": -0.03, "prediction_reload_tolerance": 0, "interval_bootstrap_draws": 2000, "bootstrap_seed": 2203, "primary": "Retrospective native-profile component-equal MAE", "additional": "All candidate support/refutation/unknown, false admissions, supported retention, top selection, incomplete-bound violations, per-case and engine results, predictive uncertainty and exact counts."},
+  "scope": "20 of 45 core architecture fits and 20 of 297 planned substantive fits. Initial-query native archive only; not physical qualification, fresh confirmation, policy transfer or proposal objective attribution.",
+  "abort": "Nonfinite optimization or input/source/hash drift stops the affected job, retains evidence and requires an explicit amendment. Never count a failed fit as completed."
+}

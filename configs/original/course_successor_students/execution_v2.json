@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "parent_protocol_sha256": "bc1b8289c06377d42af1d41ac0e7567e60d24b040236991fb48237a446a0ec51",
+  "created_utc": "2026-11-18T12:41:35.459054+00:00",
+  "reason": "The common exhaustive-reference validation target differs from every budgeted teacher on all four validation contexts. Original selection chose update zero in all nine budgeted arms. Preserve these diagnostic fits. Before any student test execution, replace selection with the fixed 600-update endpoint for every arm and phase.",
+  "checkpoint": "Exactly update 600, no validation or test checkpoint selection. Validation CE to both own teacher and exhaustive reference is diagnostic only.",
+  "unchanged": "Teacher arms, 24 plans, data splits, seeds, architecture, optimizer, 600-update budget, test contexts, checking budget and matched two-decision aggregation authority.",
+  "applies_to": [
+    "core",
+    "pre",
+    "post"
+  ],
+  "original_fits": {
+    "reports/course_successor_students_v1/models/equal_label_causal_seed17/TRAINING_SUMMARY.json": "0b6fc07e363d95f7c21bd4a34737b54817055dcdc8af59a0241eb375a0552ac9",
+    "reports/course_successor_students_v1/models/equal_label_causal_seed29/TRAINING_SUMMARY.json": "56164fcbcbaf4b468c46604a09f1f096890abaf2aa08d2760124681463f4c7ae",
+    "reports/course_successor_students_v1/models/equal_label_causal_seed43/TRAINING_SUMMARY.json": "c37a8699b58be52b1cf4342a2e2d3a31f636e0c4c4d2d1f7cc165d6aa3368f94",
+    "reports/course_successor_students_v1/models/full_causal_seed17/TRAINING_SUMMARY.json": "934a175e60db5ba0c34177ccbe304a49382e0abcb391b2835ddcca20f28bc3e3",
+    "reports/course_successor_students_v1/models/full_causal_seed29/TRAINING_SUMMARY.json": "1b1f3470ae4a420156bb64dbac774eeb058d32638d086489bafd675554a079cb",
+    "reports/course_successor_students_v1/models/full_causal_seed43/TRAINING_SUMMARY.json": "6dd9b19b435ca7688430f4ef052352da20bd2dd0f213fc49a13578ab900d09a0",
+    "reports/course_successor_students_v1/models/full_no_propagation_seed17/TRAINING_SUMMARY.json": "51fbd589bda678f8244c09b27125f4bc542d1d70fa9ff1cbda6acaf07e75add2",
+    "reports/course_successor_students_v1/models/full_no_propagation_seed29/TRAINING_SUMMARY.json": "7ffcc7e98d974542648a5d76fcd1c9796a846cc2e59259541271dd1f48b5d790",
+    "reports/course_successor_students_v1/models/full_no_propagation_seed43/TRAINING_SUMMARY.json": "1a069325cf5f8167ba2295fa89aded3e605f3c0559f06b86ff0dc855530c88d5",
+    "reports/course_successor_students_v1/models/reference_seed17/TRAINING_SUMMARY.json": "2b6de1b7adaaa8a58c3c5de25f90e4b48e7d597971358d22709de7f6e04145f2",
+    "reports/course_successor_students_v1/models/reference_seed29/TRAINING_SUMMARY.json": "9cde54b40e9624f925dcf3c14b667ba6942c68d4f32cc878fadbde335b72a562",
+    "reports/course_successor_students_v1/models/reference_seed43/TRAINING_SUMMARY.json": "3225e4c1621dd038d5ff2c836f913cbf0e6e7cc48a3e78117ce78f8a6117c847"
+  },
+  "test_executions_at_amendment": 0,
+  "scope": "Prospective checkpoint-rule correction; original registered checkpoint comparison is superseded, not claimed complete."
+}

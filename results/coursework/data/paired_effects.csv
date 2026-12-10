@@ -1,0 +1,9 @@
+panel,comparison,mean,lower_95,upper_95
+Archive (retrospective),Transformer vs. policy only,-0.16781023986874902,-0.20107207274349864,-0.1347898806802942
+Archive (retrospective),Transformer vs. GRU,-0.031809844545429,-0.060106369976587866,-0.006967635189167398
+Archive (retrospective),Transformer vs. last observation,-0.02355850615444629,-0.04457209662496237,-0.0035072985456589614
+Archive (retrospective),Transformer vs. trees,0.008322344841246295,-0.017391781184303044,0.03351227191510753
+Motorway (fresh groups),Causal vs. CV/clock,-0.00369,-0.00461,-0.00269
+Motorway (fresh groups),Full vs. equal-label,0.0112,0.0092,0.01388
+Pedestrian (fresh groups),Stochastic vs. deterministic,-0.00871,-0.0147,-0.00279
+Pedestrian (fresh groups),Full vs. stochastic,0.00263,-0.00047,0.00547

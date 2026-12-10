@@ -1,0 +1,43 @@
+{
+  "protocol_sha256": "ac34fe4917893ff7cba630c483f9cd030ab12ce26c8041855bda7ac40a33a406",
+  "sources": {
+    "course_successor_students/core_data.py": "d44e52774498dccf0e2979972035bb6395b080a335c9bdf58f343296117d90eb",
+    "course_successor_students/core_model.py": "e7b8ec94a225b117d2b2eb2c7359d9735eddf2c2f1a09bc69871205d43e52f1b",
+    "course_successor_students/core_execute.py": "a3694380c3470e1c212f80f29b86b1de32a69c322ac652dc2f64b613afe1094d",
+    "course_successor_students/core_audit.py": "af7ae343e8ccd6b0594e52bafdfb1b5ede5df81187bd480efeb2a48d1afb3bb4",
+    "course_successor_students/train_fixed.py": "41719931d70009cbee0f6da10a68fdc9835007094b07b42ca5faf6f8647524c6",
+    "course_successor_students/physical_v2.py": "d0027d5d914637f568815e9e7ab0dfc1e50bd03b7c9b75fc3f595d476cc83474",
+    "course_successor_students/freeze_fixed.py": "ba7a626d5850cf8496b1231d77b849cbe685ae9c0b9ff1c5769cdfd7351bbb74",
+    "course_successor_students/extension_model.py": "b76d9c3483026b0815d93bbf041688986baa9fab7dc5ee91811be0b2c2afdf77",
+    "course_successor_students/two_decision.py": "eab7ea8f941a0f727858a47a65c21c8c6cde8ced43863e3499af9dfbe4277f7a",
+    "course_successor_students/extension_data.py": "1a9ae2fade31f1342c97056c2ecd6ea99ae9ff5a319adcfe4103a33444a49f05",
+    "course_successor_students/extension_gate.py": "da5e4ecb2ba7d4856c8f0857849987cb3ea5e2694d9c220f3a971b5e3c1432a6",
+    "course_successor_students/aggregation.py": "42895a2849a7d4df0e92c63e1f0d39f0e61d8fd4f98d071e950678da758f247e",
+    "tests/test_course_successor_students_core.py": "443e165f146ccb8d5df8d7d780603e3413a05eba77721c450e41ef3074f8186a",
+    "tests/test_course_successor_two_decision.py": "76d5778d0ed7b66efae1c737660eb9323494424aaec36b9b2e30edb0898c9051",
+    "tests/test_course_successor_aggregation.py": "3c3a34585e4bce1ab187954f1bac145d6fcea09942edbb5f84e2d09762531bc4",
+    "reports/course_successor_students_v1/CORE_DATASET.json": "b23d0efbcadbb80c1b4bf1b5bd379a37f37c1999b25b8ece219a128cba16c190",
+    "reports/course_successor_students_v1/core_histories.npz": "fe94fcbd72a1e905a35f6449fc41e3bdb3755195be747cc2ed5111ee39b9652e",
+    "reports/course_successor_students_v1/TEACHER_COMPARISON.json": "29896905e0fc605bae4e12b3bb5499f0999050bae4b9c97d26c8bf2c8b9c862b",
+    "reports/course_successor_students_v1/CORE_REPLAY_GATE.json": "6bd0d2e7b772366fe95b5ee18a564cac8317b20c844da8fc4249225b1aa88c9d",
+    "reports/course_successor_students_v1/EXTENSION_DATASET.json": "38a668a7d10c2d81ec82d9c421c97ae14f6ff8d4fc8ccae50071caf789854de5",
+    "reports/course_successor_students_v1/extension_histories.npz": "66b5d2bf498f7d06509f49887a906ff3faf40dc36705344fd242e9ddd8fecca0",
+    "reports/course_successor_students_v1/EXTENSION_REPLAY_GATE.json": "a5691addc779d00f5d0e0c24b148b28d36573f5d1d2f6965cad8ceaa09885c65",
+    "course_student_repair/common.py": "835768f3fb8df58387fa109951fef072702af2a974e1eb1b573c99932f5f05a4",
+    "course_student_repair/physical.py": "eb4ed750b9994c55b40322b0c266c7a404624e75a9717de83afa03dab35488ad",
+    "course_student_repair/register.py": "998b1b18829b911e343be20b9bb5943d0c5e925e352bb2f82e866c756b93daf2",
+    "reports/course_student_repair_v1/VALIDATION_ACQUISITION_JOBS.json": "987a2f14eafb053e4a9bc953245530dbe6f1cc7c79059495f5551ffad280953b"
+  },
+  "weights": {
+    "reports/course_successor_students_v1/models_pre_v2/equal_label_causal_seed17/student_numpy.npz": "3a336b18558861a9d9cbe00f3c05349862d68dc7171123ac29d98175392beffe",
+    "reports/course_successor_students_v1/models_pre_v2/equal_label_causal_seed29/student_numpy.npz": "75244e2142218db9842e2fd00c5099ff89254733006a8e558926fbb5b95bebff",
+    "reports/course_successor_students_v1/models_pre_v2/equal_label_causal_seed43/student_numpy.npz": "de09858da1ec8d3bb76f1415d00551e3917c831f09284de8c54e90d2da8e7d7e",
+    "reports/course_successor_students_v1/models_pre_v2/full_causal_seed17/student_numpy.npz": "3a336b18558861a9d9cbe00f3c05349862d68dc7171123ac29d98175392beffe",
+    "reports/course_successor_students_v1/models_pre_v2/full_causal_seed29/student_numpy.npz": "c3655cadee5e1897b49b3f3787d837e6af28eff38677f906d4b6ee61bbc3ac10",
+    "reports/course_successor_students_v1/models_pre_v2/full_causal_seed43/student_numpy.npz": "59bc8d65bc4a565a172c02ccf8b515f4f019f852b6e1e7c35b76be47804c9fbb",
+    "reports/course_successor_students_v1/models_pre_v2/full_no_propagation_seed17/student_numpy.npz": "3a336b18558861a9d9cbe00f3c05349862d68dc7171123ac29d98175392beffe",
+    "reports/course_successor_students_v1/models_pre_v2/full_no_propagation_seed29/student_numpy.npz": "b3b21225940259afcc26ec596d6e399cc3088c30178b2040465076363e678deb",
+    "reports/course_successor_students_v1/models_pre_v2/full_no_propagation_seed43/student_numpy.npz": "de09858da1ec8d3bb76f1415d00551e3917c831f09284de8c54e90d2da8e7d7e"
+  },
+  "reused_physical_behavior": "Frozen parent two-decision runner and replay; separate output paths and runtime ports 29910..29940."
+}

@@ -1,0 +1,13 @@
+{
+  "returncodes": {
+    "verification": 0,
+    "component_timing": 0,
+    "provenance_audit": 0,
+    "diagnostics": 0,
+    "observation_diagnostics": 0,
+    "probability_audit": 0,
+    "cost": 0
+  },
+  "all_commands_succeeded": true,
+  "finished_unix": 1795099688.367042
+}

@@ -1,0 +1,5 @@
+{
+  "candidates": "outputs/rc01/search/baseline/candidates.json",
+  "output": "outputs/new_rc01_physical",
+  "port": 2000
+}

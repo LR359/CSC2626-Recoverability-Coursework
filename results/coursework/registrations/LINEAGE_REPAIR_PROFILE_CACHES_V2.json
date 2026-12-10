@@ -1,0 +1,82 @@
+{
+  "status": "ALL_EIGHT_REPAIRED_PROFILE_CACHES_BUILT_READER_QUALIFICATION_PENDING",
+  "studies": [
+    {
+      "study": "archive",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 432,
+      "training_exact_entries": 3303,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "composition",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 432,
+      "training_exact_entries": 2858,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "family_lateral_escape",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 204,
+      "training_exact_entries": 1681,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "family_merge_interaction",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 364,
+      "training_exact_entries": 2754,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "family_narrow_overtake",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 403,
+      "training_exact_entries": 3068,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "family_occluded_vulnerable",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 353,
+      "training_exact_entries": 2530,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "family_stopping_squeeze",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 404,
+      "training_exact_entries": 3179,
+      "total_array_bytes": 583561332
+    },
+    {
+      "study": "policy_parameter",
+      "profiles": 934,
+      "candidate_entries": 9021,
+      "training_profiles": 406,
+      "training_exact_entries": 1727,
+      "total_array_bytes": 583561332
+    }
+  ],
+  "sources": {
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/archive/RECEIPT.json": "c31335120d9c68c15bd1a3cd5f8ce03c0ca25eb0721bd898f613693a702f9325",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/composition/RECEIPT.json": "b8bae59e967f20c89a2758a41e422522148b86b96716dcb64c99468348885723",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/family_lateral_escape/RECEIPT.json": "db9498e4e9549d683fd3cd614816358524bda85bbb11d686c13eccd0cb462ca7",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/family_merge_interaction/RECEIPT.json": "d15431c2d071720d922a10d0030cb09dba3fa40e6810acd44fd699c8b79a110a",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/family_narrow_overtake/RECEIPT.json": "cd8471ff2a0860e72186ad98e46b8ed6a7b33e5df9407d5553667d0910095be0",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/family_occluded_vulnerable/RECEIPT.json": "198b9589e635a4e312a8882ae911e860096e015f822ee8748acd11da7d7413e3",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/family_stopping_squeeze/RECEIPT.json": "8fd3a98d09b2c617a45e21cbefd75cd331cbc2480da8ceb81ac6c4bab94cfb38",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_repair_data_v1/profile_cache_v2/policy_parameter/RECEIPT.json": "4cc407c23f9aa9a0bf900e48b9eb8a6df6116861a665f2867236292b3caa2e0d"
+  },
+  "training_release": false,
+  "scientific_fit_credit": 0,
+  "hold_remains": true
+}

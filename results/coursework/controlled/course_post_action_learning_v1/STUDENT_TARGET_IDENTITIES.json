@@ -1,0 +1,116 @@
+{
+  "fits": 12,
+  "distinct_train_target_sets": 3,
+  "distinct_numpy_parameter_sets": 7,
+  "target_groups": {
+    "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca": [
+      "direct_conditioned_seed17",
+      "direct_conditioned_seed29",
+      "direct_conditioned_seed43",
+      "equal_label_causal_seed17",
+      "equal_label_causal_seed29",
+      "equal_label_causal_seed43",
+      "full_profile_causal_seed17",
+      "full_profile_causal_seed29"
+    ],
+    "7775e38ebc58bc88cc9a0c3bb197a1e420a17763bf997feb86088c6a8eb2e956": [
+      "fixed_train_shortlist_seed17",
+      "fixed_train_shortlist_seed29",
+      "fixed_train_shortlist_seed43"
+    ],
+    "9bcaccc836051c37d57250585df48dec6d3525643c2564258aa652547d0accce": [
+      "full_profile_causal_seed43"
+    ]
+  },
+  "parameter_groups": {
+    "c2a15a2e4c509f3b0ad9e73834e2d6be9151e2b558dbfe2ab602e78a08b4653e": [
+      "direct_conditioned_seed17",
+      "equal_label_causal_seed17",
+      "full_profile_causal_seed17"
+    ],
+    "43f8b494d03ce519ebefd6873d187afa26e71a902d854a57156569c01c441220": [
+      "direct_conditioned_seed29",
+      "equal_label_causal_seed29",
+      "full_profile_causal_seed29"
+    ],
+    "9f4ef0bfce09e7cc13b703bc0812f7fbd38e6ea6829d52aeca2ad25fc0f4998f": [
+      "direct_conditioned_seed43",
+      "equal_label_causal_seed43"
+    ],
+    "e5854d1b4561f998865291f75e1e31ef68d3577fb72a48be005ac19d070945b1": [
+      "fixed_train_shortlist_seed17"
+    ],
+    "2d24bacea1382e19952ee4815e28e3a80b762283ecf9fc604a8c0f29a1455c48": [
+      "fixed_train_shortlist_seed29"
+    ],
+    "aff3ea22b0c63d8ff75544a69232529ade863d475a68ab4a7a08f4ef159c62f5": [
+      "fixed_train_shortlist_seed43"
+    ],
+    "c5031fcfbf1301976e3a031c61e543c9a3e97111c88ce8c77a4285505b94617b": [
+      "full_profile_causal_seed43"
+    ]
+  },
+  "records": [
+    {
+      "name": "direct_conditioned_seed17",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "c2a15a2e4c509f3b0ad9e73834e2d6be9151e2b558dbfe2ab602e78a08b4653e"
+    },
+    {
+      "name": "direct_conditioned_seed29",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "43f8b494d03ce519ebefd6873d187afa26e71a902d854a57156569c01c441220"
+    },
+    {
+      "name": "direct_conditioned_seed43",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "9f4ef0bfce09e7cc13b703bc0812f7fbd38e6ea6829d52aeca2ad25fc0f4998f"
+    },
+    {
+      "name": "equal_label_causal_seed17",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "c2a15a2e4c509f3b0ad9e73834e2d6be9151e2b558dbfe2ab602e78a08b4653e"
+    },
+    {
+      "name": "equal_label_causal_seed29",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "43f8b494d03ce519ebefd6873d187afa26e71a902d854a57156569c01c441220"
+    },
+    {
+      "name": "equal_label_causal_seed43",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "9f4ef0bfce09e7cc13b703bc0812f7fbd38e6ea6829d52aeca2ad25fc0f4998f"
+    },
+    {
+      "name": "fixed_train_shortlist_seed17",
+      "train_target_sha256": "7775e38ebc58bc88cc9a0c3bb197a1e420a17763bf997feb86088c6a8eb2e956",
+      "numpy_tensor_sha256": "e5854d1b4561f998865291f75e1e31ef68d3577fb72a48be005ac19d070945b1"
+    },
+    {
+      "name": "fixed_train_shortlist_seed29",
+      "train_target_sha256": "7775e38ebc58bc88cc9a0c3bb197a1e420a17763bf997feb86088c6a8eb2e956",
+      "numpy_tensor_sha256": "2d24bacea1382e19952ee4815e28e3a80b762283ecf9fc604a8c0f29a1455c48"
+    },
+    {
+      "name": "fixed_train_shortlist_seed43",
+      "train_target_sha256": "7775e38ebc58bc88cc9a0c3bb197a1e420a17763bf997feb86088c6a8eb2e956",
+      "numpy_tensor_sha256": "aff3ea22b0c63d8ff75544a69232529ade863d475a68ab4a7a08f4ef159c62f5"
+    },
+    {
+      "name": "full_profile_causal_seed17",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "c2a15a2e4c509f3b0ad9e73834e2d6be9151e2b558dbfe2ab602e78a08b4653e"
+    },
+    {
+      "name": "full_profile_causal_seed29",
+      "train_target_sha256": "335e0797bd6157b2247ef560b7d2daa0ac94fa6428bb61f29a87b0e12d6dc2ca",
+      "numpy_tensor_sha256": "43f8b494d03ce519ebefd6873d187afa26e71a902d854a57156569c01c441220"
+    },
+    {
+      "name": "full_profile_causal_seed43",
+      "train_target_sha256": "9bcaccc836051c37d57250585df48dec6d3525643c2564258aa652547d0accce",
+      "numpy_tensor_sha256": "c5031fcfbf1301976e3a031c61e543c9a3e97111c88ce8c77a4285505b94617b"
+    }
+  ],
+  "interpretation": "All 12 registered fits were executed. Identical target sets and shared seeds can produce identical exported policies; repeated fits/executions do not establish distinct teacher-induced behavior or additional independent scenes."
+}

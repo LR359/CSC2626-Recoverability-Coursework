@@ -1,0 +1,5 @@
+{
+  "passed": 25,
+  "command": ".venv-m07/bin/python -m pytest -q tests/test_course_post_action_learning.py tests/test_course_post_action.py tests/test_course_successor_synchronized.py tests/test_course_successor_rollout.py",
+  "scope": "Software regression; CUDA and physical preflight have separate receipts."
+}

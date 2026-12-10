@@ -1,0 +1,36 @@
+{
+  "pass_": true,
+  "verified_utc": "2026-11-19T00:25:52.321305+00:00",
+  "repository": {
+    "isPrivate": true,
+    "nameWithOwner": "LR359/recoverability-project"
+  },
+  "branch": "coursework",
+  "published_commit": "4b871d60544f39e1a1901b6491fc30f78e364cba",
+  "release_url": "https://github.com/LR359/recoverability-project/releases/tag/course-post-action-learning-v1",
+  "tag": "course-post-action-learning-v1",
+  "assets": [
+    {
+      "name": "mission17_llm_review.zip",
+      "bytes": 335320158,
+      "sha256": "2576c283c0ece1c9181969830db0a241ad512034628150aaf7f597ad0c70dc69",
+      "download_url": "https://github.com/LR359/recoverability-project/releases/download/course-post-action-learning-v1/mission17_llm_review.zip",
+      "uploaded": true
+    },
+    {
+      "name": "mission17_portable_demo.zip",
+      "bytes": 340499073,
+      "sha256": "024d89749c1ed1c40562a531a5761328d51f088b9f97ce047c3f2934ddb1719a",
+      "download_url": "https://github.com/LR359/recoverability-project/releases/download/course-post-action-learning-v1/mission17_portable_demo.zip",
+      "uploaded": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 185,
+      "sha256": "bd0ca1ca6dc604805e7d1c0eb5b78e1e32856856ff9c13c019056a38c969292d",
+      "download_url": "https://github.com/LR359/recoverability-project/releases/download/course-post-action-learning-v1/SHA256SUMS.txt",
+      "uploaded": true
+    }
+  ],
+  "scope": "GitHub API reported uploaded asset byte counts and SHA-256 digests equal locally verified archives; private repository and branch head verified."
+}

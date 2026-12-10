@@ -1,0 +1,59 @@
+{
+  "scope": "Supplementary control computed after the registered temporal audit. Uses original full-horizon component vector, excluding progress. Does not alter any gate; tests whether scalar-to-vector change alone retains discrimination.",
+  "splits": {
+    "train": {
+      "original_full_component_vector_separated": 628,
+      "originally_tied_pairs": 628,
+      "full_by_component": {
+        "envelope": 0,
+        "clearance": 376,
+        "road": 508,
+        "stability": 475,
+        "contact": 0,
+        "terminal_spacing": 584,
+        "terminal_stability": 321
+      },
+      "future_by_component": {
+        "envelope": 538,
+        "clearance": 440,
+        "road": 508,
+        "stability": 475,
+        "contact": 0,
+        "terminal_spacing": 584,
+        "terminal_stability": 321
+      },
+      "robust_scalar_progress_rank_counts": {
+        "-1": 291,
+        "0": 135,
+        "1": 213
+      }
+    },
+    "validation": {
+      "original_full_component_vector_separated": 391,
+      "originally_tied_pairs": 391,
+      "full_by_component": {
+        "envelope": 0,
+        "clearance": 201,
+        "road": 328,
+        "stability": 317,
+        "contact": 0,
+        "terminal_spacing": 361,
+        "terminal_stability": 198
+      },
+      "future_by_component": {
+        "envelope": 333,
+        "clearance": 248,
+        "road": 328,
+        "stability": 317,
+        "contact": 0,
+        "terminal_spacing": 361,
+        "terminal_stability": 198
+      },
+      "robust_scalar_progress_rank_counts": {
+        "-1": 203,
+        "0": 86,
+        "1": 102
+      }
+    }
+  }
+}

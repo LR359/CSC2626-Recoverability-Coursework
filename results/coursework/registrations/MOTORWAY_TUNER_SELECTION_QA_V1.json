@@ -1,0 +1,18 @@
+{
+  "status": "PASS_COMPLETE_SELECTION_AUDIT",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_V1.json": "ca27cd29725b5003749d3af6a42ceef127df866a15598d462884e145a1a43a75",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_READBACK_V1.json": "b744b0b16797567d7e50fc00b8a7a5d91c9437610e5ad1c25b961b728d6165de",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/motorway_tuner_selection_v1/checked_ledgers.json": "a8344c6851f5e0eff468426e816747a943ef0b722cc9c543a9f7003e29178059",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_mission22_development_selection_diagnostic.py": "389b6b9efcdc52ebd5e01cb77ed21cb7fcfa3d52285812a13e94f4279989ec74",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/MOTORWAY_TUNER_SELECTION_WORKER_HEALTH_V1.json": "8d7775fe8e5233c43dd5e87f336a5fb118c065917ee3d1b7f7ace2367338469c"
+  },
+  "focused_tests_passed": 5,
+  "test_command": ".venv-m07/bin/python -B -m pytest -q tests/test_mission22_development_selection_diagnostic.py",
+  "all_16_learned_checked_target_distributions_identical_contexts": 64,
+  "contexts": 64,
+  "scientific_fit_credit": 0,
+  "fresh_physical_executions": 0,
+  "training_release": false,
+  "created_unix": 1796617864.2983913
+}

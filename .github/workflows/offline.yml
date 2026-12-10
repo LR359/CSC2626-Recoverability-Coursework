@@ -1,0 +1,23 @@
+name: Coursework release checks
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements/offline.txt
+      - run: python scripts/check_release.py
+  model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements/learning.txt
+      - run: python scripts/coursework.py train --study synthetic
+      - run: python scripts/coursework.py demo --study archive --mode replay
+      - run: python scripts/coursework.py demo --study motorway --mode replay

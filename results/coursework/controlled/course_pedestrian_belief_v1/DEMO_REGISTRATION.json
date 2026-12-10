@@ -1,0 +1,90 @@
+{
+  "manifest_sha256": "b03cd5bfd39ad9d257402463e0b6aa2d0f4c3e947425c899f45322295480609e",
+  "jobs": [
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d0_pulse_later_conditioned",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "cross_then_pause",
+      "delay": 0.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "conditioned",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_cross_then_pause_d0_pulse_later.json",
+      "sha256": "2964112681a59e003dd0c5c38f1d5df4e152b7b582eb8144c3e32720a43ac0ca",
+      "source_tag": "m18_g10_cross_then_pause_d0_pulse_later_conditioned"
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d2_pulse_later_conditioned",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "cross_then_pause",
+      "delay": 2.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "conditioned",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_cross_then_pause_d2_pulse_later.json",
+      "sha256": "62f83687e4069dcb013adf8ab6f3e8873d1f6bc3a58719b8d8cebcd70df9fe5f",
+      "source_tag": "m18_g10_cross_then_pause_d2_pulse_later_conditioned"
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d3_pulse_later_conditioned",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "cross_then_pause",
+      "delay": 3.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "conditioned",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_cross_then_pause_d3_pulse_later.json",
+      "sha256": "62fda9469050925500d50567f36e88320bc502eec200ff1a082e25df0c3f7d73",
+      "source_tag": "m18_g10_cross_then_pause_d3_pulse_later_conditioned"
+    },
+    {
+      "tag": "demo_m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "wait_on_sidewalk",
+      "delay": 0.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "conditioned",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_wait_on_sidewalk_d0_pulse_later.json",
+      "sha256": "bfe9ccee0a2dbe1ea9d1464d1a75f828207f18bde3504898a9abe54403ff3185",
+      "source_tag": "m18_g10_wait_on_sidewalk_d0_pulse_later_conditioned"
+    },
+    {
+      "tag": "demo_m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "wait_on_sidewalk",
+      "delay": 3.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "conditioned",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_wait_on_sidewalk_d3_pulse_later.json",
+      "sha256": "38fd97a52960df6515f6b9d24998bdd7dfe99fb0f2db7839cbf5f965a3cc3e7b",
+      "source_tag": "m18_g10_wait_on_sidewalk_d3_pulse_later_conditioned"
+    },
+    {
+      "tag": "demo_m18_g10_cross_then_pause_d3_pulse_later_immediate",
+      "group": "m18_g10",
+      "split": "confirmation",
+      "mode": "cross_then_pause",
+      "delay": 3.0,
+      "prefix": "pulse",
+      "horizon": "later",
+      "response": "immediate",
+      "config": "configs/course_pedestrian_belief/main/m18_g10_cross_then_pause_d3_pulse_later.json",
+      "sha256": "62fda9469050925500d50567f36e88320bc502eec200ff1a082e25df0c3f7d73",
+      "source_tag": "m18_g10_cross_then_pause_d3_pulse_later_immediate"
+    }
+  ],
+  "selection": "Mission 18 Phase D, first confirmation group, later pulse-prefix queries",
+  "comparison": {
+    "position_m": 0.1,
+    "speed_mps": 0.1,
+    "control": 0.01,
+    "margin": 0.02
+  }
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this project when referring to this work."
+title: "Recoverability-Preserving World Models for Safety-Critical Imitation Learning"
+type: software
+authors:
+  - family-names: Wei
+    given-names: Yige
+  - family-names: Chen
+    given-names: Chao-Hsu
+  - family-names: Wang
+    given-names: Frederick
+  - family-names: Chen
+    given-names: Kent
+year: 2026

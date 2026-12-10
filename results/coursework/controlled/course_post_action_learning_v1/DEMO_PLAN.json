@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw",
+    "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked",
+    "baseline_m17_co00_occupied_p0_post_action_always_B",
+    "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw",
+    "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked",
+    "baseline_m17_co00_open_p0_post_action_always_B"
+  ],
+  "initial_plan": "cue/BR",
+  "selection": "First assigned confirmation group, seed 17, occupied/open, unswitched initial plan; no result-based selection.",
+  "capture": "Native CARLA Epic 1920x1080, 25fps, three cameras, all 28 seconds; retain failures.",
+  "scored": false
+}

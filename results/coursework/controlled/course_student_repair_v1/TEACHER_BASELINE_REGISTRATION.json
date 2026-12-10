@@ -1,0 +1,13 @@
+{
+  "source_sha256": "efcf2fe600f5d87e2ab378bfc36c1087ddcd3c57bd6a7bec4195e29f4d124536",
+  "parent_data_sha256": "b23d0efbcadbb80c1b4bf1b5bd379a37f37c1999b25b8ece219a128cba16c190",
+  "selected_from": "TRAIN only, maximize positive-target coverage, then mean checked progress including zero for no-positive; lexical tie.",
+  "fixed_shortlist": [
+    "BR/h0.5/BR",
+    "BR/h0.5/R_d16",
+    "cue/B"
+  ],
+  "train_pairs_considered": 253,
+  "cost": "Every operational shortlist has two nonfallback checks plus mandatory B, budget3. Selecting the fixed shortlist used exhaustive TRAIN references; report that offline design cost separately.",
+  "oracle": "True-margin ranking sees all24 outcomes and is a nondeployable objective diagnostic, never charged as a deployable 3-query method. No TEST or new student targets."
+}

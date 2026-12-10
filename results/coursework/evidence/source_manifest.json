@@ -1,0 +1,130 @@
+{
+  "draft_date": "2026-12-06",
+  "sources": [
+    {
+      "path": "reports/course_mission22_full_v1/DIRECT_ARCHIVE_RESULTS_V1.json",
+      "bytes": 1604564,
+      "sha256": "04091a882b39f2b7146dc605205bdd7f0369377ba7d575681b770811e0dcd525"
+    },
+    {
+      "path": "reports/course_mission22_full_v1/DIRECT_ARCHIVE_VERIFICATION.json",
+      "bytes": 1719,
+      "sha256": "e3ce7330a169038060b882994d09814ebc0c29ad0dbade4844ecdce9983e337f"
+    },
+    {
+      "path": "reports/course_mission22_full_v1/DIRECT_ARCHIVE_INTERPRETATION.md",
+      "bytes": 3201,
+      "sha256": "33d888696019f5764fb9aafb2da49739634d465f03c48941013c3c0dc7222ebb"
+    },
+    {
+      "path": "reports/course_post_action_learning_v1/RESULTS.json",
+      "bytes": 4394790,
+      "sha256": "47ddfd54581ae249a8149eca9db4d3cd83a159763e8d77841c1bd41d06601eac"
+    },
+    {
+      "path": "reports/course_post_action_learning_v1/INTERPRETATION.md",
+      "bytes": 16296,
+      "sha256": "d4086bc51bdd16c41c3c37250aee1ad668d362932a1a88e7247ee82ee50ce811"
+    },
+    {
+      "path": "reports/course_post_action_learning_v1/ARCHITECTURE.md",
+      "bytes": 5571,
+      "sha256": "81304b0bab3bb7276810d5bf77a5fcae227d4437309373108da953f473365c97"
+    },
+    {
+      "path": "reports/course_post_action_learning_v1/CLOSURE_VERIFICATION.json",
+      "bytes": 665516,
+      "sha256": "11521e4037ccb388fb9d4a9976e238c60682ba6be426965568fbb93c9bfb3cea"
+    },
+    {
+      "path": "reports/course_pedestrian_belief_v1/RESULTS.json",
+      "bytes": 1670270,
+      "sha256": "00461a30343713cdccc5b9fad11f7a96cf919e1d5cf7e4722ab75ccfa2ac8cad"
+    },
+    {
+      "path": "reports/course_pedestrian_belief_v1/INTERPRETATION.md",
+      "bytes": 19296,
+      "sha256": "53f2821d4c61879534b16d719872bd5a39daaca86adec455e55c7006f1167c41"
+    },
+    {
+      "path": "reports/course_pedestrian_belief_v1/ARCHITECTURE.md",
+      "bytes": 4931,
+      "sha256": "151065cc4e33351400728973859c8e5635f383e02697d23feec83686b2eee8ca"
+    },
+    {
+      "path": "reports/course_pedestrian_belief_v1/CLOSURE_VERIFICATION.json",
+      "bytes": 882172,
+      "sha256": "34d66b62f8169289548fa22445c86ab12247f97890b91393e6895e54bb2e0fd7"
+    },
+    {
+      "path": "reports/course_successor_stage2_v2/CONFIRMATION_ANALYSIS.json",
+      "bytes": 1891090,
+      "sha256": "b93c8a855390fb8fac4c29e77c11ac56730b48c55e820b2ce54c028206e4a137"
+    },
+    {
+      "path": "reports/course_successor_stage2_v2/INTERPRETATION.md",
+      "bytes": 5612,
+      "sha256": "8d286cb7e38ca49b2584091f8f441552e35f27627c47b1f9e2d52ddf49d01696"
+    },
+    {
+      "path": "reports/course_successor_students_v1/INTERPRETATION.md",
+      "bytes": 9162,
+      "sha256": "d603e8f65b31227bf324f5c0fe3efe846949f92c0a0852701108b7955421e2b3"
+    },
+    {
+      "path": "reports/course_successor_students_v1/CLOSURE_VERIFICATION.json",
+      "bytes": 10865,
+      "sha256": "b09dd38e1995042d142fba537ed49499c1c83b3147bae4af8206e3168b82e64b"
+    },
+    {
+      "path": "reports/course_student_repair_v1/INTERPRETATION.md",
+      "bytes": 9582,
+      "sha256": "607fae532adfa3aed78d5de838f14a27caf42661e5fbc45d75bfa47defd52d38"
+    },
+    {
+      "path": "reports/course_structured_targets_v1/INTERPRETATION.md",
+      "bytes": 7057,
+      "sha256": "c33bcc8908598120020728952e1b4c8d1dbb415129f1bc2fe2bf5d2d41abb50e"
+    },
+    {
+      "path": "docs/MISSION22_DIRECT_ARCHIVE_STUDY.md",
+      "bytes": 6701,
+      "sha256": "3a5bc01d78b06647ca52cd1c0edaac00cfe52067fc2c0037e5f599c60c856d38"
+    },
+    {
+      "path": "configs/course_pedestrian_belief/study_v1.json",
+      "bytes": 542165,
+      "sha256": "92a88b68cac769fac8cf1672a9af58f93d52ba950349f1b7f6ab60f21ebdc9c9"
+    },
+    {
+      "path": "configs/course_successor_learning/stage2_v1.json",
+      "bytes": 12747732,
+      "sha256": "134a1b0b955fd33a02c35eb713161264c377ed59fe4fd06d32565784bb4f9d40"
+    },
+    {
+      "path": "configs/mission22_full/direct_archive_v1.json",
+      "bytes": 2444,
+      "sha256": "abf3b2a5a69f3bca0f90db95176c99086dad1a04d90fdc6605c4f1ca26b11330"
+    },
+    {
+      "path": "research/papers/project_proposal.pdf",
+      "bytes": 225521,
+      "sha256": "64e9713a4c75665dc9d947be5328233c7434cff9b9a034843cf7458ab24538f9"
+    },
+    {
+      "owner": "kent",
+      "archive": "/home/alfa-265k/Downloads/contribution_report (1).zip",
+      "sha256": "0256de1bd5f6b41fbd9780b8950d079d4e6f3485459e994c070740d2cefcf696"
+    },
+    {
+      "owner": "fred",
+      "archive": "/home/alfa-265k/Downloads/contribution_report.zip",
+      "sha256": "91ffd5daa9c0ade01f3cf3e7f86c3a6964672dd2d2d9a2cb9005b72044beb6c4"
+    },
+    {
+      "owner": "victor",
+      "archive": "/home/alfa-265k/Downloads/victor_report.zip",
+      "sha256": "5bdf3055e124bb3ae0d2aa8ae03c313f0d14adfb3f2d3ff0609eef5d8cc2220b"
+    }
+  ]
+}

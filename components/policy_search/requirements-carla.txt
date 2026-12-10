@@ -1,0 +1,6 @@
+# CARLA runs only. Also needed: CARLA 0.9.15 server; ScenarioRunner v0.9.15 (Engine B).
+-r requirements.txt
+carla==0.9.15
+pillow
+matplotlib==3.10.9
+# system: ffmpeg (Engine A writes run.mp4)

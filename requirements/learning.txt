@@ -1,0 +1,6 @@
+-r offline.txt
+torch>=2.8,<2.10
+scipy>=1.14,<2
+scikit-learn>=1.6,<2
+joblib>=1.4,<2
+matplotlib>=3.9,<4

@@ -1,0 +1,90 @@
+{
+  "started": 1795093251.9783092,
+  "workers": [
+    {
+      "pid": 298851,
+      "worker": 1,
+      "children": [
+        {
+          "pid": 421215,
+          "cmd": [
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv/bin/python",
+            "-m",
+            "course_pedestrian_belief.campaign_main",
+            "--worker",
+            "1",
+            "--manifest",
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/configs/course_pedestrian_belief/development_v1.json",
+            "--runtime",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "pid": 298877,
+      "worker": 0,
+      "children": [
+        {
+          "pid": 421150,
+          "cmd": [
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv/bin/python",
+            "-m",
+            "course_pedestrian_belief.campaign_main",
+            "--worker",
+            "0",
+            "--manifest",
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/configs/course_pedestrian_belief/development_v1.json",
+            "--runtime",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "pid": 298903,
+      "worker": 2,
+      "children": [
+        {
+          "pid": 421193,
+          "cmd": [
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv/bin/python",
+            "-m",
+            "course_pedestrian_belief.campaign_main",
+            "--worker",
+            "2",
+            "--manifest",
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/configs/course_pedestrian_belief/development_v1.json",
+            "--runtime",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "pid": 299106,
+      "worker": 3,
+      "children": [
+        {
+          "pid": 421107,
+          "cmd": [
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv/bin/python",
+            "-m",
+            "course_pedestrian_belief.campaign_main",
+            "--worker",
+            "3",
+            "--manifest",
+            "/home/alfa-265k/Autonomous_Driving/Recoverability Project/configs/course_pedestrian_belief/development_v1.json",
+            "--runtime",
+            "stop"
+          ]
+        }
+      ]
+    }
+  ],
+  "reason": "Pause scheduling only; allow current child trajectories/reviews to finish before increasing to eight disjoint workers.",
+  "completed": 1795093277.349011,
+  "active_trajectory_interrupted": false,
+  "children_completed_before_handoff": true,
+  "new_workers": 8
+}

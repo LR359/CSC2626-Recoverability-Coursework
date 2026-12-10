@@ -1,0 +1,9 @@
+{
+  "headline": "Checking removes the observed violations; a fixed shortlist remains strongest",
+  "paragraphs": [
+    "All 1,944 scored executions, 15 predictors and 12 students are complete. The causal model\u2019s average margin error is 0.1143 versus 0.1180 for trained constant-velocity propagation and 0.2155 for direct prediction. Boundary recognition remains weak; the full profile objective is worse on the registered aggregate comparison.",
+    "Direct, causal and full-teacher students each achieve 105/108 raw supports and 108/108 checked supports. Their nine raw violations share one switched-plan state and have no collisions. The fixed-shortlist student achieves 108/108 raw supports and the exhaustive progress ceiling. These results do not establish a learned-policy advantage over that baseline.",
+    "The six videos were chosen before outcomes: occupied/open corridors in the first confirmation group, the unswitched cue/BR plan, equal-label seed 17 raw/checked and always-B. They do not include the switched-plan failure state. \u201cOccupied\u201d and \u201copen\u201d describe the receiving lane; \u201craw\u201d has no high-level check, while \u201cchecked\u201d uses three simulation checks.",
+    "This is one deterministic motorway family, two prescribed initial plans and six continuations. Six independent confirmation groups and repeated fitting seeds do not establish general safety. The terminal-target ablation changes no labels and is therefore uninformative about its effect."
+  ]
+}

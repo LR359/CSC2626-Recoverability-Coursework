@@ -1,0 +1,439 @@
+{
+  "study": "M18 pedestrian belief",
+  "scope": "Forecast at original cue of recovery profiles for query three seconds later (primary later slice); robust compatible-mode outcomes.",
+  "sources": {
+    "independent_calculations": "report_reference_files/Uoft/mission18_independent_review_20261119/forecast/independent_calculations.json",
+    "sha256": "eeb1a84d37cf6d0294e8816317bc0605f1bb7a98aad9ef5d26498fea9b023737",
+    "discrepancies": []
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "independent_groups": 6,
+  "group_ids": [
+    "m18_g10",
+    "m18_g11",
+    "m18_g12",
+    "m18_g13",
+    "m18_g14",
+    "m18_g15"
+  ],
+  "unit": "Dimensionless normalized recovery margin",
+  "qualification": {
+    "assigned_options": 216,
+    "numerically_qualified_options": 194,
+    "supported": 126,
+    "refuted": 68,
+    "profiles": 72
+  },
+  "aggregation": "Mean within qualified options of each group; mean across six groups; mean across three training fits.",
+  "bootstrap": {
+    "samples": 10000,
+    "seed": 18017,
+    "percentiles": [
+      0.025,
+      0.975
+    ],
+    "unit": "independent scene group",
+    "fits": "Average fixed fits within each group before resampling groups; conditional on these fitted seeds.",
+    "paired_comparisons": "Copied verbatim from independently recomputed archived results.",
+    "individual_arm_intervals": "Derived here with the same registered group bootstrap applied to seed-averaged group MAEs; not an interval reported in source summary."
+  },
+  "arms": {
+    "direct": {
+      "mean_mae": 0.19538975579967563,
+      "mae_by_seed": {
+        "17": 0.19287711334461496,
+        "29": 0.19350153541566698,
+        "43": 0.19979061863874495
+      },
+      "mae_seed_sample_sd": 0.003824025500298105,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.30153061500073103,
+        "m18_g11": 0.21498005560022274,
+        "m18_g12": 0.13860242385365676,
+        "m18_g13": 0.24371577241816933,
+        "m18_g14": 0.10529564000888765,
+        "m18_g15": 0.16821402791638632
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.14440319070247923,
+        0.250315016145707
+      ],
+      "mean_brier": 0.07175177007117134,
+      "brier_by_seed": {
+        "17": 0.07421144835540606,
+        "29": 0.07173083649558502,
+        "43": 0.06931302536252293
+      },
+      "mean_progress_mae_m": 25.197234750639822,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": true,
+      "target_note": "Full robust compatible-mode minimum margin, clipped to [-1,1]."
+    },
+    "finite_mode": {
+      "mean_mae": 0.2070834732442586,
+      "mae_by_seed": {
+        "17": 0.22285067267102698,
+        "29": 0.19900597135107267,
+        "43": 0.1993937757106762
+      },
+      "mae_seed_sample_sd": 0.013656171915216404,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.2747583710437883,
+        "m18_g11": 0.21076738565956396,
+        "m18_g12": 0.17982990925518272,
+        "m18_g13": 0.17698296313642525,
+        "m18_g14": 0.17448082131171447,
+        "m18_g15": 0.225681389058877
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.18231161135084548,
+        0.2392007848602534
+      ],
+      "mean_brier": 0.08028016465938152,
+      "brier_by_seed": {
+        "17": 0.0872015141737995,
+        "29": 0.0813840892971894,
+        "43": 0.0722548905071557
+      },
+      "mean_progress_mae_m": 22.52515899650643,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": true,
+      "target_note": "Full robust compatible-mode minimum margin, clipped to [-1,1]."
+    },
+    "deterministic": {
+      "mean_mae": 0.21218591417873467,
+      "mae_by_seed": {
+        "17": 0.2208753661875326,
+        "29": 0.21760872054180638,
+        "43": 0.198073655806865
+      },
+      "mae_seed_sample_sd": 0.012330231981170886,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.27137249139252445,
+        "m18_g11": 0.2282740552868596,
+        "m18_g12": 0.1802306835346442,
+        "m18_g13": 0.18818352624797655,
+        "m18_g14": 0.17446273677101587,
+        "m18_g15": 0.2305919918393874
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.18670158599755862,
+        0.2422023674730774
+      ],
+      "mean_brier": 0.0860475023687945,
+      "brier_by_seed": {
+        "17": 0.08987924584038175,
+        "29": 0.08230602771459967,
+        "43": 0.08595723355140213
+      },
+      "mean_progress_mae_m": 27.0248045571437,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": true,
+      "target_note": "Full robust compatible-mode minimum margin, clipped to [-1,1]."
+    },
+    "stochastic": {
+      "mean_mae": 0.20347367797413432,
+      "mae_by_seed": {
+        "17": 0.20722889394273994,
+        "29": 0.2086522271376328,
+        "43": 0.19453991284203032
+      },
+      "mae_seed_sample_sd": 0.007769529517455951,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.2746565239384502,
+        "m18_g11": 0.20827289576073046,
+        "m18_g12": 0.17578611170604108,
+        "m18_g13": 0.17371236723084957,
+        "m18_g14": 0.17073787431083043,
+        "m18_g15": 0.21767629489790444
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.17882658175835528,
+        0.23677610613080266
+      ],
+      "mean_brier": 0.0735528578376181,
+      "brier_by_seed": {
+        "17": 0.07529704367558938,
+        "29": 0.07823628192731233,
+        "43": 0.06712524790995256
+      },
+      "mean_progress_mae_m": 24.4281968376341,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": true,
+      "target_note": "Full robust compatible-mode minimum margin, clipped to [-1,1]."
+    },
+    "full": {
+      "mean_mae": 0.2061049823798761,
+      "mae_by_seed": {
+        "17": 0.21059171880930458,
+        "29": 0.20626156630647566,
+        "43": 0.20146166202384805
+      },
+      "mae_seed_sample_sd": 0.004567042053776954,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.2805278510828803,
+        "m18_g11": 0.20477880614137042,
+        "m18_g12": 0.18044470787969424,
+        "m18_g13": 0.17289595966458746,
+        "m18_g14": 0.1777273763285808,
+        "m18_g15": 0.22025519318214326
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.1810783643345669,
+        0.2399189187061237
+      ],
+      "mean_brier": 0.07270257959076594,
+      "brier_by_seed": {
+        "17": 0.07141616429239538,
+        "29": 0.07946737488999069,
+        "43": 0.06722419958991178
+      },
+      "mean_progress_mae_m": 24.84930122055388,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": true,
+      "target_note": "Full robust compatible-mode minimum margin, clipped to [-1,1]."
+    },
+    "no_terminal": {
+      "mean_mae": 0.16518761152688657,
+      "mae_by_seed": {
+        "17": 0.15924264772716987,
+        "29": 0.1534274484200879,
+        "43": 0.18289273843340192
+      },
+      "mae_seed_sample_sd": 0.015606337649401676,
+      "mae_by_group_averaged_over_seeds": {
+        "m18_g10": 0.1453954684300561,
+        "m18_g11": 0.2910919768337291,
+        "m18_g12": 0.08681331305847738,
+        "m18_g13": 0.1995219761870887,
+        "m18_g14": 0.0846295093319357,
+        "m18_g15": 0.1836734253200324
+      },
+      "mae_group_bootstrap_95_derived": [
+        0.11235639037624273,
+        0.22388077417779761
+      ],
+      "mean_brier": 0.05826215389141371,
+      "brier_by_seed": {
+        "17": 0.06048585271258867,
+        "29": 0.05485953238610333,
+        "43": 0.05944107657554914
+      },
+      "mean_progress_mae_m": 26.31916707026949,
+      "assigned_per_seed": 216,
+      "qualified_per_seed": 194,
+      "same_target_as_main": false,
+      "target_note": "Training supervision differs: terminal contributions are removed from the ablation targets. Confirmation scoring and physical checks retain the complete recovery contract."
+    },
+    "scalar": {
+      "mean_mae": null,
+      "mae_by_seed": {
+        "17": null,
+        "29": null,
+        "43": null
+      },
+      "mae_seed_sample_sd": null,
+      "mae_by_group_averaged_over_seeds": null,
+      "mae_group_bootstrap_95_derived": null,
+      "mean_brier": 0.0501575669493049,
+      "brier_by_seed": {
+        "17": 0.05998962911770084,
+        "29": 0.04445128298751555,
+        "43": 0.04603178874269832
+      },
+      "mean_progress_mae_m": null,
+      "assigned_per_seed": 72,
+      "qualified_per_seed": 66,
+      "same_target_as_main": false,
+      "target_note": "Nominal-only support classifier; no margin MAE."
+    }
+  },
+  "paired_comparisons_from_source": {
+    "stochastic_minus_deterministic_mae": {
+      "mean": -0.00871223620460031,
+      "interval95": [
+        -0.014695678732217506,
+        -0.0027936176262711022
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": 0.003284032545925769,
+        "m18_g11": -0.02000115952612912,
+        "m18_g12": -0.004444571828603065,
+        "m18_g13": -0.014471159017127014,
+        "m18_g14": -0.0037248624601854776,
+        "m18_g15": -0.01291569694148296
+      }
+    },
+    "stochastic_minus_deterministic_progress_mae": {
+      "mean": -2.5966077195096036,
+      "interval95": [
+        -3.5921918948355795,
+        -1.337279619461098
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": 0.13299903097097973,
+        "m18_g11": -3.3631601141552507,
+        "m18_g12": -3.9268104241938233,
+        "m18_g13": -1.6718200359651074,
+        "m18_g14": -3.7289894509968313,
+        "m18_g15": -3.021865322717589
+      }
+    },
+    "stochastic_minus_finite_mode_mae": {
+      "mean": -0.0036097952701242635,
+      "interval95": [
+        -0.005587219214701822,
+        -0.0018150884460512407
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.00010184710533813386,
+        "m18_g11": -0.0024944898988335054,
+        "m18_g12": -0.0040437975491416185,
+        "m18_g13": -0.0032705959055757128,
+        "m18_g14": -0.003742947000884058,
+        "m18_g15": -0.00800509416097255
+      }
+    },
+    "stochastic_minus_finite_mode_progress_mae": {
+      "mean": 1.903037841127671,
+      "interval95": [
+        0.8331081579341676,
+        2.7797670086150545
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.24886500151986368,
+        "m18_g11": 2.912345796928385,
+        "m18_g12": 3.1202792260251933,
+        "m18_g13": 1.021115019549138,
+        "m18_g14": 2.886277550009943,
+        "m18_g15": 1.7270744557732283
+      }
+    },
+    "full_minus_stochastic_mae": {
+      "mean": 0.0026313044057417246,
+      "interval95": [
+        -0.000474741832612213,
+        0.005467083487504476
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": 0.0058713271444301345,
+        "m18_g11": -0.0034940896193600413,
+        "m18_g12": 0.004658596173653162,
+        "m18_g13": -0.0008164075662621118,
+        "m18_g14": 0.0069895020177503835,
+        "m18_g15": 0.002578898284238823
+      }
+    },
+    "full_minus_stochastic_brier": {
+      "mean": -0.0008502782468521453,
+      "interval95": [
+        -0.0017518557262396078,
+        -0.00017982813863408562
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.0004091083463029869,
+        "m18_g11": -0.00023576778974163567,
+        "m18_g12": -0.0009784916002091373,
+        "m18_g13": -0.0029625888737279623,
+        "m18_g14": 0.0001882247001994223,
+        "m18_g15": -0.0007039375713305726
+      }
+    },
+    "full_minus_stochastic_progress_mae": {
+      "mean": 0.4211043829197787,
+      "interval95": [
+        0.07139932094168402,
+        0.710180978136842
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.30819841786738184,
+        "m18_g11": 0.12311794377432388,
+        "m18_g12": 0.888220447917714,
+        "m18_g13": 0.5014057184259096,
+        "m18_g14": 0.5936130882160905,
+        "m18_g15": 0.7284675170520162
+      }
+    },
+    "no_terminal_minus_stochastic_mae": {
+      "mean": -0.038286066447247795,
+      "interval95": [
+        -0.0927631571447804,
+        0.02440810574756332
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.1292610555083941,
+        "m18_g11": 0.0828190810729987,
+        "m18_g12": -0.08897279864756374,
+        "m18_g13": 0.025809608956239117,
+        "m18_g14": -0.0861083649788947,
+        "m18_g15": -0.03400286957787204
+      }
+    },
+    "no_terminal_minus_stochastic_progress_mae": {
+      "mean": 1.8909702326353928,
+      "interval95": [
+        0.7552889595781199,
+        3.0457705560171853
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": 0.5132327189746929,
+        "m18_g11": 3.705509529598993,
+        "m18_g12": 2.553515936739904,
+        "m18_g13": 1.2868080419336962,
+        "m18_g14": 3.4542829981422045,
+        "m18_g15": -0.16752782957713327
+      }
+    },
+    "stochastic_minus_direct_mae": {
+      "mean": 0.008083922174458712,
+      "interval95": [
+        -0.03116706349256621,
+        0.04338092176330229
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.026874091062280853,
+        "m18_g11": -0.006707159839492281,
+        "m18_g12": 0.03718368785238433,
+        "m18_g13": -0.07000340518731978,
+        "m18_g14": 0.06544223430194275,
+        "m18_g15": 0.049462266981518094
+      }
+    },
+    "stochastic_minus_direct_progress_mae": {
+      "mean": -0.7690379130057216,
+      "interval95": [
+        -1.853188934894746,
+        -0.034170512322530454
+      ],
+      "independent_groups": 6,
+      "group_differences": {
+        "m18_g10": -0.32177010369216674,
+        "m18_g11": 0.1498163324040623,
+        "m18_g12": -0.07346705396813036,
+        "m18_g13": -0.9756674109254639,
+        "m18_g14": -3.338429951311125,
+        "m18_g15": -0.05470929054150512
+      }
+    }
+  },
+  "stochastic_relative_mae_reduction_vs_deterministic": 0.041059446562798696
+}

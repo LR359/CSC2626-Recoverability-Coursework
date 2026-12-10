@@ -1,0 +1,11 @@
+{
+  "pass_": true,
+  "release_receipt_sha256": "0b1e41ea70ef14228922a1cf78aff1eb28b9b28b885df1cc51452d8ef87063de",
+  "offline_html_receipt_sha256": "281c0cfd861b2dc4327acd9e0f2f242b6a70d211a4f4bc7498878dfb4d81407e",
+  "html_visual_receipt_sha256": "0493010a0d6a1a5701068a1c66b6943dcec9c7a70f9a25820e94470b933b0e5a",
+  "both_archives_under_512000000": true,
+  "scored_assignments": 1944,
+  "native_demo_cases": 6,
+  "native_demo_videos": 18,
+  "source_freezes_unchanged": true
+}

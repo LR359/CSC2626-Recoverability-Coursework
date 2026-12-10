@@ -1,0 +1,12 @@
+{
+  "status": "PASS_ALL_EIGHT_POPULATIONS_POLICY_BOUNDS_AND_UNCHANGED_TARGETS",
+  "source_sha256": "57cf22acd8f0d3fe4a158025d0fe11098d83410ab21b35344949743924789dfe",
+  "registration_sha256": "6465af95f655d741e6eb7dbce49854d8521abaa470db43d265a6cb2189599762",
+  "checked_trajectory_assignments": 20947,
+  "checked_profiles": 1254,
+  "profiles_with_changed_split": 63,
+  "checked_policy_parameter_families": 27,
+  "training_release": false,
+  "hold_remains": true,
+  "scientific_fit_credit": 0
+}

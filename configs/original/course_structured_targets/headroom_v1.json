@@ -1,0 +1,250 @@
+{
+  "mission": 20,
+  "stage": "FRESH_DEVELOPMENT_HEADROOM",
+  "created_utc": "2026-11-24T00:21:23.302583+00:00",
+  "sampling_seed": 200020,
+  "source_commit": "bdf2a0951193ceaa81a2f52311998e42dfd7a192",
+  "groups": [
+    {
+      "id": "m20_tr00",
+      "base_group": "m20_tr00",
+      "split": "train",
+      "ego_speed_kmh": 101.611757,
+      "right_brake_phase_s": -0.556901,
+      "right_rear_delta_m": -20.462709,
+      "right_lead_delta_m": 13.416384
+    },
+    {
+      "id": "m20_tr01",
+      "base_group": "m20_tr01",
+      "split": "train",
+      "ego_speed_kmh": 97.086656,
+      "right_brake_phase_s": -0.042596,
+      "right_rear_delta_m": -8.305854,
+      "right_lead_delta_m": 14.533268
+    },
+    {
+      "id": "m20_tr02",
+      "base_group": "m20_tr02",
+      "split": "train",
+      "ego_speed_kmh": 99.955163,
+      "right_brake_phase_s": -0.204788,
+      "right_rear_delta_m": -18.57788,
+      "right_lead_delta_m": -3.507658
+    },
+    {
+      "id": "m20_tr03",
+      "base_group": "m20_tr03",
+      "split": "train",
+      "ego_speed_kmh": 95.255853,
+      "right_brake_phase_s": 0.304914,
+      "right_rear_delta_m": -30.315289,
+      "right_lead_delta_m": 3.111863
+    },
+    {
+      "id": "m20_va00",
+      "base_group": "m20_va00",
+      "split": "validation",
+      "ego_speed_kmh": 98.797374,
+      "right_brake_phase_s": 0.16912,
+      "right_rear_delta_m": -10.949002,
+      "right_lead_delta_m": 8.216757
+    },
+    {
+      "id": "m20_va01",
+      "base_group": "m20_va01",
+      "split": "validation",
+      "ego_speed_kmh": 99.789226,
+      "right_brake_phase_s": -0.262779,
+      "right_rear_delta_m": -34.300857,
+      "right_lead_delta_m": -2.54363
+    }
+  ],
+  "library": [
+    {
+      "id": "B_g06",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B",
+      "family": "B",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R_d16",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "R",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR_s02_d18",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "BR",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "train"
+    },
+    {
+      "id": "B_g035",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.35,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    },
+    {
+      "id": "B_g045",
+      "family": "B",
+      "parameters": {
+        "brake_g": 0.45,
+        "stage": 0.4,
+        "duration": 1.8,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    },
+    {
+      "id": "R_d22",
+      "family": "R",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.4,
+        "duration": 2.2,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    },
+    {
+      "id": "BR_s02_d22",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.2,
+        "duration": 2.2,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    },
+    {
+      "id": "BR_s07_d16",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 1.0,
+        "stage": 0.7,
+        "duration": 1.6,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    },
+    {
+      "id": "BR_g06_s04_d22",
+      "family": "BR",
+      "parameters": {
+        "brake_g": 0.6,
+        "stage": 0.4,
+        "duration": 2.2,
+        "secondary_response": true
+      },
+      "exposure": "development"
+    }
+  ],
+  "actions": [
+    "B_g06",
+    "B",
+    "R_d16",
+    "R",
+    "BR_s02_d18",
+    "BR",
+    "B_g035",
+    "B_g045",
+    "R_d22",
+    "BR_s02_d22",
+    "BR_s07_d16",
+    "BR_g06_s04_d22"
+  ],
+  "plans": [
+    "cue/BR"
+  ],
+  "sensor_delays_s": [
+    0.0,
+    0.2
+  ],
+  "feedback_intervals_s": [
+    0.4,
+    0.8
+  ],
+  "duration": 28.0,
+  "dt": 0.02,
+  "delay": 0.65,
+  "assigned": 288,
+  "primary_gate": {
+    "technical_completion": 288,
+    "minimum_resolved_fraction": 0.98,
+    "all_exact_prefixes": true,
+    "all_post_action_timing": true,
+    "all_prefixes_valid": true,
+    "minimum_group_mean_regret_m": 2.0,
+    "minimum_regret_states": 4,
+    "state_regret_threshold_m": 1.0,
+    "methods": [
+      "fixed",
+      "rule",
+      "nearest"
+    ],
+    "require_each_validation_group": true,
+    "coverage": "Every validation profile must have all 12 reference labels qualified and a supported exhaustive outcome; every baseline must find a supported action at every validation profile. Otherwise characterize coverage separately and fail the progress-headroom gate."
+  },
+  "inputs": "Original-cue public observation, known initial plan and declared query horizon, plus declared sensor delay. Same inputs for all controls; no future observations or scenario roles.",
+  "rationale": "Independently sampled receiving-lane front/rear gaps break the previous occupied/intermediate/open correlation. Cross sensor delivery delay with post-action feedback duration to vary information and physical response timing. One fixed pilot, no retries selected for scientific outcomes.",
+  "split_policy": "4 TRAIN and 2 fresh development-validation groups; four timing siblings per group. These are development data, not confirmation.",
+  "gate_note": "Same 2m each-group and >=4 state regret thresholds against EVERY baseline as Mission 19. All eight validation profiles must be complete/recoverable and every baseline supported. Any failed gate stops conditional learning.",
+  "source_target_audit_sha256": "0ac9b3083f3009fa44d323d5c6e25f13546c4500bea15016f5ab8e9065bec277",
+  "original_safety_reference": "Unmodified full-executed-horizon course_dynamics_repair.reference; no future-only admission.",
+  "cost": "12 exhaustive checks, 3 per baseline including B, complete TRAIN labels shared equally. No real-time claim."
+}

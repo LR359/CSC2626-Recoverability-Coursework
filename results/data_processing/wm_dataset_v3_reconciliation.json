@@ -1,0 +1,38 @@
+{
+  "dataset_version": "wm_dataset_v3",
+  "built_utc": "2026-11-22T23:47:41Z",
+  "code_version": "1488f61",
+  "inputs_commit": "a99e7428500eda601a0f340042fb0834ae980fde",
+  "inputs": {
+    "teammate_search": null,
+    "fred_scenariorunner": "carla_scenariorunner",
+    "teammate_rcx": "results_search"
+  },
+  "teammate_rcx": {
+    "run_folders_in_upstream_index": 24712,
+    "rows_in_dataset": 24712,
+    "superseded": 3135,
+    "current": 21577,
+    "current_with_label_INVALID": 106,
+    "current_and_not_INVALID (default set)": 21471,
+    "ended_before_decision": 524,
+    "with_a_sequence": 20947,
+    "histories_with_a_profile": 938,
+    "profile_entries": 9116,
+    "entries_supported": 2634,
+    "entries_refuted": 5277,
+    "entries_unresolved": 1205
+  },
+  "fred_scenariorunner": {
+    "runs": 5351,
+    "superseded": 2358,
+    "current": 2993,
+    "default_set": 2977,
+    "with_a_sequence": 0,
+    "profiles": 316
+  },
+  "total_runs": 30063,
+  "total_profiles": 1254,
+  "sequence_errors": 0,
+  "streamed_counts_match_manifest": true
+}

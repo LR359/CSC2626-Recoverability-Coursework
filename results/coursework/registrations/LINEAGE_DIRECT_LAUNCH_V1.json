@@ -1,0 +1,10 @@
+{
+  "status": "LAUNCHED",
+  "pid": 24837,
+  "start_ticks": "28448707",
+  "cmdline": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/.venv-m07/bin/python -u -m course_mission22_full.lineage_direct_study_v1 run ",
+  "created_unix": 1796551063.1102064,
+  "log": "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_direct_archive_v1/campaign.stdout.log",
+  "registration_sha256": "6fe72119e718db41c6ea4f85dc5dbb709afe3b5ebc185dc475c29969b0092135",
+  "scientific_fit_credit": 0
+}

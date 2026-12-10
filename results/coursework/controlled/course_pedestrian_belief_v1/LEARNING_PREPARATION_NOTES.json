@@ -1,0 +1,11 @@
+{
+  "scope": "Engineering checks before main fitting and confirmation",
+  "changes": [
+    "Live and serialized Route forms now produce identical public tensors.",
+    "Auxiliary one-step transitions are sampled within cue-to-query interval, so cue-measured cruise reference is available at every supervised transition.",
+    "Actual TRAIN-only fixed shortlist is frozen in learning registration before confirmation.",
+    "Prospective inference records per-model time, CUDA peak allocation and pre-advance frame/time receipts."
+  ],
+  "main_learning_started": false,
+  "protocol_settings_changed": false
+}

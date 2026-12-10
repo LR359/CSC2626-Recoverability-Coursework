@@ -1,0 +1,2678 @@
+[
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 41.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": 8.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_occupied",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ],
+        "student_weights": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_post_action_learning_v1/students/equal_label_causal_seed17/student_numpy.npz",
+        "continuations": [
+          "B_g06",
+          "B",
+          "R_d16",
+          "R",
+          "BR_s02_d18",
+          "BR"
+        ],
+        "plan_index": 0,
+        "mode": "raw",
+        "expected_probabilities": [
+          0.9998799562454224,
+          1.5125095160328783e-05,
+          4.135958806728013e-05,
+          2.52463487413479e-05,
+          2.5742936486494727e-05,
+          1.2540172974695452e-05
+        ]
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_occupied_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "occupied",
+      "stage": "student",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "36a1a5cbd0e547cd822a002c1982150dbbe42348476c24d5bf70276d7d248743",
+      "teacher": "equal_label_causal",
+      "seed": 17,
+      "mode": "raw",
+      "verification": null
+    },
+    "demonstration": {
+      "source_tag": "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_raw",
+      "scored": false
+    }
+  },
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 41.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": 8.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_occupied",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ],
+        "student_weights": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_post_action_learning_v1/students/equal_label_causal_seed17/student_numpy.npz",
+        "continuations": [
+          "B_g06",
+          "B",
+          "R_d16",
+          "R",
+          "BR_s02_d18",
+          "BR"
+        ],
+        "plan_index": 0,
+        "mode": "checked",
+        "expected_probabilities": [
+          0.9998799562454224,
+          1.5125095160328783e-05,
+          4.135958806728013e-05,
+          2.52463487413479e-05,
+          2.5742936486494727e-05,
+          1.2540172974695452e-05
+        ],
+        "checked_candidates": [
+          "B_g06",
+          "R_d16",
+          "B"
+        ],
+        "checked_choice": "B_g06"
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_occupied_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "occupied",
+      "stage": "student",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "36a1a5cbd0e547cd822a002c1982150dbbe42348476c24d5bf70276d7d248743",
+      "teacher": "equal_label_causal",
+      "seed": 17,
+      "mode": "checked",
+      "verification": {
+        "candidates": [
+          "B_g06",
+          "R_d16",
+          "B"
+        ],
+        "checks": 3,
+        "selected": "B_g06",
+        "progress_m": 226.62436433478132,
+        "supported": true,
+        "checked_references": {
+          "B_g06": "0df8cb715f1aaf7f735981c6eddf1a6e043f994874884a33a503379e5e3e8028",
+          "R_d16": "58b913d8e6c326f1f08aec452200e6c65f11dd7467bc6d7c4fa5d74f0839d308",
+          "B": "c18d9103155d3fd86233b96c0657f73150581e25be6a60d57fbc0136cf2aa8bf"
+        }
+      }
+    },
+    "demonstration": {
+      "source_tag": "student_m17_co00_occupied_p0_post_action_equal_label_causal_seed17_checked",
+      "scored": false
+    }
+  },
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 41.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": 8.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_occupied",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_baseline_m17_co00_occupied_p0_post_action_always_B",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "continuation_override": "B",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ]
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_occupied_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "occupied",
+      "stage": "baseline",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "36a1a5cbd0e547cd822a002c1982150dbbe42348476c24d5bf70276d7d248743",
+      "baseline": "always_B",
+      "verification": {
+        "candidates": [
+          "B"
+        ],
+        "checks": 1,
+        "selected": "B",
+        "progress_m": 217.92647391132044,
+        "supported": true,
+        "checked_references": {
+          "B": "c18d9103155d3fd86233b96c0657f73150581e25be6a60d57fbc0136cf2aa8bf"
+        }
+      }
+    },
+    "demonstration": {
+      "source_tag": "baseline_m17_co00_occupied_p0_post_action_always_B",
+      "scored": false
+    }
+  },
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 61.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": -27.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_open",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ],
+        "student_weights": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_post_action_learning_v1/students/equal_label_causal_seed17/student_numpy.npz",
+        "continuations": [
+          "B_g06",
+          "B",
+          "R_d16",
+          "R",
+          "BR_s02_d18",
+          "BR"
+        ],
+        "plan_index": 0,
+        "mode": "raw",
+        "expected_probabilities": [
+          5.382532253861427e-05,
+          1.3396815120358951e-05,
+          0.00011641779565252364,
+          1.5944347978802398e-05,
+          0.9997765421867371,
+          2.385731386311818e-05
+        ]
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_open_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "open",
+      "stage": "student",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "7f1ee859786f57a0ee1c4fc1915ebfa957bc0b53baa059a560b08996d394f0d9",
+      "teacher": "equal_label_causal",
+      "seed": 17,
+      "mode": "raw",
+      "verification": null
+    },
+    "demonstration": {
+      "source_tag": "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_raw",
+      "scored": false
+    }
+  },
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 61.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": -27.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_open",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ],
+        "student_weights": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_post_action_learning_v1/students/equal_label_causal_seed17/student_numpy.npz",
+        "continuations": [
+          "B_g06",
+          "B",
+          "R_d16",
+          "R",
+          "BR_s02_d18",
+          "BR"
+        ],
+        "plan_index": 0,
+        "mode": "checked",
+        "expected_probabilities": [
+          5.382532253861427e-05,
+          1.3396815120358951e-05,
+          0.00011641779565252364,
+          1.5944347978802398e-05,
+          0.9997765421867371,
+          2.385731386311818e-05
+        ],
+        "checked_candidates": [
+          "BR_s02_d18",
+          "R_d16",
+          "B"
+        ],
+        "checked_choice": "R_d16"
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_open_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "open",
+      "stage": "student",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "7f1ee859786f57a0ee1c4fc1915ebfa957bc0b53baa059a560b08996d394f0d9",
+      "teacher": "equal_label_causal",
+      "seed": 17,
+      "mode": "checked",
+      "verification": {
+        "candidates": [
+          "BR_s02_d18",
+          "R_d16",
+          "B"
+        ],
+        "checks": 3,
+        "selected": "R_d16",
+        "progress_m": 493.08048082421,
+        "supported": true,
+        "checked_references": {
+          "BR_s02_d18": "9cff551cd25782db146fc5c75cd7310472f35aa411ec201d0af935fc237f0cc3",
+          "R_d16": "0c76ce3d4512dafa6ea89da6c2a53e688ff5ad226d9a4ee5a6b46e5506e2788c",
+          "B": "8216c59d9c03f6780d9603398bfef546c506c7e7f9a5d9c2a9a37d2df04d019a"
+        }
+      }
+    },
+    "demonstration": {
+      "source_tag": "student_m17_co00_open_p0_post_action_equal_label_causal_seed17_checked",
+      "scored": false
+    }
+  },
+  {
+    "kind": "COURSE_SUCCESSOR_STUDENT",
+    "spec": {
+      "name": "Dense braking traffic, MPV cut-out, close right-SUV secondary AEB",
+      "source_video": "/home/alfa-265k/Downloads/1034_5361113626509370.mp4",
+      "source_primary_interval_s": [
+        0,
+        7.5
+      ],
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "capture_fps": 25,
+      "ego_start_s": 100,
+      "ego_blueprint": "vehicle.tesla.model3",
+      "ego_speed_kmh": [
+        [
+          0.0,
+          112
+        ],
+        [
+          0.5,
+          112
+        ],
+        [
+          1.0,
+          112
+        ],
+        [
+          1.5,
+          111
+        ],
+        [
+          2.0,
+          109
+        ],
+        [
+          2.5,
+          104
+        ],
+        [
+          3.0,
+          99
+        ],
+        [
+          3.5,
+          95
+        ],
+        [
+          4.0,
+          75
+        ],
+        [
+          4.5,
+          63
+        ],
+        [
+          5.0,
+          51
+        ],
+        [
+          5.5,
+          51
+        ],
+        [
+          6.0,
+          57
+        ],
+        [
+          6.5,
+          61
+        ],
+        [
+          7.0,
+          66
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          10,
+          76
+        ]
+      ],
+      "lane_change": {
+        "start_s": 1.8,
+        "duration_s": 2.1,
+        "offset_m": 3.5
+      },
+      "actors": [
+        {
+          "role": "cutout_lead",
+          "blueprint": "vehicle.bmw.grandtourer",
+          "color": "235,237,234",
+          "s_offset_m": 58,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "lane_change": {
+            "start_s": 0.4,
+            "duration_s": 1.4,
+            "offset_m": -3.5
+          },
+          "lane_return": {
+            "start_s": 2.3,
+            "duration_s": 1.5,
+            "offset_m": 2.1
+          }
+        },
+        {
+          "role": "revealed_slow_sedan",
+          "blueprint": "vehicle.lincoln.mkz_2020",
+          "color": "148,152,158",
+          "s_offset_m": 86,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_blocking_suv",
+          "blueprint": "vehicle.audi.etron",
+          "color": "238,238,233",
+          "s_offset_m": 10,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_lead_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "57,64,76",
+          "s_offset_m": 61.4,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ],
+          "brake_floor": {
+            "start_s": 0.7,
+            "end_s": 4.76,
+            "value": 0.08
+          }
+        },
+        {
+          "role": "right_rear_sedan",
+          "blueprint": "vehicle.audi.tt",
+          "color": "100,108,118",
+          "s_offset_m": -27.0,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              85
+            ]
+          ]
+        },
+        {
+          "role": "left_distant_van",
+          "blueprint": "vehicle.mercedes.sprinter",
+          "color": "230,232,230",
+          "s_offset_m": 116,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "center_distant_sedan",
+          "blueprint": "vehicle.tesla.model3",
+          "color": "205,207,212",
+          "s_offset_m": 116,
+          "d_m": 0,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "right_distant_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "210,211,209",
+          "s_offset_m": 140,
+          "d_m": 3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_mid_suv",
+          "blueprint": "vehicle.nissan.patrol_2021",
+          "color": "230,232,228",
+          "s_offset_m": 35.0,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_far_hatchback",
+          "blueprint": "vehicle.audi.a2",
+          "color": "217,221,218",
+          "s_offset_m": 155,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "role": "left_queue_sedan",
+          "blueprint": "vehicle.audi.a2",
+          "color": "185,187,183",
+          "s_offset_m": 90,
+          "d_m": -3.5,
+          "speed_kmh": [
+            [
+              0,
+              100
+            ]
+          ]
+        }
+      ],
+      "weather": {
+        "cloudiness": 30,
+        "precipitation": 0,
+        "wetness": 0,
+        "sun_altitude_angle": 45,
+        "sun_azimuth_angle": -1,
+        "fog_density": 12,
+        "fog_distance": 20,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.03,
+        "rayleigh_scattering_scale": 0.0331,
+        "fog_falloff": 0.1
+      },
+      "dashcam": {
+        "width": 3840,
+        "height": 2160,
+        "fov": 94,
+        "x": 1.35,
+        "z": 1.65,
+        "pitch": 13,
+        "y": -0.4
+      },
+      "scope": "Mission16 research base. Source-inspired actor roster; measured event guards replace legacy timed profiles. Not an exact replay or release-qualified result.",
+      "warmup_s": 3,
+      "recovery": {
+        "reveal_fraction": 0.55,
+        "aes_ttc_s": 3.5,
+        "aes_duration_s": 1.0,
+        "aeb_ttc_s": 1.35,
+        "aeb_min_d_m": 2.2,
+        "aeb_gap_buffer_m": 1.5,
+        "follow_standstill_gap_m": 4.5,
+        "follow_headway_s": 0.08,
+        "countersteer_start_d_m": 1.5,
+        "countersteer_gain_s": 0.45,
+        "countersteer_max_m": 1.2
+      },
+      "calibrated_initial_pose": true,
+      "overhead": {
+        "width": 2560,
+        "height": 1440
+      },
+      "encoding": {
+        "crf": 16,
+        "preset": "fast",
+        "threads": 4
+      },
+      "camera_attributes": {
+        "enable_postprocess_effects": "true",
+        "exposure_compensation": "-1.0",
+        "motion_blur_intensity": "0.0"
+      },
+      "lead_tracking_preview_s": 0.8
+    },
+    "duration": 28.0,
+    "dt": 0.02,
+    "ego_speed_kmh": 99.81135,
+    "capture": true,
+    "npc_actuator_v2": true,
+    "origin": "cue",
+    "observation_delay": 0.0,
+    "command_delay": 0.65,
+    "traffic_parameters": {
+      "right_brake_phase_s": -0.034649
+    },
+    "course_group": {
+      "id": "m17_co00",
+      "context": "m17_co00_open",
+      "split": "confirmation"
+    },
+    "course_query": "cue",
+    "tag": "demo_baseline_m17_co00_open_p0_post_action_always_B",
+    "timing_condition": "post_action",
+    "post_action_observation_s": 0.4,
+    "policy": {
+      "id": "mission17_fixed_prefix",
+      "family": "TWO_DECISION",
+      "parameters": {
+        "selected": "cue/BR",
+        "continuation_override": "B",
+        "library": [
+          {
+            "id": "B_g06",
+            "family": "B",
+            "parameters": {
+              "brake_g": 0.6,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "B",
+            "family": "B",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R_d16",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.6,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "R",
+            "family": "R",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR_s02_d18",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.2,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          },
+          {
+            "id": "BR",
+            "family": "BR",
+            "parameters": {
+              "brake_g": 1.0,
+              "stage": 0.4,
+              "duration": 1.8,
+              "secondary_response": true
+            },
+            "exposure": "train"
+          }
+        ]
+      }
+    },
+    "timing_pilot": {
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "action": "B"
+    },
+    "mission17": {
+      "profile": "m17_co00_open_p0_post_action",
+      "plan": "cue/BR",
+      "plan_index": 0,
+      "corridor": "open",
+      "stage": "baseline",
+      "split": "confirmation",
+      "action": "B",
+      "prospective_hook": false,
+      "expected_prefix_sha256": "7f1ee859786f57a0ee1c4fc1915ebfa957bc0b53baa059a560b08996d394f0d9",
+      "baseline": "always_B",
+      "verification": {
+        "candidates": [
+          "B"
+        ],
+        "checks": 1,
+        "selected": "B",
+        "progress_m": 217.92647391132044,
+        "supported": true,
+        "checked_references": {
+          "B": "8216c59d9c03f6780d9603398bfef546c506c7e7f9a5d9c2a9a37d2df04d019a"
+        }
+      }
+    },
+    "demonstration": {
+      "source_tag": "baseline_m17_co00_open_p0_post_action_always_B",
+      "scored": false
+    }
+  }
+]

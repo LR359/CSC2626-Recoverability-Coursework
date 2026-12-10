@@ -1,0 +1,88 @@
+{
+  "status": "REBUILT_EIGHT_POPULATIONS_AND_PROFILE_ROLES_QUALIFICATION_PENDING",
+  "sources": {
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/weather_lineage_audit_v1/candidate_runs.json": "9d0ecb853b50271ec17ad78162ac3c41a9119334d627f780c926dbd02b96d761",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/WEATHER_LINEAGE_INDEPENDENT_VERIFICATION_V1.json": "9fe03a3c924c7b63959bddc4c3dbe260b0cedc7f23280dc80f388e6dd14e9202",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/WEATHER_LINEAGE_AUDIT_V1.json": "a3bd0f7e51a5e71e6f0859c8e54508d6fe9fde42b7a75d35f1607aa2670b7943",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/data/teammate_wm_dataset_v3/runs.jsonl.gz": "c885f786ee9610840bb25d07dc62171d8013d0b2c130acfb5c33a5ae526b37e3",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/policy_programs_v1/programs.json": "3fc59e373422aa2edad56abc8ac9871b150aa3e5f552a38661c74535e12eeba8",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/policy_programs_v1/runs.json": "dd202210327c0eec12b15ba89e0069ce2a7d88d5fc01dc9111006b901953500a",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/target_eligibility_v4/profiles.json": "4e2b5f9305cd71718ac9bf02ad6569b79cb2dd21c544feda3bee956e501afe10",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_data_v1.py": "7505131ac5d6d6c0da51cf0405edf75d630b573234cd4cd396da95e807ac5e68",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/policy_release_revision.py": "6cb8110019b5f35f0de0058dbd8d6808818a92083ae7210abb8c9e8da7bc84ff",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/transfer_protocols.py": "385c445e691b73628b35f535c2f4090ab67964d3dc346e60d4deacd8b365cc2c",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/split_candidates.py": "d73733a31946043d09a2f9444511c1bbe1b340e060ed0cd2f6b6778189cc6b94"
+  },
+  "profiles": 1254,
+  "numeric_targets_and_eligibility_unchanged": true,
+  "policy_parameter_bounds_refitted_on_revised_train": true,
+  "studies": {
+    "archive": {
+      "training_runs": 11909,
+      "components": 276
+    },
+    "composition": {
+      "training_runs": 9396,
+      "components": 276
+    },
+    "policy_parameter": {
+      "training_runs": 6777,
+      "components": 267
+    },
+    "family_stopping_squeeze": {
+      "training_runs": 11678,
+      "components": 258
+    },
+    "family_lateral_escape": {
+      "training_runs": 6890,
+      "components": 147
+    },
+    "family_occluded_vulnerable": {
+      "training_runs": 9976,
+      "components": 234
+    },
+    "family_merge_interaction": {
+      "training_runs": 8588,
+      "components": 228
+    },
+    "family_narrow_overtake": {
+      "training_runs": 10504,
+      "components": 237
+    }
+  },
+  "profile_split_counts": {
+    "None": 320,
+    "validation": 207,
+    "retrospective_test": 261,
+    "train": 466
+  },
+  "retrospective_design": true,
+  "training_release": false,
+  "scientific_fit_credit": 0,
+  "remaining": [
+    "Independent population/profile checks",
+    "Refit and independently verify observation/measurement normalizers",
+    "Rebuild normalized profile caches and role-aware readers",
+    "Version all affected schedules and registrations",
+    "Requalify numerical runtime and restart required affected fits from fresh initialization"
+  ],
+  "outputs": {
+    "candidate_runs.json": "9d0ecb853b50271ec17ad78162ac3c41a9119334d627f780c926dbd02b96d761",
+    "profiles.json": "24a6a51cde132345e60941c7faff6cd390c765ec1239cb7e8c33a45cddd6d6bb",
+    "policy_roles.json": "054b3387772d3434e04a475c46c8b59d447de2fff3701a75efb088640bcb1c7e",
+    "policy_parameter_rules.json": "11053bc0813473e77dfb990c0045be59ae73cfd5c18e56c10237b6ded8973d9e",
+    "training_runs/family_occluded_vulnerable.json": "826741befa5d76d7fd622063ec66e1623c32a22e023d2be4f66d623f89803b94",
+    "training_runs/composition.json": "9b0412288797b902aec7296aea1933bea9446455c83d3fac80c380940d4362a2",
+    "training_runs/family_merge_interaction.json": "88085a3806de59f83fa58f80a031421cf99b5baa21a7fc6b6e845168df6c7509",
+    "training_runs/family_lateral_escape.json": "a020795967da70d8ef81aae11b930de53d5d45f021bcb7c06ba7544abac8ea97",
+    "training_runs/archive.json": "793b9e0401cd75c4058c8fb9d2b0ded557f2379b098c3138fc44da4b300a3431",
+    "training_runs/family_stopping_squeeze.json": "9798ddb50747182f37447a34466950a81278717f0dd497893849c36a30c43d43",
+    "training_runs/policy_parameter.json": "a280e641e4f873f45c04bead3070c451fc0debd897767884f97b52437fab4475",
+    "training_runs/family_narrow_overtake.json": "a006617f5a1024c604bb9d87571988266827cad0c25f2973ad6496ba80d04aca",
+    "family_roles/narrow_overtake.json": "bae2eaf1cbd57b85a7c911aaf8f1c3c0b4001a2bf190d4adea3190358516ec90",
+    "family_roles/lateral_escape.json": "6073dc7246748cff94b04c479d0854562b7b0a08ede8f1e8ee61d599379c38ba",
+    "family_roles/stopping_squeeze.json": "5a76f31095033475d35a598f561beaca96f3ef63a38909802bd97e6cc9eec5ec",
+    "family_roles/occluded_vulnerable.json": "51559ceb7f0668e8db7204c74de53d8e96c756dd275dbf51fbd8eb31fb784982",
+    "family_roles/merge_interaction.json": "ddff1c0a93d523cce81c3c4fc2e9591988160602c6b85a1b883f50e0e9e21299"
+  }
+}

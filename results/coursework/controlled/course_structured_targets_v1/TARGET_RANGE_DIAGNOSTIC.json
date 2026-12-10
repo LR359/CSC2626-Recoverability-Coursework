@@ -1,0 +1,34 @@
+{
+  "scope": "Supplementary encoding check; sentinel values indicate absent finite constraints and must be masked/capped under a separately frozen learning contract, never silently regressed as ordinary distances.",
+  "large_value_counts": {},
+  "ranges": {
+    "envelope": [
+      -41.071414752226644,
+      0.23626208808576535
+    ],
+    "clearance": [
+      -0.3,
+      1.2027231960894544
+    ],
+    "road": [
+      -6.1975418010837116,
+      4.115533611377777
+    ],
+    "stability": [
+      -6.7180843590092225,
+      0.9988145280698716
+    ],
+    "contact": [
+      -1.0,
+      1.0
+    ],
+    "terminal_spacing": [
+      -3.6385195015426213,
+      30.77166120961873
+    ],
+    "terminal_stability": [
+      -17.656426699342315,
+      0.9997556259297182
+    ]
+  }
+}

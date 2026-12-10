@@ -1,0 +1,7 @@
+rc,family_a,family_b,scenes_both_tested,a_pass,b_pass,a_only,b_only,scenes_a_tested,a_pass_all,scenes_b_tested,b_pass_all
+rc14,memory_left,left,184,140,73,68,1,184,140,184,73
+rc15,watch_merge,merge_front,120,116,99,19,2,120,116,120,99
+rc08,wait_overtake,overtake,120,78,48,50,20,120,78,120,48
+rc07,right>return,keep,160,151,20,131,0,160,151,160,20
+rc16,stop_end,shift_pass,40,40,30,10,0,40,40,40,30
+rc04,staged,brake,34,8,15,0,7,37,10,37,17

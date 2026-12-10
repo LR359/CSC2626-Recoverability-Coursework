@@ -1,0 +1,11 @@
+{
+  "written_unix": 1795097469.7938845,
+  "model_freeze_sha256": "31bb535661e061ffce67d9164ad10288227a7e2d22585f68b76358c6ae8ffa11",
+  "scope": "Clarification before inspecting confirmation model scores; frozen predictors and primary comparisons unchanged",
+  "scoring": [
+    "Retain all-available resolved physical-outcome scores and their denominators.",
+    "Also report 50:50 complete-mode-pair scores: a response is included in this diagnostic only when both physical-mode references are resolved. Retain all excluded masks and counts.",
+    "Report paired base-group NLL/Brier differences for this complete-pair diagnostic without model selection.",
+    "Describe interval contraction after new observations as recovery-outcome uncertainty contraction, with retained/excluded-target counts; do not call latent samples labeled behavior probabilities."
+  ]
+}

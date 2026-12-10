@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_post_action_learning/selection.py",
+      "sha256": "e67f3f36400f86284754de96b7b05d874a9dba730c1fcf8a47774246d005157d"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_successor_students/protocol.py",
+      "sha256": "41fb2c8722bdd9d15c8eafe8e9076eac76bf5b515c1e03eca79ecb335d1c53fd"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_post_action_learning/data.py",
+      "sha256": "3694673166d58b001100afe772ad832ecdb21d88a3164b791c70241327e2b998"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_student_repair_v1/INTERPRETATION.md",
+      "sha256": "607fae532adfa3aed78d5de838f14a27caf42661e5fbc45d75bfa47defd52d38"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_pedestrian_belief_v1/INTERPRETATION.md",
+      "sha256": "53f2821d4c61879534b16d719872bd5a39daaca86adec455e55c7006f1167c41"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_structured_targets_v1/INTERPRETATION.md",
+      "sha256": "c33bcc8908598120020728952e1b4c8d1dbb415129f1bc2fe2bf5d2d41abb50e"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/networks.py",
+      "sha256": "7432518defb218571457162ced15692e96886ee6ac09309214621e304a53cd8e"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_study.py",
+      "sha256": "aeea7d4d1e56c950114b0fc7cae053ddb0f8fab21ea41d88befdc3c863de2a8a"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/direct_archive_runtime.py",
+      "sha256": "ed8a930754a707859708953df84b67ee05418b8fa0d03bf06081b8443b0afbe0"
+    }
+  ],
+  "replay_provenance": "../replay/export_provenance.json",
+  "inputs_record": "Original supplied PDFs and ZIP hashes recorded in the parent report directory."
+}

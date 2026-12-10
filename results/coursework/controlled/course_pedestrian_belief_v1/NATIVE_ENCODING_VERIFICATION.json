@@ -1,0 +1,15 @@
+{
+  "pass_all": true,
+  "checks": [
+    {
+      "phase": "cue",
+      "exact": true
+    },
+    {
+      "phase": "query",
+      "exact": true
+    }
+  ],
+  "source_sha256": "8d6c2ab742f146a6acd93f50a6fed66aaad4269e74bb23b2685c6b62bfd87ac7",
+  "scope": "Native runtime Route objects and serialized offline point arrays produce identical tensors on a real trace, before learning registration"
+}

@@ -1,0 +1,19 @@
+{
+  "review": {
+    "path": "reports/course_post_action_learning_v1/mission17_llm_review.zip",
+    "bytes": 335320158,
+    "sha256": "2576c283c0ece1c9181969830db0a241ad512034628150aaf7f597ad0c70dc69",
+    "files": 10887,
+    "clean_extraction": true
+  },
+  "demo": {
+    "path": "reports/course_post_action_learning_v1/mission17_portable_demo.zip",
+    "bytes": 340499073,
+    "sha256": "024d89749c1ed1c40562a531a5761328d51f088b9f97ce047c3f2934ddb1719a",
+    "files": 25,
+    "clean_extraction": true
+  },
+  "complete": true,
+  "scored": 1944,
+  "illustrations": 6
+}

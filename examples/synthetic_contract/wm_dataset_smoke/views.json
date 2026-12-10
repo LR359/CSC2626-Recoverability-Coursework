@@ -1,0 +1,25 @@
+{
+  "RC02": {
+    "definition": "RC02: rc01 scenes where nothing passes",
+    "rule": "no policy passes",
+    "scenes": [
+      {
+        "scene": {
+          "gap": 20.0
+        },
+        "runs": [
+          "teammate_rcx:RC01:baseline:001_g20_brake_boundary",
+          "teammate_rcx:RC01:old_batch:000_g15_brake_best"
+        ]
+      }
+    ],
+    "run_ids": [
+      "teammate_rcx:RC01:baseline:001_g20_brake_boundary",
+      "teammate_rcx:RC01:old_batch:000_g15_brake_best"
+    ],
+    "unknown_dirs": [],
+    "superseded_run_ids": [
+      "teammate_rcx:RC01:old_batch:000_g15_brake_best"
+    ]
+  }
+}

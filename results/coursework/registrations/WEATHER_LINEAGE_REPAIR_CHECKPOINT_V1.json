@@ -1,0 +1,35 @@
+{
+  "status": "PROGRESS_VERIFIED_LINEAGE_HOLD_AND_EIGHT_REPAIRED_DATA_POPULATIONS",
+  "created_unix": 1796549949.9229758,
+  "previous_goal_turn_classification": "PROGRESS_SCENE_METADATA_AUDIT_AND_ISOLATION_TESTS",
+  "current_goal_turn_classification": "PROGRESS_NEW_VERIFIED_SPLIT_DEFECT_CONTAINED_AND_DATA_REBUILT",
+  "mission_complete": false,
+  "goal_remains_active": true,
+  "required_substantive_fits": 297,
+  "historical_numerically_verified_fits": 20,
+  "qualified_repaired_protocol_fits": 0,
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/WEATHER_LINEAGE_AUDIT_V1.json": "a3bd0f7e51a5e71e6f0859c8e54508d6fe9fde42b7a75d35f1607aa2670b7943",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/WEATHER_LINEAGE_INDEPENDENT_VERIFICATION_V1.json": "9fe03a3c924c7b63959bddc4c3dbe260b0cedc7f23280dc80f388e6dd14e9202",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/WEATHER_LINEAGE_HOLD_EXECUTION_V1.json": "81ad3a52d5d10547de4a84422917255202db48d8d7c52c71ac023255140a4f4f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_DATA_V1.json": "6465af95f655d741e6eb7dbce49854d8521abaa470db43d265a6cb2189599762",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_DATA_VERIFICATION_V1.json": "2c2ea452033be75615b85d24762fcf39e078598800230c4d3eba519d5cfb585f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_NORMALIZATION_V1.json": "14fbd3f16935b0534673c233c3c91711f46608543e1162ecacdd9cc6686a3a01",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_NORMALIZATION_VERIFICATION_V1.json": "890b946e8ad9abf92ccbdd3322baf7eb101c8665119b5a66a90a8e0cc28bbe7c",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_PROFILE_CACHES_V2.json": "f4ea56f9dffedbe63865e4e65c24722c977ae6e07a84a64e65987af6b97394dc",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_REPAIR_PROFILE_DTYPE_REPAIR_V1.json": "99b76fc6806b025d132c459f5160948f6bb7914ad4bf75838098867b984f1f10"
+  },
+  "tests_sha256": "6b7d28acf955dd946fbd23bb1c03a4d4132e72599f602de0408639586cf20fb5",
+  "ledger": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/FIT_COMPLETION_LEDGER_V15.json",
+  "ledger_sha256": "53bdde96d2db6b55a8690ba83968a29a7bf219e610255383aa2fc2be0edac2ad",
+  "document": "docs/MISSION22_WEATHER_LINEAGE_REPAIR.md",
+  "unaffected_course_status": "Motorway development receipt complete; pedestrian waiter and native Town06 capture process confirmed live; course learning and analysis queues remain enabled",
+  "next_required": [
+    "Qualify repaired profile and trajectory readers",
+    "Refit measurement/integrated statistics",
+    "Rebuild dependent controls/schedules/cohorts",
+    "Release revised fits with unchanged scientific requirements",
+    "Complete scene-region protocols and fresh coverage"
+  ],
+  "scientific_fit_credit": 0
+}

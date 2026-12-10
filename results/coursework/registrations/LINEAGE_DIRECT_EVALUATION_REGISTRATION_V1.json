@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_REPAIRED_NEURAL_TEST_EVALUATION",
+  "sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_evaluation_queue_v1.py": "f59fc6070b3a57e5780fdb610d34d5452d8d3b060c27322ab728869ca21f3e0f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_evaluate_v1.py": "2ad7e628f1f86d795724d0433c1f597994673a74706bb0dc62af2f8c78251b00",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_runtime_v1.py": "65174ced86a542461b8880f10823826da63db768450cf4d7632b8c2c108f727f",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/native_baselines.py": "a100a8de108a6660aa99979909ce93e573277536bf6b2ae89fa52d72524ecf43",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_direct_study_v1.py": "3471219550958ba1535fcf2631c6b9f5a6e2c9428a921cd690018a9a36e3ce5b",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_reader_v1.py": "3854c1541aa58859b541c265e7c8f015ec37c817c2038ac3bfb190ac0d092514",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_DIRECT_ARCHIVE_REGISTRATION_V1.json": "6fe72119e718db41c6ea4f85dc5dbb709afe3b5ebc185dc475c29969b0092135",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_BASELINES_REGISTRATION_V1.json": "d1333e16cdb9d1a06f7bf610555bf1b06d5b6ada05fc3aba12b46332de5022e0",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_mission22_full_v1/LINEAGE_BASELINES_VERIFICATION_V1.json": "c7d47c4b9d48487c303d7ae2f0e617dedb68840ee4c46ed862ecb2b2fa9cc889",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/DATA_RECEIPT.json": "e372c89bea66c4607eae3987ecf79d1f50eb6b0a5398a2164881628d4f812581",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/TRAINING.json": "7a3c128b21479f6541adbedacef7d7b52613be7424165067a7914de18499930c",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/data.npz": "8958d7b81ed45d215f164134b4258d4aa06dd07a3756e96f875ffc2b82933c0e",
+    "/mnt/recoverability/Recoverability_Project/coursework/course_mission22_full_v1/lineage_baselines_v1/archive/rows.json": "761ea0141c15c4e13db49066a262559c71f29700882932c8f9b14db290c25306"
+  },
+  "created_unix": 1796551455.0169165,
+  "prerequisite": "All 20 repaired direct fits complete their common original-rule budget and freeze selected checkpoint hashes",
+  "scope": "Retrospective corrected native archive; original data/result exposure disclosed; not fresh confirmation",
+  "scientific_fit_credit": 0,
+  "independent_result_audit_required": true
+}

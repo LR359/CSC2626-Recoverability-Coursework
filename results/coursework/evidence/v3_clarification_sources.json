@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_successor_learning/objectives.py",
+      "sha256": "9f76599b5cc6dbc04bde6e498ea6ff579be3e069da157649c0a009544154babd"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_successor_learning/dataset.py",
+      "sha256": "c1a0a0db5b51f5c65c754b2650d814f67b51a9dfcb95956a898e53f87f77764c"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_post_action_learning/data.py",
+      "sha256": "3694673166d58b001100afe772ad832ecdb21d88a3164b791c70241327e2b998"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_successor_students/protocol.py",
+      "sha256": "41fb2c8722bdd9d15c8eafe8e9076eac76bf5b515c1e03eca79ecb335d1c53fd"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_successor_students_v1/PREFIX_TIMING_DIAGNOSTIC.json",
+      "sha256": "86d9cd71399043ee582a62c844e21c7d8d3681b83a23a79462d6ded98ee99294"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_pedestrian_belief_v1/PROBABILISTIC_DIAGNOSTICS.json",
+      "sha256": "e7e5c77d509d0d00a0804b7d6d2278edee5c21cf90a9a063ebb08e7a37be57de"
+    },
+    {
+      "path": "/home/alfa-265k/Autonomous_Driving/Recoverability Project/reports/course_pedestrian_belief_v1/INTERPRETATION.md",
+      "sha256": "53f2821d4c61879534b16d719872bd5a39daaca86adec455e55c7006f1167c41"
+    }
+  ],
+  "claims": {
+    "pedestrian_complete_pair_rows": 188,
+    "pedestrian_assigned_action_rows": 216,
+    "pedestrian_robust_margin_mask": 194,
+    "aggregation_held_acquisitions": 96,
+    "aggregation_assigned_acquisitions": 108,
+    "aggregation_query_offset_seconds": 1,
+    "controlled_motorway_margin_clip": [
+      -2,
+      2
+    ],
+    "pedestrian_margin_clip": [
+      -1,
+      1
+    ]
+  }
+}

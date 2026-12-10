@@ -1,0 +1,7 @@
+# Python 3.10. Versions below are those used for the simulator-free tests.
+numpy==2.2.6
+gymnasium==1.4.0
+shapely==2.1.2
+py_trees==2.6.0
+highway-env==1.12.2
+pytest==9.2.0

@@ -1,0 +1,32 @@
+{
+  "time": 1795093760.760669,
+  "cause": "Eight simultaneous CARLA servers triggered host OOM killer; extra workers 4-7 stopped to protect workstation memory.",
+  "safe_concurrency": 4,
+  "completed_outcomes_overwritten": false,
+  "attempts": [
+    {
+      "tag": "m18_g01_cross_then_pause_d2_nominal_early_nominal",
+      "slot": 5,
+      "result_completed": false,
+      "files": {},
+      "action": "Archived incomplete infrastructure-interrupted attempt; unchanged assignment can be retried",
+      "archive": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/interrupted_attempts/eight_worker_memory_trial/m18_g01_cross_then_pause_d2_nominal_early_nominal"
+    },
+    {
+      "tag": "m18_g01_cross_then_pause_d2_nominal_early_conditioned",
+      "slot": 6,
+      "result_completed": false,
+      "files": {},
+      "action": "Archived incomplete infrastructure-interrupted attempt; unchanged assignment can be retried",
+      "archive": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/interrupted_attempts/eight_worker_memory_trial/m18_g01_cross_then_pause_d2_nominal_early_conditioned"
+    },
+    {
+      "tag": "m18_g01_cross_then_pause_d2_nominal_later_immediate",
+      "slot": 7,
+      "result_completed": false,
+      "files": {},
+      "action": "Archived incomplete infrastructure-interrupted attempt; unchanged assignment can be retried",
+      "archive": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/interrupted_attempts/eight_worker_memory_trial/m18_g01_cross_then_pause_d2_nominal_later_immediate"
+    }
+  ]
+}

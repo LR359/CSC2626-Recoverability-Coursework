@@ -1,0 +1,11 @@
+{
+  "tag": "m18_g07_wait_on_sidewalk_d0_nominal_early_nominal",
+  "reason": "Pre-trajectory source snapshot guard caught concurrent report.py edit; no scored tick or actor spawn",
+  "files": {
+    "scenario.json": "744ea4a9359f160000ce8ff437f58ae0363246fd781d23facdfce59f0fcaf972",
+    "source.json": "e3aea8ba3a0911696e1432247158c0ab1ea9600617edf4f1369822eb49b175e5"
+  },
+  "log_sha256": "a475c01877e28615c2d3f878f96f63c1c0a9a0157d4bdeacc00531bb6d163c20",
+  "time_unix": 1795096771.2433639,
+  "archive": "/mnt/recoverability/Recoverability_Project/coursework/course_pedestrian_belief_v1/interrupted_attempts/source_snapshot_guard/m18_g07_wait_on_sidewalk_d0_nominal_early_nominal"
+}

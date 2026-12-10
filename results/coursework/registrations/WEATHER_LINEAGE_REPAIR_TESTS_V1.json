@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "passed": 13,
+  "command": ".venv-m07/bin/python -m pytest -q tests/test_mission22_weather_lineage.py tests/test_mission22_scene_transfer_readiness.py tests/test_mission22_lineage_repair_data.py",
+  "test_sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_mission22_weather_lineage.py": "eeb83e18c802e177cae38f76413d7a802f338fe777ca38aab1844c27c47fa803",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_mission22_scene_transfer_readiness.py": "25a10e273507bacbe964cffbd44bde76df03fbac2b6e59190d747ac35841a6af",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/tests/test_mission22_lineage_repair_data.py": "f2e6aa01013ed18056688163d5944044b3b57492125d291227128a67509c4a15"
+  },
+  "implementation_sources": {
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_normalization_v1.py": "a054b3a7b6b4326c04f6fac3753f30793b3a385f9bb4547804fbbe6a7309dd06",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_profiles_v1.py": "e67210505f9447f00833b109f3ac9ffd711b6320bbb65e3b30546d6b6cbee183",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/verify_weather_lineage_v1.py": "7153a497cf20ed644e8683ed19ce78288dc094937aa8dbf14967ec2f06eaec21",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/verify_lineage_repair_data_v1.py": "57cf22acd8f0d3fe4a158025d0fe11098d83410ab21b35344949743924789dfe",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/verify_lineage_normalization_v1.py": "42303f518a91740bf895ad63a29fb100d3bf0e22850b1b11d5d52d4f3cf7e2b9",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/weather_lineage_hold_v1.py": "882cb8f8a7be0e27e2ae32a5ae9ee97f4b74fdbbbb4fda30a00f17b0cc749c15",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/lineage_repair_data_v1.py": "7505131ac5d6d6c0da51cf0405edf75d630b573234cd4cd396da95e807ac5e68",
+    "/home/alfa-265k/Autonomous_Driving/Recoverability Project/course_mission22_full/weather_lineage_audit_v1.py": "fd44e5bc1520ee95fb45343f0822c83fd218060de59eab968a27345e17fca37b"
+  },
+  "scientific_fit_credit": 0
+}
