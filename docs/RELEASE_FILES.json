@@ -36,8 +36,8 @@
     "sha256": "e4a91456459737ee843e90c9c2cd2d278065cb0c5c8a7df65a354f8452c07279"
   },
   "requirements/learning.txt": {
-    "bytes": 102,
-    "sha256": "5cf1d6c7070d1ad29338c67a61126f46620132a846c59e78b5aea65a266266b8"
+    "bytes": 118,
+    "sha256": "fcba4d54e551851157c354b3516c7b987ff088ba73bcf48709bf3a594b47d60c"
   },
   "requirements/offline.txt": {
     "bytes": 28,
